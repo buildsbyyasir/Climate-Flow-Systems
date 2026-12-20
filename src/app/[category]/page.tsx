@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { CATEGORIES, category, pagesIn, subcategoriesOf } from '@/lib/site';
+import { CATEGORIES, FORMATS, category, pagesIn, subcategoriesOf } from '@/lib/site';
 import { pageMeta } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -24,7 +24,13 @@ export default async function CategoryPage({ params }: P) {
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${c.slug}` }]} />
       <h1 style={{ fontSize: 36, margin: '0 0 8px' }}>{c.name}</h1>
       <p className="lede">Browse by topic. Published guides are linked; topics marked “coming soon” are on our research roadmap.</p>
-      <div className="grid3" style={{ paddingBottom: 64 }}>
+      <nav aria-label="Browse by format" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 28 }}>
+        {FORMATS.map((f) => {
+          const n = pagesIn(c.slug).filter((p) => p.format === f).length;
+          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', borderColor: 'var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
+        })}
+      </nav>
+      <div className="grid3" style={{ paddingBottom: 40 }}>
         {subcategoriesOf(c.slug).map((s) => {
           const pages = pagesIn(c.slug, s.slug).sort((a, b) => Number(b.published) - Number(a.published) || b.volume - a.volume);
           return (
@@ -38,6 +44,19 @@ export default async function CategoryPage({ params }: P) {
           );
         })}
       </div>
+      {FORMATS.map((f) => {
+        const list = pagesIn(c.slug).filter((p) => p.format === f).sort((a, b) => Number(b.published) - Number(a.published) || b.volume - a.volume);
+        if (!list.length) return null;
+        return (
+          <section key={f} id={`fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} style={{ marginBottom: 32 }}>
+            <h2 style={{ fontSize: 22 }}>{f.endsWith('Maintenance') ? f : `${f}s`}</h2>
+            <ul style={{ columns: '2 320px', gap: 32, paddingLeft: 18, fontSize: 15 }}>
+              {list.map((p) => <li key={p.url} style={{ marginBottom: 6 }}>{p.published ? <Link href={p.url}>{p.title}</Link> : <span style={{ color: 'var(--muted)' }}>{p.title} · coming soon</span>}</li>)}
+            </ul>
+          </section>
+        );
+      })}
+      <div style={{ height: 32 }} />
     </div>
   );
 }

@@ -1,4 +1,6 @@
 import * as F from './formulas';
+import type { Block } from '@/content/types';
+import { TOOLS2 } from './tools2';
 
 export type Input =
   | { id: string; label: string; kind: 'number'; unit?: string; default: number; min?: number; step?: number; help?: string }
@@ -23,13 +25,16 @@ export type Tool = {
   assumptions: string[];
   references: string[];
   related: { href: string; label: string }[];
+  /** Long-form guide shown under the calculator. */
+  guide?: Block[];
+  faqs?: { q: string; a: string }[];
 };
 
 const n = (v: Values, k: string) => Number(v[k]);
 const fmt = (x: number, d = 0) => x.toLocaleString('en-US', { maximumFractionDigits: d, minimumFractionDigits: d });
 const bad = { error: 'Enter a positive number in every field.' } as const;
 
-export const TOOLS: Tool[] = [
+const BASE_TOOLS: Tool[] = [
   {
     slug: 'cfm-calculator', keyword: 'cfm calculator', category: 'airflow-ducts',
     title: 'CFM Calculator: Room Airflow from ACH or Heat Load',
@@ -331,5 +336,6 @@ export const TOOLS: Tool[] = [
   },
 ];
 
+export const TOOLS: Tool[] = [...BASE_TOOLS, ...TOOLS2];
 export const toolBySlug = (slug: string) => TOOLS.find((t) => t.slug === slug);
 export const defaults = (t: Tool): Values => Object.fromEntries(t.inputs.map((i) => [i.id, i.default]));

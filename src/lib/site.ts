@@ -27,6 +27,9 @@ export const NAV_LABEL: Record<string, string> = {
 };
 
 export const CATEGORIES: Category[] = inventory.categories;
+
+/** The eight content formats every category carries (cost guides are a ninth, supporting format). */
+export const FORMATS = ['Calculator', 'Educational Guide', 'Engineering Guide', 'Troubleshooting Guide', 'Equipment Review', 'Comparison', 'Installation & Maintenance', 'Technical Resource', 'Cost Guide'] as const;
 export const subcategoriesOf = (cat: string): Subcategory[] => (inventory.subcategories as Record<string, Subcategory[]>)[cat] ?? [];
 export const category = (slug: string) => CATEGORIES.find((c) => c.slug === slug);
 export const subcategory = (cat: string, sub: string) => subcategoriesOf(cat).find((s) => s.slug === sub);

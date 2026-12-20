@@ -190,7 +190,8 @@
     "split ac unit",
     "air cond split",
     "mini split ac and heat"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-ac-not-working",
@@ -216,7 +217,8 @@
     "hvac repairs",
     "a/c repair",
     "commercial hvac repair"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "iaq-mold",
@@ -242,7 +244,8 @@
     "how to check for mold in house",
     "symptoms of black mould",
     "toxic mold symptoms"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "moist-basement-water",
@@ -268,7 +271,8 @@
     "basement water leak repair",
     "flooded basement cleanup",
     "basement foundation repair"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "moist-crawl-space",
@@ -294,7 +298,8 @@
     "crawl space dehumidifier installation",
     "vapor barrier crawl space insulation",
     "crawl space moisture barrier installation"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-filter-sizes",
@@ -320,7 +325,8 @@
     "20x30x1 air filter",
     "14x20x1 air filter",
     "16x25x4 air filter"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-ac-tonnage",
@@ -346,7 +352,8 @@
     "3.5 ton ac unit",
     "a/c unit 2.5 ton",
     "2 ton air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "safety-co-detectors",
@@ -372,7 +379,8 @@
     "low level carbon monoxide detector",
     "rv carbon monoxide detector",
     "battery operated carbon monoxide alarm"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-dehumidifiers",
@@ -398,7 +406,8 @@
     "dehumidifier with pump",
     "industrial dehumidifier",
     "dehumidifier drain hose"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-ac-hvac",
@@ -424,7 +433,8 @@
     "central ac installation",
     "hvac replacement cost",
     "hvac system installation"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-what-is-hvac",
@@ -450,7 +460,8 @@
     "what is an hvac system",
     "what is hvac mean",
     "hvacr meaning"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-evaporator-coil",
@@ -476,7 +487,8 @@
     "air conditioner coil",
     "evaporator coil a/c",
     "a/c coil"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-gas-monitors",
@@ -502,7 +514,8 @@
     "gas monitor portable",
     "h2s gas monitors",
     "hydrogen sulfide detector"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-purifier-allergies-pets",
@@ -528,7 +541,8 @@
     "air purifier for pet dander",
     "best air purifier for pet hair",
     "best pet air purifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-duct-size-chart",
@@ -554,7 +568,8 @@
     "hvac duct sizing chart",
     "cfm chart for ductwork",
     "duct chart"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-air-purifiers",
@@ -580,7 +595,8 @@
     "air purification filters",
     "air purifier volatile organic compounds",
     "air purifier for lung health"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-heat-pump",
@@ -600,7 +616,8 @@
     "ducted heat pump installation",
     "price of heat pump",
     "how much is a heat pump system"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-dust-collection",
@@ -626,7 +643,8 @@
     "best dust collector",
     "best dust collector for small shop",
     "jet dust collector"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-hepa",
@@ -652,7 +670,8 @@
     "hepa filter air filtration",
     "what is hepa",
     "hepa filters for air cleaners"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-purifier-brands",
@@ -678,7 +697,8 @@
     "austin air healthmate air purifier",
     "honeywell air purifiers",
     "air innovations humidifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-hvac-filters",
@@ -704,7 +724,8 @@
     "air conditioner filter",
     "heating and cooling air filters",
     "pleated air filters"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-purifier-dust",
@@ -719,7 +740,8 @@
    "wave": "Wave 1",
    "supporting": [
     "best air purifiers for dust"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "vent-attic",
@@ -745,7 +767,8 @@
     "types of roof vents",
     "solar roof vent",
     "attic dehumidification"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-hvac-general",
@@ -771,7 +794,8 @@
     "air conditions",
     "air conditioner units",
     "british thermal unit air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-gas-laws",
@@ -795,7 +819,8 @@
     "pressure and temperature relationship",
     "pressure and volume relationship",
     "gas laws chemistry"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-portable-ac",
@@ -821,7 +846,8 @@
     "portable ac for garage",
     "portable ac unit for garage",
     "ventless ac"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-change-filter",
@@ -847,7 +873,8 @@
     "replacing ac unit",
     "humidifier filter replacement",
     "replacing carbon monoxide detector"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-furnace",
@@ -873,7 +900,8 @@
     "furnace and ac unit",
     "furnace and air conditioner",
     "furnace ac unit"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-btu",
@@ -899,7 +927,8 @@
     "ac unit size calculator",
     "air conditioner btu calculator",
     "calculating ac size"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-heat-pump",
@@ -925,7 +954,8 @@
     "ac heat pump",
     "ductless mini split heat pump",
     "ductless mini-split heat pumps"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-heat-pump",
@@ -946,7 +976,8 @@
     "what does a heat pump look like",
     "ductless mini split heat pump system",
     "what is a heat pump system"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-ac-cover",
@@ -972,7 +1003,8 @@
     "cover ac unit in winter",
     "cover for indoor air conditioner",
     "cover for outside air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "safety-gas-detectors",
@@ -996,7 +1028,8 @@
     "propane gas alarm",
     "rv lp detector",
     "rv propane alarm"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-serial-number",
@@ -1022,7 +1055,8 @@
     "lennox furnace age",
     "lennox hvac age",
     "lennox serial number search"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-furnace",
@@ -1045,7 +1079,8 @@
     "furnace replacement cost",
     "how much does it cost to replace a furnace",
     "propane furnace installation cost"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-humidifier-types",
@@ -1064,7 +1099,8 @@
     "evaporative humidifiers",
     "evaporative humidifier",
     "humidifier cool mist"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "vent-bathroom-fan",
@@ -1090,7 +1126,8 @@
     "bathroom vent types",
     "broan bathroom fan",
     "how to clean bathroom exhaust fan"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-furnace-types",
@@ -1116,7 +1153,8 @@
     "propane gas furnace",
     "vent for furnace",
     "80000 btu furnace"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-whole-house-dehumidifier",
@@ -1137,7 +1175,8 @@
     "whole home dehumidifier installation",
     "whole house dehumidifier cost",
     "residential dehumidification"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-flow-rate",
@@ -1163,7 +1202,8 @@
     "flow rate with pressure",
     "flow rate units",
     "volumetric flow rate units"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-txv",
@@ -1182,7 +1222,8 @@
     "expansion valve",
     "ac expansion valve",
     "expansion device"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-do-air-purifiers-work",
@@ -1208,7 +1249,8 @@
     "do air purifiers help with smells",
     "does an air purifier help with dust",
     "do air purifiers actually work"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-whole-house-humidifier",
@@ -1232,7 +1274,8 @@
     "whole house steam humidifier",
     "furnace humidifier installation",
     "whole house bypass humidifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-basement-dehumidifier",
@@ -1254,7 +1297,8 @@
     "dehumidifier for basement with drain hose",
     "dehumidifier for mold basement",
     "basement dehumidification"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-efficiency-ratings",
@@ -1279,7 +1323,8 @@
     "16 seer ac unit",
     "energy efficient heating and air conditioning systems",
     "energy efficient hvac systems"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-merv",
@@ -1299,7 +1344,8 @@
     "merv 8 vs 11",
     "merv 11 vs merv 8",
     "merv 11 vs 13"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-aux-emergency-heat",
@@ -1325,7 +1371,8 @@
     "what is emergency heat",
     "what is emergency heat on thermostat",
     "when to use emergency heat"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-co-vs-co2",
@@ -1349,7 +1396,8 @@
     "co vs co2",
     "does carbon monoxide rise or sink",
     "is carbon monoxide lighter than air"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-humidifiers",
@@ -1375,7 +1423,8 @@
     "homemade humidifier",
     "humidifier for big room",
     "why does humidifier cost so much"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-merv",
@@ -1400,7 +1449,8 @@
     "what does merv mean on air filters",
     "merv 8 furnace filter",
     "merv chart"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-purifier-smoke",
@@ -1426,7 +1476,8 @@
     "air purifier for odor",
     "air purifier for smell",
     "best air purifier for kitchen odors"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-carbon-filters",
@@ -1451,7 +1502,8 @@
     "activated carbon purifier",
     "air purifier with carbon filter",
     "activated carbon air filter"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-furnace-not-working",
@@ -1474,7 +1526,8 @@
     "cooling heating repair",
     "gas heater repair",
     "heating furnace repair"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "moist-dehumidifier-mold",
@@ -1495,7 +1548,8 @@
     "does a dehumidifier help with mold",
     "dehumidifier for mold smell",
     "will a dehumidifier help with mold"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-mini-split",
@@ -1515,7 +1569,8 @@
     "how do mini splits work",
     "what are mini splits",
     "what is a mini split system"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-erv",
@@ -1536,7 +1591,8 @@
     "erv units hvac",
     "energy recovery ventilation",
     "lennox erv"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "moist-ideal-humidity",
@@ -1562,7 +1618,8 @@
     "optimal humidity inside home",
     "right humidity for basement",
     "correct basement humidity"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-iaq-monitors",
@@ -1584,7 +1641,8 @@
     "air quality meter",
     "air quality inspection",
     "co2 monitor for home"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-ozone",
@@ -1599,7 +1657,8 @@
    "wave": "Wave 2",
    "supporting": [
     "ozone machine"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-coil-cleaning",
@@ -1618,7 +1677,8 @@
     "a/c cleaner",
     "air conditioner cleaner",
     "ac coil cleaning"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-air-handler",
@@ -1640,7 +1700,8 @@
     "ac with air handler",
     "air handling units",
     "what are air handlers"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-ac-brands",
@@ -1666,7 +1727,8 @@
     "refrigerated air filters",
     "what is the best heating and air conditioning systems",
     "best ac brand"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-ac",
@@ -1691,7 +1753,8 @@
     "central air conditioning maintenance",
     "central air maintenance",
     "commercial hvac maintenance"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-dehumidifier",
@@ -1704,7 +1767,8 @@
    "volume": 74000,
    "kd": 47.0,
    "wave": "Wave 2",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "cmp-washable-filters",
@@ -1727,7 +1791,8 @@
     "washable air filter",
     "washable air filters",
     "reusable furnace filter"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-central-ac",
@@ -1753,7 +1818,8 @@
     "central ac system",
     "central air conditioning system",
     "central air systems"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "inst-duct-insulation",
@@ -1773,7 +1839,8 @@
     "duct wrap",
     "fiberglass duct wrap",
     "unfaced insulation"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-unit-converter",
@@ -1798,7 +1865,8 @@
     "inches of water to pascals",
     "pa to inches of water",
     "pascal to inches of water"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-purifier-humidifier",
@@ -1822,7 +1890,8 @@
     "air purifier vs humidifier",
     "humidifier air purifier",
     "humidifier and air purifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-ducts-mold",
@@ -1842,7 +1911,8 @@
     "mold in hvac ducts",
     "air conditioner duct",
     "hvac cleaning"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-sensors",
@@ -1860,7 +1930,8 @@
     "remote temperature sensor",
     "wireless temperature sensor",
     "climate control sensor"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-duct-size",
@@ -1886,7 +1957,8 @@
     "hvac ductwork calculator",
     "ductulator chart",
     "hvac duct design"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-btu",
@@ -1909,7 +1981,8 @@
     "what is btu ac unit",
     "what does air conditioner btu mean",
     "what is btu in aircon"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-garage-ac",
@@ -1928,7 +2001,8 @@
     "aircon for shop",
     "warehouse ac",
     "air conditioner for garage"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-whole-house-fan",
@@ -1950,7 +2024,8 @@
     "whole house exhaust fan",
     "house fan installation",
     "whole house fan cost"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "moist-reduce-humidity",
@@ -1973,7 +2048,8 @@
     "too much humidity in house",
     "how do i lower the humidity in my house",
     "what high humidity percentage"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-relative-humidity",
@@ -1992,7 +2068,8 @@
     "what is humidity in weather",
     "how we measure humidity",
     "humidity outside"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-vocs",
@@ -2013,7 +2090,8 @@
     "what does voc stand for",
     "what is a voc",
     "what is hcho"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-diffusers-grilles",
@@ -2035,7 +2113,8 @@
     "ac return vent",
     "linear diffuser",
     "supply and return air duct"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-whole-house-purifier",
@@ -2054,7 +2133,8 @@
     "entire home air purifier",
     "whole home air purifier system",
     "whole home air purification systems"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "safety-smoke-alarms",
@@ -2078,7 +2158,8 @@
     "how many smoke detectors do i need",
     "position of smoke detectors",
     "smoke alarm placement"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-iaq",
@@ -2096,7 +2177,8 @@
     "hazardous air quality",
     "ambient air",
     "air pollution solutions"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "iaq-reduce-dust",
@@ -2118,7 +2200,8 @@
     "how to get rid of dust",
     "how to reduce dust in home",
     "why is my room so dusty"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "vent-exhaust-fans",
@@ -2143,7 +2226,8 @@
     "garage vent fan",
     "garage ventilation fan",
     "wall exhaust fan"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "rev-window-wall-ac",
@@ -2165,7 +2249,8 @@
     "wall mounted ac no outdoor unit",
     "window ac unit",
     "window unit wifi"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-pipe-volume",
@@ -2187,7 +2272,8 @@
     "volume of pipework",
     "what is the approximate inside volume of the pipe",
     "pipeline volume calculator"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-heat-pump",
@@ -2202,7 +2288,8 @@
    "wave": "Wave 3",
    "supporting": [
     "heat pump maintenance"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-coil",
@@ -2222,7 +2309,8 @@
     "evap coil replacement pricing",
     "ac coil replacement",
     "ac evaporator coil replacement"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-thermostats",
@@ -2238,7 +2326,8 @@
    "supporting": [
     "best smart thermostat 2026",
     "thermostat just for heat"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-mini-split",
@@ -2257,7 +2346,8 @@
     "mini split air conditioner installation",
     "how much is a mini split",
     "cheap mini split"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-mold-in-ac",
@@ -2277,7 +2367,8 @@
     "a c mold removal",
     "mildew in air conditioner",
     "mold in ac"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-ionizers",
@@ -2296,7 +2387,8 @@
     "negative ion generator",
     "what does an ionizer do",
     "what is an air ionizer do"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-manometer",
@@ -2313,7 +2405,8 @@
     "what is a manometer",
     "fieldpiece gauges",
     "fieldpiece manometer"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-commercial-hvac",
@@ -2333,7 +2426,8 @@
     "commercial air conditioner",
     "industrial ac unit",
     "industrial air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-condenser",
@@ -2356,7 +2450,8 @@
     "condenser",
     "condenser ac",
     "condenser lines"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-how-dehumidifiers-work",
@@ -2374,7 +2469,8 @@
     "does a dehumidifier cool a room",
     "what do dehumidifiers do",
     "how do dehumidifier work"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-pipe-friction",
@@ -2395,7 +2491,8 @@
     "mannings equation",
     "numero de reynolds",
     "manning's equation"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-cfm",
@@ -2412,7 +2509,8 @@
     "how to calculate cfm",
     "cfm calculation",
     "room airflow"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-vapor-pressure",
@@ -2428,7 +2526,8 @@
    "supporting": [
     "vapor pressure of water",
     "saturation pressure water vapor"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-seer-savings",
@@ -2444,7 +2543,8 @@
    "supporting": [
     "seer savings calculator",
     "how to save on electric bill"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-mini-split-types",
@@ -2461,7 +2561,8 @@
     "mini split cassette",
     "floor mounted mini split",
     "cassette mini split"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-mini-split-heat-pump",
@@ -2476,7 +2577,8 @@
    "wave": "Wave 3",
    "supporting": [
     "disadvantages of mini split systems"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-ventilation",
@@ -2497,7 +2599,8 @@
     "air ventilation",
     "hvac ventilation system",
     "what is ventilation"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cost-ductwork",
@@ -2515,7 +2618,8 @@
     "air duct installation cost",
     "installation of ductwork",
     "changing ductwork"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-fan-coil",
@@ -2530,7 +2634,8 @@
    "wave": "Wave 3",
    "supporting": [
     "fan coil unit"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "vent-plumbing",
@@ -2550,7 +2655,8 @@
     "plumbing vent stack",
     "stack vent",
     "toilet vent pipe"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-inline-fan",
@@ -2569,7 +2675,8 @@
     "duct fans",
     "duct fan",
     "inline duct fan"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-cfm",
@@ -2590,7 +2697,8 @@
     "define cfm",
     "hvac airflow",
     "airflow measurement"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "diy-corsi-rosenthal",
@@ -2603,7 +2711,8 @@
    "volume": 4400,
    "kd": 16.0,
    "wave": "Wave 3",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "cmp-hvac-terms",
@@ -2618,7 +2727,8 @@
    "wave": "Wave 3",
    "supporting": [
     "forced air vs central air"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-pt-chart",
@@ -2634,7 +2744,8 @@
    "supporting": [
     "pt chart 410a",
     "r410a pressure temperature chart"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-pm25",
@@ -2651,7 +2762,8 @@
     "what is pm2.5",
     "pm 2 5",
     "particulate matter define"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-hrv",
@@ -2671,7 +2783,8 @@
     "hrv ventilation system",
     "heat recovery ventilation",
     "heat recovery ventilator"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-desiccant",
@@ -2687,7 +2800,8 @@
    "supporting": [
     "desiccant dehumidification",
     "desiccant dehumidifiers"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-static-pressure",
@@ -2705,7 +2819,8 @@
     "what is external static pressure",
     "what is static pressure",
     "external static pressure"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-filter-direction",
@@ -2722,7 +2837,8 @@
     "air filter in furnace",
     "where is the filter",
     "furnace filter direction"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "res-air-properties",
@@ -2739,7 +2855,8 @@
     "molar mass of air",
     "molar mass air",
     "mol wt of air"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-climate-control",
@@ -2760,7 +2877,8 @@
     "home climate control",
     "climate control air conditioning",
     "climate control systems"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-ac-blowing-warm",
@@ -2775,7 +2893,8 @@
    "wave": "Wave 4",
    "supporting": [
     "ac blowing warm air"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-vav",
@@ -2792,7 +2911,8 @@
     "vav",
     "vav boxes",
     "vavs"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-building-pressure",
@@ -2807,7 +2927,8 @@
    "wave": "Wave 4",
    "supporting": [
     "stack effect"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-cadr",
@@ -2823,7 +2944,8 @@
    "supporting": [
     "cadr",
     "air purifier size"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-condensate-drain",
@@ -2846,7 +2968,8 @@
     "how to clean ac drain line",
     "how to unclog ac drain line",
     "how to unclog air conditioner drain line"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-shr",
@@ -2859,7 +2982,8 @@
    "volume": 1300,
    "kd": 10.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "tool-ach",
@@ -2878,7 +3002,8 @@
     "cfm air exchange calculator",
     "air exchange rate calculator",
     "ach calculator"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-velocity",
@@ -2897,7 +3022,8 @@
     "velocity in pipeline calculator",
     "velocity of pipe calculation",
     "duct velocity"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-blower-motor",
@@ -2910,7 +3036,8 @@
    "volume": 1400,
    "kd": 11.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "moist-increase-humidity",
@@ -2926,7 +3053,8 @@
    "supporting": [
     "how to get more humidity in house",
     "how to increase humidity in house"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-humidifier-dehumidifier",
@@ -2943,7 +3071,8 @@
     "humidifier dehumidifier combo",
     "difference between humidification and dehumidification",
     "humidifier vs dehumidifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-ac-parts",
@@ -2963,7 +3092,8 @@
     "air conditioning parts",
     "parts of air conditioner unit",
     "parts of an air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-uv-purifiers",
@@ -2978,7 +3108,8 @@
    "wave": "Wave 4",
    "supporting": [
     "hvac uv air purifier"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-zoning",
@@ -2993,7 +3124,8 @@
    "wave": "Wave 4",
    "supporting": [
     "zoned ac system"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-cfm-per-ton",
@@ -3006,7 +3138,8 @@
    "volume": 1000,
    "kd": 12.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "eq-dual-fuel",
@@ -3019,7 +3152,8 @@
    "volume": 2900,
    "kd": 24.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "edu-co2-levels",
@@ -3034,7 +3168,8 @@
    "wave": "Wave 4",
    "supporting": [
     "what level of co2 is dangerous"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-furnace-blowing-cold",
@@ -3047,7 +3182,8 @@
    "volume": 1900,
    "kd": 20.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "edu-types-of-hvac",
@@ -3064,7 +3200,8 @@
     "types of hvac systems",
     "types of ac units",
     "types of air conditioning system"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eng-cop",
@@ -3079,7 +3216,8 @@
    "wave": "Wave 4",
    "supporting": [
     "coefficient performance"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "ts-reversing-valve",
@@ -3095,7 +3233,8 @@
    "supporting": [
     "heat pump reversing valve repair",
     "reversing valve"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "cmp-heat-pump-furnace",
@@ -3110,7 +3249,8 @@
    "wave": "Wave 4",
    "supporting": [
     "heat pump vs gas furnace"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "edu-refrigerants",
@@ -3123,7 +3263,8 @@
    "volume": 1000,
    "kd": 22.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "cmp-erv-hrv",
@@ -3136,7 +3277,8 @@
    "volume": 1000,
    "kd": 27.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "eng-air-balancing",
@@ -3151,7 +3293,8 @@
    "wave": "Wave 4",
    "supporting": [
     "airflow balancing"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "tool-static-pressure",
@@ -3164,7 +3307,8 @@
    "volume": 590,
    "kd": 23.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "tool-ventilation-rate",
@@ -3177,7 +3321,8 @@
    "volume": 170,
    "kd": 46.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "edu-evaporative-cooler",
@@ -3192,7 +3337,8 @@
    "wave": "Wave 4",
    "supporting": [
     "evaporative cooler"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-makeup-air",
@@ -3207,7 +3353,8 @@
    "wave": "Wave 4",
    "supporting": [
     "makeup air unit"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "eq-packaged-units",
@@ -3222,7 +3369,8 @@
    "wave": "Wave 4",
    "supporting": [
     "packaged air conditioner"
-   ]
+   ],
+   "source": "keywords"
   },
   {
    "key": "maint-furnace",
@@ -3235,7 +3383,8 @@
    "volume": 0,
    "kd": 0.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
   },
   {
    "key": "ts-error-codes",
@@ -3248,7 +3397,820 @@
    "volume": 0,
    "kd": 0.0,
    "wave": "Wave 4",
-   "supporting": []
+   "supporting": [],
+   "source": "keywords"
+  },
+  {
+   "key": "gap-heat-pump-not-heating",
+   "title": "Heat Pump Not Heating? Diagnosis Guide",
+   "format": "Troubleshooting Guide",
+   "url": "/heating-cooling/heat-pumps/heat-pump-not-heating",
+   "category": "heating-cooling",
+   "subcategory": "heat-pumps",
+   "primaryKeyword": "heat pump not heating",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-mini-split-installation-guide",
+   "title": "Mini-Split Installation Guide: Step by Step",
+   "format": "Installation & Maintenance",
+   "url": "/heating-cooling/mini-splits/mini-split-installation-guide",
+   "category": "heating-cooling",
+   "subcategory": "mini-splits",
+   "primaryKeyword": "mini split installation guide",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-manual-j-load-calculation",
+   "title": "Manual J Load Calculation Explained",
+   "format": "Engineering Guide",
+   "url": "/heating-cooling/sizing-costs/manual-j-load-calculation",
+   "category": "heating-cooling",
+   "subcategory": "sizing-costs",
+   "primaryKeyword": "manual j load calculation",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-manual-s-equipment-selection",
+   "title": "Manual S Equipment Selection Explained",
+   "format": "Engineering Guide",
+   "url": "/heating-cooling/sizing-costs/manual-s-equipment-selection",
+   "category": "heating-cooling",
+   "subcategory": "sizing-costs",
+   "primaryKeyword": "manual s equipment selection",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-heat-loss-calculator",
+   "title": "Heat Loss Calculator (Room by Room)",
+   "format": "Calculator",
+   "url": "/tools/heat-loss-calculator",
+   "category": "heating-cooling",
+   "subcategory": "sizing-costs",
+   "primaryKeyword": "heat loss calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-load-calculation-worksheet",
+   "title": "Heating & Cooling Load Worksheet (Printable)",
+   "format": "Technical Resource",
+   "url": "/resources/load-calculation-worksheet",
+   "category": "heating-cooling",
+   "subcategory": "sizing-costs",
+   "primaryKeyword": "load calculation worksheet",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-heat-pump-balance-point",
+   "title": "Heat Pump Balance Point Explained",
+   "format": "Engineering Guide",
+   "url": "/heating-cooling/heat-pumps/heat-pump-balance-point",
+   "category": "heating-cooling",
+   "subcategory": "heat-pumps",
+   "primaryKeyword": "heat pump balance point",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-multi-zone-mini-split",
+   "title": "Multi-Zone Mini-Split Systems: Design Guide",
+   "format": "Engineering Guide",
+   "url": "/heating-cooling/mini-splits/multi-zone-mini-split",
+   "category": "heating-cooling",
+   "subcategory": "mini-splits",
+   "primaryKeyword": "multi zone mini split",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-superheat-subcooling-calculator",
+   "title": "Superheat & Subcooling Target Calculator",
+   "format": "Calculator",
+   "url": "/tools/superheat-subcooling-calculator",
+   "category": "hvac-troubleshooting",
+   "subcategory": "ac-problems",
+   "primaryKeyword": "superheat subcooling calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-superheat-and-subcooling",
+   "title": "Superheat and Subcooling Explained",
+   "format": "Engineering Guide",
+   "url": "/hvac-troubleshooting/ac-problems/superheat-and-subcooling",
+   "category": "hvac-troubleshooting",
+   "subcategory": "ac-problems",
+   "primaryKeyword": "superheat and subcooling",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-hvac-tune-up-checklist",
+   "title": "What an HVAC Tune-Up Includes",
+   "format": "Educational Guide",
+   "url": "/hvac-troubleshooting/maintenance/hvac-tune-up-checklist",
+   "category": "hvac-troubleshooting",
+   "subcategory": "maintenance",
+   "primaryKeyword": "hvac tune up checklist",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-hvac-diagnostic-tools",
+   "title": "HVAC Diagnostic Tools: Gauges, Clamp Meters & Probes",
+   "format": "Equipment Review",
+   "url": "/hvac-troubleshooting/maintenance/hvac-diagnostic-tools",
+   "category": "hvac-troubleshooting",
+   "subcategory": "maintenance",
+   "primaryKeyword": "hvac diagnostic tools",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-repair-or-replace-ac",
+   "title": "Repair vs Replace: AC, Furnace & Heat Pump Decision Guide",
+   "format": "Comparison",
+   "url": "/hvac-troubleshooting/maintenance/repair-or-replace-ac",
+   "category": "hvac-troubleshooting",
+   "subcategory": "maintenance",
+   "primaryKeyword": "repair or replace ac",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-hvac-maintenance-checklist",
+   "title": "Printable HVAC Maintenance Checklist",
+   "format": "Technical Resource",
+   "url": "/resources/hvac-maintenance-checklist",
+   "category": "hvac-troubleshooting",
+   "subcategory": "maintenance",
+   "primaryKeyword": "hvac maintenance checklist",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-ac-short-cycling",
+   "title": "AC Short Cycling: Causes and Fixes",
+   "format": "Troubleshooting Guide",
+   "url": "/hvac-troubleshooting/ac-problems/ac-short-cycling",
+   "category": "hvac-troubleshooting",
+   "subcategory": "ac-problems",
+   "primaryKeyword": "ac short cycling",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-ac-frozen-coil",
+   "title": "AC Frozen Coil: Why It Happens and What to Do",
+   "format": "Troubleshooting Guide",
+   "url": "/hvac-troubleshooting/ac-problems/ac-frozen-coil",
+   "category": "hvac-troubleshooting",
+   "subcategory": "ac-problems",
+   "primaryKeyword": "ac frozen coil",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-air-purifier-room-size-calculator",
+   "title": "Air Purifier Room Size & CADR Calculator",
+   "format": "Calculator",
+   "url": "/tools/air-purifier-room-size-calculator",
+   "category": "indoor-air-quality",
+   "subcategory": "air-purifiers",
+   "primaryKeyword": "air purifier room size calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-indoor-air-quality-terms",
+   "title": "Indoor Air Quality Glossary",
+   "format": "Technical Resource",
+   "url": "/resources/indoor-air-quality-terms",
+   "category": "indoor-air-quality",
+   "subcategory": "pollutants",
+   "primaryKeyword": "indoor air quality terms",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-1-inch-vs-4-inch-filter",
+   "title": "1-Inch vs 4-Inch Air Filters",
+   "format": "Comparison",
+   "url": "/indoor-air-quality/air-filters/1-inch-vs-4-inch-filter",
+   "category": "indoor-air-quality",
+   "subcategory": "air-filters",
+   "primaryKeyword": "1 inch vs 4 inch filter",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-media-filter-cabinet-installation",
+   "title": "Media Filter Cabinet Installation",
+   "format": "Installation & Maintenance",
+   "url": "/indoor-air-quality/air-filters/media-filter-cabinet-installation",
+   "category": "indoor-air-quality",
+   "subcategory": "air-filters",
+   "primaryKeyword": "media filter cabinet installation",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-dew-point-calculator",
+   "title": "Dew Point Calculator",
+   "format": "Calculator",
+   "url": "/tools/dew-point-calculator",
+   "category": "climate-moisture",
+   "subcategory": "humidity",
+   "primaryKeyword": "dew point calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-psychrometric-calculator",
+   "title": "Psychrometric Calculator: Humidity Ratio, Dew Point, Enthalpy",
+   "format": "Calculator",
+   "url": "/tools/psychrometric-calculator",
+   "category": "climate-moisture",
+   "subcategory": "humidity",
+   "primaryKeyword": "psychrometric calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-psychrometric-chart",
+   "title": "How to Read a Psychrometric Chart",
+   "format": "Engineering Guide",
+   "url": "/climate-moisture/humidity/psychrometric-chart",
+   "category": "climate-moisture",
+   "subcategory": "humidity",
+   "primaryKeyword": "psychrometric chart",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-dew-point-vs-relative-humidity",
+   "title": "Dew Point vs Relative Humidity",
+   "format": "Comparison",
+   "url": "/climate-moisture/humidity/dew-point-vs-relative-humidity",
+   "category": "climate-moisture",
+   "subcategory": "humidity",
+   "primaryKeyword": "dew point vs relative humidity",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-bathroom-dehumidifier",
+   "title": "Bathroom Dehumidifiers vs Exhaust Fans",
+   "format": "Comparison",
+   "url": "/climate-moisture/dehumidifiers/bathroom-dehumidifier",
+   "category": "climate-moisture",
+   "subcategory": "dehumidifiers",
+   "primaryKeyword": "bathroom dehumidifier",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-garage-dehumidifier",
+   "title": "Garage Dehumidifiers: Sizing and Placement",
+   "format": "Equipment Review",
+   "url": "/climate-moisture/dehumidifiers/garage-dehumidifier",
+   "category": "climate-moisture",
+   "subcategory": "dehumidifiers",
+   "primaryKeyword": "garage dehumidifier",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-dehumidifier-not-collecting-water",
+   "title": "Dehumidifier Not Collecting Water: Troubleshooting",
+   "format": "Troubleshooting Guide",
+   "url": "/climate-moisture/dehumidifiers/dehumidifier-not-collecting-water",
+   "category": "climate-moisture",
+   "subcategory": "dehumidifiers",
+   "primaryKeyword": "dehumidifier not collecting water",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-thermostat-wiring",
+   "title": "Thermostat Wiring & Installation Guide",
+   "format": "Installation & Maintenance",
+   "url": "/hvac-equipment/controls/thermostat-wiring",
+   "category": "hvac-equipment",
+   "subcategory": "controls",
+   "primaryKeyword": "thermostat wiring",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-ac-capacitor-failure",
+   "title": "Capacitor & Contactor Failure Signs",
+   "format": "Troubleshooting Guide",
+   "url": "/hvac-equipment/controls/ac-capacitor-failure",
+   "category": "hvac-equipment",
+   "subcategory": "controls",
+   "primaryKeyword": "ac capacitor failure",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-hvac-glossary",
+   "title": "HVAC Glossary: Terms and Abbreviations",
+   "format": "Technical Resource",
+   "url": "/resources/hvac-glossary",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "hvac glossary",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-carrier-serial-number-lookup",
+   "title": "Carrier Serial Number Lookup: Find Age",
+   "format": "Technical Resource",
+   "url": "/resources/carrier-serial-number-lookup",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "carrier serial number lookup",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-trane-serial-number-lookup",
+   "title": "Trane Serial Number Lookup: Find Age",
+   "format": "Technical Resource",
+   "url": "/resources/trane-serial-number-lookup",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "trane serial number lookup",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-lennox-serial-number-lookup",
+   "title": "Lennox Serial Number Lookup: Find Age",
+   "format": "Technical Resource",
+   "url": "/resources/lennox-serial-number-lookup",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "lennox serial number lookup",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-goodman-serial-number-age",
+   "title": "Goodman Serial Number Lookup: Find Age",
+   "format": "Technical Resource",
+   "url": "/resources/goodman-serial-number-age",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "goodman serial number age",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-york-serial-number-lookup",
+   "title": "York Serial Number Lookup: Find Age",
+   "format": "Technical Resource",
+   "url": "/resources/york-serial-number-lookup",
+   "category": "hvac-equipment",
+   "subcategory": "instruments",
+   "primaryKeyword": "york serial number lookup",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-fan-laws",
+   "title": "Fan Laws Explained (CFM, Pressure, Power)",
+   "format": "Engineering Guide",
+   "url": "/hvac-equipment/air-handlers/fan-laws",
+   "category": "hvac-equipment",
+   "subcategory": "air-handlers",
+   "primaryKeyword": "fan laws",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-fan-law-calculator",
+   "title": "Fan Law Calculator",
+   "format": "Calculator",
+   "url": "/tools/fan-law-calculator",
+   "category": "hvac-equipment",
+   "subcategory": "air-handlers",
+   "primaryKeyword": "fan law calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-refrigerant-types",
+   "title": "Refrigerant Types Chart (R-22, R-410A, R-454B, R-32)",
+   "format": "Technical Resource",
+   "url": "/resources/refrigerant-types",
+   "category": "hvac-equipment",
+   "subcategory": "coils-refrigerant",
+   "primaryKeyword": "refrigerant types",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-flex-duct-vs-metal-duct",
+   "title": "Flex Duct vs Rigid Metal Duct",
+   "format": "Comparison",
+   "url": "/airflow-ducts/duct-design/flex-duct-vs-metal-duct",
+   "category": "airflow-ducts",
+   "subcategory": "duct-design",
+   "primaryKeyword": "flex duct vs metal duct",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-available-static-pressure",
+   "title": "Available Static Pressure (ASP) Explained",
+   "format": "Engineering Guide",
+   "url": "/airflow-ducts/static-pressure/available-static-pressure",
+   "category": "airflow-ducts",
+   "subcategory": "static-pressure",
+   "primaryKeyword": "available static pressure",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-total-effective-length",
+   "title": "Total Effective Length & Fitting Equivalent Lengths",
+   "format": "Engineering Guide",
+   "url": "/airflow-ducts/duct-design/total-effective-length",
+   "category": "airflow-ducts",
+   "subcategory": "duct-design",
+   "primaryKeyword": "total effective length",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-total-effective-length-calculator",
+   "title": "Total Effective Length (TEL) Calculator",
+   "format": "Calculator",
+   "url": "/tools/total-effective-length-calculator",
+   "category": "airflow-ducts",
+   "subcategory": "duct-design",
+   "primaryKeyword": "total effective length calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-return-air-sizing",
+   "title": "Return Air Sizing: Grilles and Ducts",
+   "format": "Engineering Guide",
+   "url": "/airflow-ducts/air-distribution/return-air-sizing",
+   "category": "airflow-ducts",
+   "subcategory": "air-distribution",
+   "primaryKeyword": "return air sizing",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-return-grille-size-calculator",
+   "title": "Return Grille Size Calculator",
+   "format": "Calculator",
+   "url": "/tools/return-grille-size-calculator",
+   "category": "airflow-ducts",
+   "subcategory": "air-distribution",
+   "primaryKeyword": "return grille size calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-transfer-grille-sizing",
+   "title": "Transfer Grilles & Jumper Ducts: Sizing Room by Room",
+   "format": "Installation & Maintenance",
+   "url": "/airflow-ducts/air-distribution/transfer-grille-sizing",
+   "category": "airflow-ducts",
+   "subcategory": "air-distribution",
+   "primaryKeyword": "transfer grille sizing",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-duct-leakage-test",
+   "title": "Duct Leakage Testing: Methods and Targets",
+   "format": "Engineering Guide",
+   "url": "/airflow-ducts/duct-care/duct-leakage-test",
+   "category": "airflow-ducts",
+   "subcategory": "duct-care",
+   "primaryKeyword": "duct leakage test",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-velocity-pressure",
+   "title": "Velocity Pressure, Static Pressure & Total Pressure",
+   "format": "Engineering Guide",
+   "url": "/airflow-ducts/duct-design/velocity-pressure",
+   "category": "airflow-ducts",
+   "subcategory": "duct-design",
+   "primaryKeyword": "velocity pressure",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-duct-fitting-equivalent-length",
+   "title": "Duct Fittings Equivalent Length Table",
+   "format": "Technical Resource",
+   "url": "/resources/duct-fitting-equivalent-length",
+   "category": "airflow-ducts",
+   "subcategory": "duct-design",
+   "primaryKeyword": "duct fitting equivalent length",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-bathroom-fan-not-working",
+   "title": "Bathroom Fan Not Working or Not Venting",
+   "format": "Troubleshooting Guide",
+   "url": "/ventilation/exhaust/bathroom-fan-not-working",
+   "category": "ventilation",
+   "subcategory": "exhaust",
+   "primaryKeyword": "bathroom fan not working",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-ashrae-62.2-ventilation-table",
+   "title": "ASHRAE 62.2 Ventilation Rate Table",
+   "format": "Technical Resource",
+   "url": "/resources/ashrae-62.2-ventilation-table",
+   "category": "ventilation",
+   "subcategory": "erv-hrv",
+   "primaryKeyword": "ashrae 62.2 ventilation table",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-blower-door-test",
+   "title": "Blower Door Testing & ACH50 Explained",
+   "format": "Engineering Guide",
+   "url": "/ventilation/fundamentals/blower-door-test",
+   "category": "ventilation",
+   "subcategory": "fundamentals",
+   "primaryKeyword": "blower door test",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-balanced-ventilation",
+   "title": "Exhaust-Only vs Supply vs Balanced Ventilation",
+   "format": "Comparison",
+   "url": "/ventilation/fundamentals/balanced-ventilation",
+   "category": "ventilation",
+   "subcategory": "fundamentals",
+   "primaryKeyword": "balanced ventilation",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-erv-installation",
+   "title": "ERV and HRV Installation & Balancing",
+   "format": "Installation & Maintenance",
+   "url": "/ventilation/erv-hrv/erv-installation",
+   "category": "ventilation",
+   "subcategory": "erv-hrv",
+   "primaryKeyword": "erv installation",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-attic-ventilation-calculator",
+   "title": "Attic Ventilation Calculator (Net Free Area)",
+   "format": "Calculator",
+   "url": "/tools/attic-ventilation-calculator",
+   "category": "ventilation",
+   "subcategory": "attic-whole-house",
+   "primaryKeyword": "attic ventilation calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-heat-transfer-basics",
+   "title": "Heat Transfer Basics: Conduction, Convection, Radiation",
+   "format": "Educational Guide",
+   "url": "/climate-moisture/humidity/heat-transfer-basics",
+   "category": "climate-moisture",
+   "subcategory": "humidity",
+   "primaryKeyword": "heat transfer basics",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-r-value-vs-u-value",
+   "title": "R-Value and U-Value Explained",
+   "format": "Educational Guide",
+   "url": "/heating-cooling/hvac-basics/r-value-vs-u-value",
+   "category": "heating-cooling",
+   "subcategory": "hvac-basics",
+   "primaryKeyword": "r value vs u value",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-r-value-calculator",
+   "title": "R-Value Calculator for Wall and Ceiling Assemblies",
+   "format": "Calculator",
+   "url": "/tools/r-value-calculator",
+   "category": "heating-cooling",
+   "subcategory": "hvac-basics",
+   "primaryKeyword": "r value calculator",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
+  },
+  {
+   "key": "gap-degree-days",
+   "title": "Heating & Cooling Degree Days Explained",
+   "format": "Educational Guide",
+   "url": "/heating-cooling/hvac-basics/degree-days",
+   "category": "heating-cooling",
+   "subcategory": "hvac-basics",
+   "primaryKeyword": "degree days",
+   "volume": 0,
+   "kd": null,
+   "wave": "Wave 2",
+   "supporting": [],
+   "source": "gap"
   }
  ]
 }

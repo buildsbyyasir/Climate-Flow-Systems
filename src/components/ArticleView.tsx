@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import type { Article } from '@/content/types';
+import type { Article, Block } from '@/content/types';
 import { isPublished } from '@/lib/site';
 import { AdSlot } from './AdSlot';
 import { Comments } from './Comments';
@@ -26,26 +26,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
             <ol>{toc.map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}{a.faqs.length > 0 && <li><a href="#faq">FAQs</a></li>}</ol>
           </nav>
         )}
-        {a.blocks.map((b, i) => {
-          switch (b.type) {
-            case 'h2': return <h2 key={i} id={b.id}>{b.text}</h2>;
-            case 'h3': return <h3 key={i}>{b.text}</h3>;
-            case 'p': return <p key={i}>{b.text}</p>;
-            case 'ul': return <ul key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ul>;
-            case 'ol': return <ol key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ol>;
-            case 'table': return (
-              <div className="table-wrap" key={i}><table>
-                {b.caption && <caption>{b.caption}</caption>}
-                <thead><tr>{b.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
-                <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => k === 0 ? <th key={k} scope="row" style={{ fontWeight: 600 }}>{c}</th> : <td key={k}>{c}</td>)}</tr>)}</tbody>
-              </table></div>
-            );
-            case 'callout': return <div key={i} className={`callout ${b.tone}`} role={b.tone === 'safety' ? 'note' : undefined}><strong>{b.title}.</strong> {b.text}</div>;
-            case 'formula': return <div key={i} className="formula">{b.lines.map((l) => <span key={l}>{l}</span>)}{b.where && <small>{b.where}</small>}</div>;
-            case 'figure': return <figure key={i}><Diagram name={b.diagram} /><figcaption>{b.caption}</figcaption></figure>;
-            case 'ad': return <AdSlot key={i} />;
-          }
-        })}
+        <Blocks blocks={a.blocks} />
         {a.faqs.length > 0 && (
           <>
             <h2 id="faq">FAQs</h2>
@@ -71,4 +52,31 @@ export function RelatedBox({ links, title = 'Related tools & guides' }: { links:
   const live = links.filter((l) => isPublished(l.href));
   if (!live.length) return null;
   return <div className="sidebox"><h2>{title}</h2><ul>{live.map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}</ul></div>;
+}
+
+export function Blocks({ blocks }: { blocks: Block[] }) {
+  return (
+    <>
+        {blocks.map((b, i) => {
+          switch (b.type) {
+            case 'h2': return <h2 key={i} id={b.id}>{b.text}</h2>;
+            case 'h3': return <h3 key={i}>{b.text}</h3>;
+            case 'p': return <p key={i}>{b.text}</p>;
+            case 'ul': return <ul key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ul>;
+            case 'ol': return <ol key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ol>;
+            case 'table': return (
+              <div className="table-wrap" key={i}><table>
+                {b.caption && <caption>{b.caption}</caption>}
+                <thead><tr>{b.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+                <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => k === 0 ? <th key={k} scope="row" style={{ fontWeight: 600 }}>{c}</th> : <td key={k}>{c}</td>)}</tr>)}</tbody>
+              </table></div>
+            );
+            case 'callout': return <div key={i} className={`callout ${b.tone}`} role={b.tone === 'safety' ? 'note' : undefined}><strong>{b.title}.</strong> {b.text}</div>;
+            case 'formula': return <div key={i} className="formula">{b.lines.map((l) => <span key={l}>{l}</span>)}{b.where && <small>{b.where}</small>}</div>;
+            case 'figure': return <figure key={i}><Diagram name={b.diagram} /><figcaption>{b.caption}</figcaption></figure>;
+            case 'ad': return <AdSlot key={i} />;
+          }
+        })}
+    </>
+  );
 }

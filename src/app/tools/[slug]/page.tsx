@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { RelatedBox } from '@/components/ArticleView';
+import { Blocks, RelatedBox } from '@/components/ArticleView';
 import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { Comments } from '@/components/Comments';
@@ -7,7 +7,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { ToolForm } from '@/components/ToolForm';
 import { TOOLS, toolBySlug } from '@/lib/calc/tools';
 import { category } from '@/lib/site';
-import { pageMeta, toolLd } from '@/lib/seo';
+import { faqLd, pageMeta, toolLd } from '@/lib/seo';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => TOOLS.map((t) => ({ slug: t.slug }));
@@ -25,6 +25,7 @@ export default async function ToolPage({ params }: P) {
   return (
     <div className="container">
       <JsonLd data={toolLd({ title: t.title, description: t.description, path })} />
+      {t.faqs?.length ? <JsonLd data={faqLd(t.faqs)} /> : null}
       <Breadcrumbs crumbs={[{ name: 'Tools', path: '/tools' }, { name: t.h1.split(':')[0], path }]} />
       <div className="layout">
         <article className="primary prose">
@@ -41,6 +42,8 @@ export default async function ToolPage({ params }: P) {
           <AdSlot />
           <h2 id="assumptions">Assumptions and limits</h2>
           <ul>{t.assumptions.map((a) => <li key={a}>{a}</li>)}</ul>
+          {t.guide && <Blocks blocks={t.guide} />}
+          {t.faqs?.length ? (<><h2 id="faq">FAQs</h2>{t.faqs.map((f, i) => <details key={f.q} open={i === 0}><summary>{f.q}</summary><p style={{ margin: '10px 0 0' }}>{f.a}</p></details>)}</>) : null}
           <h2 id="references" style={{ fontSize: 18 }}>References</h2>
           <ul>{t.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
           <Comments path={path} />

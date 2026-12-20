@@ -12,6 +12,10 @@ test('every URL in the inventory is unique (no cannibalizing duplicates)', () =>
 test('every primary keyword maps to exactly one page', () => {
   assert.equal(new Set(PAGES.map((p) => p.primaryKeyword)).size, PAGES.length);
 });
+test('every category carries all eight content formats', () => {
+  const eight = ['Calculator', 'Educational Guide', 'Engineering Guide', 'Troubleshooting Guide', 'Equipment Review', 'Comparison', 'Installation & Maintenance', 'Technical Resource'];
+  for (const c of CATEGORIES) for (const f of eight) assert.ok(PAGES.some((p) => p.category === c.slug && p.format === f), `${c.slug} lacks ${f}`);
+});
 test('seven main categories, each with subcategories', () => {
   assert.equal(CATEGORIES.length, 7);
   for (const c of CATEGORIES) assert.ok(subcategoriesOf(c.slug).length > 0, c.slug);
