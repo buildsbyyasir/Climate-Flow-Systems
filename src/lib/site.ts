@@ -1,4 +1,10 @@
-import inventory from '@/data/inventory.json';
+import taxonomy from '@/data/inventory.json';
+import pages1 from '@/data/pages-1.json';
+import pages2 from '@/data/pages-2.json';
+import pages3 from '@/data/pages-3.json';
+
+/** The page inventory is split across two files only to keep each under upload size limits. */
+const inventory = { ...taxonomy, pages: [...pages1, ...pages2, ...pages3] };
 import { ARTICLES } from '@/content/articles';
 import { RESOURCES } from '@/content/resources';
 import { TOOLS } from '@/lib/calc/tools';
