@@ -1,6 +1,7 @@
 import type { Article } from './types';
 import { WAVE1A } from './wave1a';
 import { WAVE1B } from './wave1b';
+import { WAVE1C } from './wave1c';
 
 const D = '2026-12-20';
 
@@ -299,4 +300,4 @@ const CORE: Record<string, Article> = {
   },
 };
 
-export const ARTICLES: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B };
+export const ARTICLES: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C };
