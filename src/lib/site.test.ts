@@ -1,0 +1,40 @@
+/* Content integrity checks: npx tsx --test src/lib/site.test.ts */
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { PAGES, CATEGORIES, subcategoriesOf, publishedPages } from './site';
+import { ARTICLES } from '../content/articles';
+import { RESOURCES } from '../content/resources';
+import { TOOLS } from './calc/tools';
+
+test('every URL in the inventory is unique (no cannibalizing duplicates)', () => {
+  assert.equal(new Set(PAGES.map((p) => p.url)).size, PAGES.length);
+});
+test('every primary keyword maps to exactly one page', () => {
+  assert.equal(new Set(PAGES.map((p) => p.primaryKeyword)).size, PAGES.length);
+});
+test('seven main categories, each with subcategories', () => {
+  assert.equal(CATEGORIES.length, 7);
+  for (const c of CATEGORIES) assert.ok(subcategoriesOf(c.slug).length > 0, c.slug);
+});
+test('every article and resource URL exists in the inventory', () => {
+  const urls = new Set(PAGES.map((p) => p.url));
+  for (const u of [...Object.keys(ARTICLES), ...Object.keys(RESOURCES)]) assert.ok(urls.has(u), `not in inventory: ${u}`);
+});
+test('every tool URL exists in the inventory', () => {
+  const urls = new Set(PAGES.map((p) => p.url));
+  for (const t of TOOLS) assert.ok(urls.has(`/tools/${t.slug}`), t.slug);
+});
+test('internal links inside content point to published pages or hubs', () => {
+  const published = new Set(publishedPages().map((p) => p.url));
+  const hubs = new Set(['/tools', '/resources', ...CATEGORIES.map((c) => `/${c.slug}`), ...CATEGORIES.flatMap((c) => subcategoriesOf(c.slug).map((s) => `/${c.slug}/${s.slug}`))]);
+  // Article links must resolve. Tool links may name planned pages: the UI hides unpublished links until they go live.
+  const links = Object.values(ARTICLES).flatMap((a) => a.related.map((r) => r.href));
+  assert.deepEqual(links.filter((h) => !published.has(h) && !hubs.has(h)), []);
+  for (const t of TOOLS) assert.ok(t.related.some((r) => published.has(r.href)), `${t.slug} has no live related link`);
+});
+test('article metadata lengths are sane', () => {
+  for (const [u, a] of Object.entries(ARTICLES)) {
+    assert.ok(a.seoTitle.length <= 65, `${u} title ${a.seoTitle.length}`);
+    assert.ok(a.description.length >= 70 && a.description.length <= 165, `${u} description ${a.description.length}`);
+  }
+});

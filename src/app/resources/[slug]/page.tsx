@@ -1,0 +1,44 @@
+import { notFound } from 'next/navigation';
+import { AdSlot } from '@/components/AdSlot';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { JsonLd } from '@/components/JsonLd';
+import { RESOURCES } from '@/content/resources';
+import { articleLd, pageMeta } from '@/lib/seo';
+
+export const dynamicParams = false;
+export const generateStaticParams = () => Object.keys(RESOURCES).map((u) => ({ slug: u.split('/').pop()! }));
+type P = { params: Promise<{ slug: string }> };
+const D = '2026-12-20';
+
+export async function generateMetadata({ params }: P) {
+  const path = `/resources/${(await params).slug}`;
+  const r = RESOURCES[path];
+  return r ? pageMeta({ title: r.seoTitle, description: r.description, path, type: 'article' }) : {};
+}
+
+export default async function ResourcePage({ params }: P) {
+  const path = `/resources/${(await params).slug}`;
+  const r = RESOURCES[path];
+  if (!r) notFound();
+  return (
+    <div className="container">
+      <JsonLd data={articleLd({ title: r.title, description: r.description, path, published: D, modified: D })} />
+      <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: r.title.split(':')[0], path }]} />
+      <article className="prose" style={{ maxWidth: 900, paddingBottom: 64 }}>
+        <span className="pill">Technical Resource</span>
+        <h1>{r.title}</h1>
+        <p className="intro">{r.intro}</p>
+        <div className="table-wrap"><table>
+          <caption>{r.table.caption}</caption>
+          <thead><tr>{r.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
+          <tbody>{r.table.rows.map((row) => <tr key={row[0]}>{row.map((c, i) => i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>)}</tr>)}</tbody>
+        </table></div>
+        <h2>Notes</h2>
+        <ul>{r.notes.map((n) => <li key={n}>{n}</li>)}</ul>
+        <AdSlot />
+        <h2 style={{ fontSize: 18 }}>References</h2>
+        <ul>{r.references.map((x) => <li key={x} style={{ fontSize: 14 }}>{x}</li>)}</ul>
+      </article>
+    </div>
+  );
+}

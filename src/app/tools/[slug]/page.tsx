@@ -1,0 +1,52 @@
+import { notFound } from 'next/navigation';
+import { RelatedBox } from '@/components/ArticleView';
+import { AdSlot } from '@/components/AdSlot';
+import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { Comments } from '@/components/Comments';
+import { JsonLd } from '@/components/JsonLd';
+import { ToolForm } from '@/components/ToolForm';
+import { TOOLS, toolBySlug } from '@/lib/calc/tools';
+import { category } from '@/lib/site';
+import { pageMeta, toolLd } from '@/lib/seo';
+
+export const dynamicParams = false;
+export const generateStaticParams = () => TOOLS.map((t) => ({ slug: t.slug }));
+type P = { params: Promise<{ slug: string }> };
+
+export async function generateMetadata({ params }: P) {
+  const t = toolBySlug((await params).slug);
+  return t ? pageMeta({ title: t.title, description: t.description, path: `/tools/${t.slug}` }) : {};
+}
+
+export default async function ToolPage({ params }: P) {
+  const t = toolBySlug((await params).slug);
+  if (!t) notFound();
+  const path = `/tools/${t.slug}`;
+  return (
+    <div className="container">
+      <JsonLd data={toolLd({ title: t.title, description: t.description, path })} />
+      <Breadcrumbs crumbs={[{ name: 'Tools', path: '/tools' }, { name: t.h1.split(':')[0], path }]} />
+      <div className="layout">
+        <article className="primary prose">
+          <span className="pill">Calculator · {category(t.category)?.name}</span>
+          <h1>{t.h1}</h1>
+          <p className="intro">{t.description}</p>
+          {/* No ad units inside or adjacent to the calculator. */}
+          <ToolForm slug={t.slug} />
+          <h2 id="formula">Formula</h2>
+          <div className="formula">{t.formula.map((f) => <span key={f}>{f}</span>)}</div>
+          <p>{t.explanation}</p>
+          <h2 id="example">Worked example</h2>
+          <p>{t.example}</p>
+          <AdSlot />
+          <h2 id="assumptions">Assumptions and limits</h2>
+          <ul>{t.assumptions.map((a) => <li key={a}>{a}</li>)}</ul>
+          <h2 id="references" style={{ fontSize: 18 }}>References</h2>
+          <ul>{t.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
+          <Comments path={path} />
+        </article>
+        <aside><RelatedBox links={t.related} /><AdSlot variant="sidebar" /></aside>
+      </div>
+    </div>
+  );
+}

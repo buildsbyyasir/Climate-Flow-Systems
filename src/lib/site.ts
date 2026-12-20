@@ -1,0 +1,47 @@
+import inventory from '@/data/inventory.json';
+import { ARTICLES } from '@/content/articles';
+import { RESOURCES } from '@/content/resources';
+import { TOOLS } from '@/lib/calc/tools';
+
+export const SITE = {
+  name: 'ClimateFlowSystems',
+  domain: 'climateflowsystems.com',
+  url: (process.env.NEXT_PUBLIC_SITE_URL || 'https://climateflowsystems.com').replace(/\/$/, ''),
+  tagline: 'Engineering Knowledge for Climate, Airflow & Flow Systems',
+  description: 'Engineering guides, calculators and technical references for HVAC, airflow, ventilation, indoor air quality and moisture control.',
+};
+
+export type Category = { slug: string; name: string };
+export type Subcategory = { slug: string; name: string };
+export type PlannedPage = (typeof inventory.pages)[number];
+
+/** Short labels used in the main navigation bar (the reference design's wording). */
+export const NAV_LABEL: Record<string, string> = {
+  'indoor-air-quality': 'Indoor Air Quality',
+  'heating-cooling': 'Heating & Cooling',
+  'hvac-troubleshooting': 'HVAC Repair & Maintenance',
+  'climate-moisture': 'Climate & Moisture',
+  'hvac-equipment': 'Equipment & Components',
+  'airflow-ducts': 'Airflow & Duct Systems',
+  ventilation: 'Ventilation Systems',
+};
+
+export const CATEGORIES: Category[] = inventory.categories;
+export const subcategoriesOf = (cat: string): Subcategory[] => (inventory.subcategories as Record<string, Subcategory[]>)[cat] ?? [];
+export const category = (slug: string) => CATEGORIES.find((c) => c.slug === slug);
+export const subcategory = (cat: string, sub: string) => subcategoriesOf(cat).find((s) => s.slug === sub);
+
+/** A page is published only when real content exists for its URL. Planned pages are never routed or indexed. */
+const contentUrls = new Set<string>([
+  ...Object.keys(ARTICLES),
+  ...TOOLS.map((t) => `/tools/${t.slug}`),
+  ...Object.keys(RESOURCES),
+]);
+export const isPublished = (url: string) => contentUrls.has(url);
+
+export const PAGES = inventory.pages.map((p) => ({ ...p, published: isPublished(p.url) }));
+export const pagesIn = (cat: string, sub?: string) => PAGES.filter((p) => p.category === cat && (!sub || p.subcategory === sub));
+export const pageByUrl = (url: string) => PAGES.find((p) => p.url === url);
+export const publishedPages = () => PAGES.filter((p) => p.published);
+
+export const absolute = (path: string) => `${SITE.url}${path === '/' ? '' : path}`;
