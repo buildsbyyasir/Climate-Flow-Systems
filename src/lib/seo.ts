@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { SITE, absolute } from './site';
+import { INDEXABLE, SITE, absolute } from './site';
 
 export function pageMeta(opts: { title: string; description: string; path: string; type?: 'website' | 'article'; noindex?: boolean; modified?: string }): Metadata {
   const url = absolute(opts.path);
@@ -7,7 +7,7 @@ export function pageMeta(opts: { title: string; description: string; path: strin
     title: opts.title,
     description: opts.description,
     alternates: { canonical: url },
-    robots: opts.noindex ? { index: false, follow: true } : undefined,
+    robots: !INDEXABLE ? { index: false, follow: false } : opts.noindex ? { index: false, follow: true } : undefined,
     openGraph: { type: opts.type ?? 'website', url, title: opts.title, description: opts.description, siteName: SITE.name, locale: 'en_US', ...(opts.modified ? { modifiedTime: opts.modified } : {}) },
     twitter: { card: 'summary_large_image', title: opts.title, description: opts.description },
   };

@@ -53,4 +53,7 @@ export const pagesIn = (cat: string, sub?: string) => PAGES.filter((p) => p.cate
 export const pageByUrl = (url: string) => PAGES.find((p) => p.url === url);
 export const publishedPages = () => PAGES.filter((p) => p.published);
 
+/** Indexing stays off until the site is live on its own domain (set ALLOW_INDEXING=1 in Vercel production then). */
+export const INDEXABLE = process.env.ALLOW_INDEXING === '1';
+
 export const absolute = (path: string) => `${SITE.url}${path === '/' ? '' : path}`;

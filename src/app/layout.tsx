@@ -5,7 +5,7 @@ import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { JsonLd } from '@/components/JsonLd';
-import { SITE } from '@/lib/site';
+import { INDEXABLE, SITE } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
 
 const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   applicationName: SITE.name,
   alternates: { canonical: SITE.url },
   openGraph: { siteName: SITE.name, locale: 'en_US', type: 'website' },
-  robots: { index: true, follow: true },
+  robots: INDEXABLE ? { index: true, follow: true } : { index: false, follow: false },
 };
 
 export const viewport: Viewport = { themeColor: '#0E2A47', width: 'device-width', initialScale: 1 };
