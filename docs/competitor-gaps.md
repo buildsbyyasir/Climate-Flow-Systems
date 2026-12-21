@@ -371,3 +371,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | BTU calculator | Chart only | Full ENERGY STAR chart, worked adjustments, oversizing, CEER cost estimate |
 | Flow rate calculator | Formula only | Area tables, traverse method, heat equations, hydronic and fan-check examples |
 | Duct size calculator | Ductulator only | Sizing table from formula, ASP/TEL input, velocity limits, worked system |
+
+## Batch 18 (2026-12-21) — calculator guides
+| Calculator | Gap in typical ranking pages | Filled with |
+|---|---|---|
+| Dehumidifier size | Square-foot charts only; old pint ratings | Grain-based load table, ENERGY STAR 2019 rating crosswalk, IEF energy, worked basement |
+| HVAC unit converter | Bare factors | Power/energy/pressure/flow/temperature tables, COP, $/MMBtu fuel comparison |
+| Pipe volume | Single pipe type | Type L/M, steel and PEX tables, glycol fill, radiant and baseboard examples |
+| CFM | ACH-only | Load method table, proportional room airflow, cfm/ton, altitude, furnace rise |
+| Air changes per hour | No ACH50 distinction | Dilution time table, ACH50/N-factor, IECC limits, CADR eACH, tracer method |
+| Ventilation rate | Formula only | 62.2 table, infiltration credit, strategies, annual ventilation energy, sone limits |
+| Static pressure | Generic advice | Rating targets (sourced), BPA blower table chart, port locations, diagnosis table |
+| Air velocity | Air only | Duct velocity/VP tables, copper velocity limits (CDA), gpm limits table |
+| Darcy–Weisbach | Theory only | Type L head-loss table with Hazen–Williams comparison, temperature effect, pump example |
+| SEER2 savings | Old SEER numbers | DOE 2023 regional minimums, SEER→SEER2 conversion, cost table, hours from bills |
