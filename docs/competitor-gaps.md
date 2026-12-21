@@ -412,3 +412,20 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | /resources/york-serial-number-lookup | Month letters presented with false certainty | Agreed A–H vs disputed K–N table, repeating year letters, Bosch ownership, York 90-day rule chart |
 | /heating-cooling/air-conditioners/ac-brands | Rankings without data; parent companies hidden | Six corporate families with cited ownership, DOE 2023 SEER2 chart, tier table, warranty comparison, quote checklist |
 | /indoor-air-quality/air-purifiers/air-purifier-brands | Coverage claims compared on different ACH bases | CADR × 1.55 method, computed room sizes, airflow vs CADR for IQAir and Austin Air, Honeywell licensing and filters, CARB ozone rule, Molekule NAD/NARB record |
+
+## Batch 21 (73-page plan, first 10 High-priority pages)
+
+Competitor pages seen in this batch's searches: space heater and infrared heater guides from Bob Vila, Sylvane, Abt, NBC Select and This Old House (search snippets only). For the other pages, the second column lists what was missing from the search results and reference pages read during research; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/space-heaters/space-heater-buying-guide | Retail guides call oil-filled and infrared heaters “most energy efficient”; sizing by square foot only | 100% conversion fact with DOE context, computed heat-loss chart vs the 1,500 W plug-in limit, amps table, running cost at EIA 2026 price, NFPA/CPSC safety numbers |
+| /heating-cooling/space-heaters/garage-heater | No heat-loss method for garages; circuit sizing and garage fuel-gas rules rarely explained | Worked 24 × 24 ft heat loss (insulated vs uninsulated vs leaky door), NEC 424 125% table, IFGC 18-in rule, 40 CFR 279.23 used-oil conditions |
+| /heating-cooling/space-heaters/infrared-heater | “Far infrared” used loosely; no physics | CIE IR-A/B/C bands, Wien and Stefan–Boltzmann computed chart and table, mean radiant/operative temperature, ICNIRP eye note, no health claims |
+| /heating-cooling/boilers-radiant/radiant-floor-heating | Output limits and design steps missing; repair content thin | 66–84°F comfort limit, q ≈ 2 × ΔT output chart, loop design example with CoolProp 500-factor corrections, troubleshooting table |
+| /hvac-equipment/coils-refrigerant/ac-freon | “Freon” used for every refrigerant; phasedown dates mixed up | Trademark note, R-22/R-410A/R-454B/R-32 table with GWP and safety class, AIM allowance chart, Section 608 sales rule, diagnosis sequence |
+| /hvac-equipment/controls/honeywell-thermostat-guide | Model capabilities scattered across retailer listings | T4/T6 Pro model table and stage chart, terminal table, Resideo ownership, battery and C-wire rules, troubleshooting table |
+| /climate-moisture/humidity/condensation | Definitions without numbers | CoolProp dew point and latent heat tables, computed window surface temperature chart, AC condensate estimate, EPA control levers |
+| /resources/temperature-conversion | Formulas without ΔT rules or absolute-temperature cases | NIST exact formulas, °C/°F/K/°R tables with HVAC meanings, ΔT table, Carnot example, setpoint table, spreadsheet formulas |
+| /resources/specific-heat-of-water | Single value without temperature dependence or engineering use | CoolProp cp table 1–99°C, phase comparison chart, volumetric ratio vs air, glycol flow factors, water heater and calorimetry examples |
+| /resources/specific-heat-capacity-table | Tables without units in Btu or sources per row | 29-row table in J/kg·K and Btu/lb·°F with source column, HVAC factor derivations, thermal mass table, Dulong–Petit check |

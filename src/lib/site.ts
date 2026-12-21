@@ -2,9 +2,10 @@ import taxonomy from '@/data/inventory.json';
 import pages1 from '@/data/pages-1.json';
 import pages2 from '@/data/pages-2.json';
 import pages3 from '@/data/pages-3.json';
+import pages4 from '@/data/pages-4.json';
 
-/** The page inventory is split across two files only to keep each under upload size limits. */
-const inventory = { ...taxonomy, pages: [...pages1, ...pages2, ...pages3] };
+/** The page inventory is split across several files only to keep each under upload size limits. pages-4 holds the second keyword plan (batches 21–28). */
+const inventory = { ...taxonomy, pages: [...pages1, ...pages2, ...pages3, ...pages4] };
 import { ARTICLES } from '@/content/articles';
 import { RESOURCES } from '@/content/resources';
 import { RESOURCE_ARTICLES } from '@/content/resource-articles';

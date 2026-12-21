@@ -10,7 +10,7 @@ export const CATEGORY_META: Record<string, { icon: IconPart[]; blurb: string }> 
     icon: [{ t: 'rect', x: 3, y: 4, w: 18, h: 16, rx: 1.5 }, { t: 'path', d: 'M7.5 4v16M12 4v16M16.5 4v16' }],
   },
   'heating-cooling': {
-    blurb: 'Heat pumps, furnaces, air conditioners, mini-splits, sizing and efficiency ratings.',
+    blurb: 'Heat pumps, furnaces, boilers, air conditioners, mini-splits, space heaters, sizing and efficiency ratings.',
     icon: [{ t: 'path', d: 'M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0Z' }, { t: 'path', d: 'M12 9v7' }],
   },
   'hvac-troubleshooting': {
