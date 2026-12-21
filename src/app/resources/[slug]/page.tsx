@@ -3,21 +3,34 @@ import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { RESOURCES } from '@/content/resources';
-import { articleLd, pageMeta } from '@/lib/seo';
+import { RESOURCE_ARTICLES } from '@/content/resource-articles';
+import { ArticleView } from '@/components/ArticleView';
+import { articleLd, faqLd, pageMeta } from '@/lib/seo';
 
 export const dynamicParams = false;
-export const generateStaticParams = () => Object.keys(RESOURCES).map((u) => ({ slug: u.split('/').pop()! }));
+export const generateStaticParams = () => [...new Set([...Object.keys(RESOURCES), ...Object.keys(RESOURCE_ARTICLES)])].map((u) => ({ slug: u.split('/').pop()! }));
 type P = { params: Promise<{ slug: string }> };
 const D = '2026-12-20';
 
 export async function generateMetadata({ params }: P) {
   const path = `/resources/${(await params).slug}`;
+  const a = RESOURCE_ARTICLES[path];
+  if (a) return pageMeta({ title: a.seoTitle, description: a.description, path, type: 'article', modified: a.modified });
   const r = RESOURCES[path];
   return r ? pageMeta({ title: r.seoTitle, description: r.description, path, type: 'article' }) : {};
 }
 
 export default async function ResourcePage({ params }: P) {
   const path = `/resources/${(await params).slug}`;
+  const a = RESOURCE_ARTICLES[path];
+  if (a) return (
+    <div className="container">
+      <JsonLd data={articleLd({ title: a.title, description: a.description, path, published: a.published, modified: a.modified })} />
+      {a.faqs.length > 0 && <JsonLd data={faqLd(a.faqs)} />}
+      <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: a.title.split(':')[0], path }]} />
+      <ArticleView a={a} path={path} />
+    </div>
+  );
   const r = RESOURCES[path];
   if (!r) notFound();
   return (

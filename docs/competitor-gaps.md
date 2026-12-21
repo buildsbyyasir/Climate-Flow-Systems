@@ -343,3 +343,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | bathroom-fan-not-working | Short tip lists | Symptom/cause table, damper and duct checks, tissue test, condensation drip fix, repair vs replace |
 | blower-door-test | Basic explainer | ACH50 math, IECC limits chart, small-home enclosure option, leak finding, combustion safety |
 | balanced-ventilation | Product pitches | ASHRAE 62.2 formula and rates chart, strategy table, HRV vs ERV, commissioning steps, maintenance |
+
+## Batch 16 (2026-12-21)
+| Page | Gap in typical ranking pages | Filled with |
+|---|---|---|
+| ERV installation | Hood rules without sources; no balancing or commissioning steps | NREL SWS + Building America rules, layout table, balancing procedure, label checklist |
+| Heat transfer basics | Definitions only, no numbers | Q = A·ΔT/R and 1.08 examples, room heat-loss comparison, stack effect |
+| R-value vs U-value | No whole-wall math | Parallel-path 2×6 example, continuous foam upgrade chart, SI conversions |
+| Degree days | Definition without bill analysis | EIA examples, therms/HDD normalization, heat loss coefficient from bills |
+| Air filter sizes | Size table only | Face velocity by size (computed), MERV ranges, pressure-drop checks |
+| Duct size chart | Ductulator values without method | Friction-rate derivation from ASP/TEL, trunk example, flex warning, equation |
+| Ideal gas law | Textbook only | Altitude density table (computed), 1.08 origin, stack pressure, fan at altitude |
+| Refrigerant PT chart | Single-source charts, no glide explanation | CoolProp-computed R-410A/R-454B/R-32, cross-check vs published charts, bubble/dew usage |
+| Properties of air | Missing US units or HVAC context | Computed property table, Prandtl/Reynolds examples, mass-flow worked example |
+| ASHRAE 62.2 table | Formula without table or fan selection | Computed cfm table, local exhaust rates, edition change, worked compliance example |

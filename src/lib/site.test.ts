@@ -2,7 +2,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { PAGES, CATEGORIES, subcategoriesOf, publishedPages } from './site';
-import { ARTICLES } from '../content/articles';
+import { ARTICLES as CORE_ARTICLES } from '../content/articles';
+import { RESOURCE_ARTICLES } from '../content/resource-articles';
+const ARTICLES = { ...CORE_ARTICLES, ...RESOURCE_ARTICLES };
 import { RESOURCES } from '../content/resources';
 import { TOOLS } from './calc/tools';
 

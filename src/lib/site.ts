@@ -7,6 +7,7 @@ import pages3 from '@/data/pages-3.json';
 const inventory = { ...taxonomy, pages: [...pages1, ...pages2, ...pages3] };
 import { ARTICLES } from '@/content/articles';
 import { RESOURCES } from '@/content/resources';
+import { RESOURCE_ARTICLES } from '@/content/resource-articles';
 import { TOOLS } from '@/lib/calc/tools';
 
 export const SITE = {
@@ -45,6 +46,7 @@ const contentUrls = new Set<string>([
   ...Object.keys(ARTICLES),
   ...TOOLS.map((t) => `/tools/${t.slug}`),
   ...Object.keys(RESOURCES),
+  ...Object.keys(RESOURCE_ARTICLES),
 ]);
 export const isPublished = (url: string) => contentUrls.has(url);
 
