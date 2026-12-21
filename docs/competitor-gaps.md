@@ -53,3 +53,29 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** 1 CFM/ft², fixture method, code 50/20 CFM.
 - **Gaps:** why installed airflow falls short (fan curves, NCI field data), duct diameter limits, insulated-flex length penalty, condensation in attic ducts, controls that make the fan run long enough, IECC efficacy.
 - **Our page adds:** fan-curve diagram, duct-size table, controls table, install steps, troubleshooting table.
+
+## Batch 7 — checked 2026-12-21
+
+### AC unit cover (`/hvac-troubleshooting/maintenance/ac-unit-cover`)
+- **Ranking pages:** Lennox, Tom's Guide, HGTV, Homes & Gardens, Angi, American Home Shield, Southern Living/AOL syndications, Napoleon.
+- **What they cover:** "don't fully cover", breathable top cover in fall, moisture and rodents.
+- **Gaps:** the heat-pump rule (never cover) is buried or missing, crankcase heater and power-on timing at spring start-up, falling-ice fixes, coastal corrosion, window/through-wall units, clearances.
+- **Our page adds:** AC-vs-heat-pump identification, decision diagram, power section, spring start-up checklist, myths table.
+
+### TXV expansion valve (`/hvac-equipment/coils-refrigerant/txv-expansion-valve`)
+- **Ranking pages:** Carrier, Bryant, Danfoss, Ferguson, ACHR News, Wikipedia.
+- **What they cover:** senses superheat, opens/closes, symptom lists.
+- **Gaps:** the P1 = P2 + P3 balance, superheat/subcooling diagnostic matrix, bulb mounting positions, valve types (equalizer, port, bleed), field bulb test, replacement procedure with nitrogen purge, sizing.
+- **Our page adds:** forces table, load-response diagram, diagnostic matrix, failure table, replacement steps.
+
+### Ideal indoor humidity (`/climate-moisture/humidity/ideal-indoor-humidity`)
+- **Ranking pages:** Carrier (several, with inconsistent winter ranges), Panasonic, Bob Vila, Trane, NC Public Health.
+- **What they cover:** 30–50%, below 60%, seasonal tips.
+- **Gaps:** dew point and why winter targets drop, outdoor-temperature RH table, humidity ratio, ASHRAE 55's actual limit, moisture sources, ventilation moisture-removal math, HVAC causes of high humidity.
+- **Our page adds:** dew-point chart, winter table, absolute-vs-relative table, ventilation formula, HVAC section, seasonal checklist.
+
+### Carbon monoxide vs carbon dioxide (`/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide`)
+- **Ranking pages:** Resideo, ADT, Aico, Sentera, Kaiterra, Minnesota Dept. of Health.
+- **What they cover:** chemistry, colorless/odorless, outdoor CO2 ~400 ppm, ventilate.
+- **Gaps:** side-by-side ppm thresholds from EPA/OSHA/NIOSH/UL 2034, why a CO2 monitor is not a CO alarm (and eCO2 sensors), bedroom CO2 calculation, attached garages, gas stoves, what moderate-CO2 research actually shows.
+- **Our page adds:** threshold tables, detector table, CO2 rise formula, myths, when-to-call list.
