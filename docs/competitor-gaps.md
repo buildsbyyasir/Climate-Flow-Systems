@@ -259,3 +259,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | heat-recovery-ventilator | SRE ranges from Broan and IMT, recovered-heat formula, supply-temp-by-effectiveness chart, defrost, ducting strategies |
 | mini-split-types | Wall/cassette/floor/ducted comparison, single vs multi-zone table, small-room minimum capacity issue, selection process |
 | ductwork-replacement-cost | Five published sources compared, midpoint chart, material costs, per-run pricing, seal vs replace, why figures differ |
+
+## New batch 10 (10 pages)
+| Page | Gap filled |
+|---|---|
+| desiccant-dehumidifier | Rotor mechanism, temperature rule of thumb (60°F / 50°F), discharge heat, liters-per-kWh comparison, garage/boat/RV use |
+| corsi-rosenthal-box | Published CADR from UC Davis and multi-builder study (chart), filter-area physics, shroud, build steps, safety, VOC off-gassing |
+| clogged-ac-drain-line | Trap and slope, wet-vac method, float switch behavior, IRC/IMC overflow protection options table, pumps, freezing |
+| mini-split-vs-heat-pump | Terminology fix (most mini-splits are heat pumps), ductless vs ducted table, duct evaluation, three example homes |
+| negative-air-pressure-stack-effect | Stack pressure formula + chart by outdoor temperature, neutral plane, 400 cfm makeup air rule, backdrafting, fixes |
+| exhaust-fans | ASHRAE 62.2 local exhaust rates chart, sone limits, rated vs delivered airflow, duct sizing, controls |
+| humidifier-vs-dehumidifier | Decision process, dry vs humid signs, winter RH by outdoor temperature chart (Trane), types, EPA cleaning guidance |
+| how-to-increase-humidity | Why heated air is dry (Aprilaire 10°F→6% example), MCEE winter limits chart, air sealing first, white dust |
+| indoor-co2-levels | 420 ppm outdoor, 1,000 ppm myth (NIST/ASHRAE), steady-state CO2 formula + chart, occupational limits, NDIR monitors |
+| dual-fuel-heat-pump | Thermal vs economic balance point, breakeven COP formula + chart by gas price, worked switchover example, lockouts |
