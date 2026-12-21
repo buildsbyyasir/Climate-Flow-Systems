@@ -13,8 +13,12 @@
 ### Published totals
 35 articles + 2 reference charts + 23 tools = 60 content pages (plus hubs and legal pages).
 
+### Vercel (stage 1)
+- Project `climateflowsystems` created and linked to the GitHub repo after the owner connected GitHub in Vercel. Node pinned to 22.x (project setting and `package.json` engines).
+- Deployment `dpl_H9gcVBZvmZMZ83d3CP3SXf5ifn19` from `develop` @ dfba207: build clean, 114 static pages. It was created with target "production", but only on `*.vercel.app` aliases — no custom domain attached.
+- Live checks (via Vercel's authenticated fetch; the deployment is behind Vercel Authentication): homepage, CFM calculator, MERV 8 vs 11 vs 13, search → 200 with one H1, title, canonical; unknown URL → 404; sitemap 103 URLs; robots.txt disallows all and pages carry `noindex` (intended until launch); comments API → 503 "not configured".
+
 ### Blocked
-- **Vercel preview:** the Vercel API refused to link the repo — the Vercel account has no GitHub login connection. Owner action: Vercel → Account Settings → Authentication → connect GitHub (or import the repo at vercel.com/new). After that, the project can be created and `develop` deploys as a preview.
 - **Hostinger DNS:** untouched. Changes wait until the preview passes testing and the owner authorizes the cutover.
 - **Comments storage:** needs Upstash Redis variables in Vercel (see README).
 - **Real photos:** only crops of the reference screenshot exist; high-resolution originals needed.

@@ -3,8 +3,8 @@
 Status legend: [x] done · [ ] pending · (A) needs the owner's approval or sign-in
 
 1. [x] GitHub repo `buildsbyyasir/Climate-Flow-Systems` connected; `main` = production, `develop` = preview work.
-2. [ ] (A) Vercel: connect GitHub under Account Settings → Authentication (API currently refuses to link: no GitHub login connection), then import the repo (framework auto-detected: Next.js, Node 20+). Add environment variables from README.
-3. [ ] Verify the preview deployment: build log clean, all routes 200, calculators work, sitemap and robots correct.
+2. [x] Vercel project `climateflowsystems` linked to the repo (Node 22.x). Original note: connect GitHub under Account Settings → Authentication (API currently refuses to link: no GitHub login connection), then import the repo (framework auto-detected: Next.js, Node 20+). Add environment variables from README.
+3. [x] (2026-12-20) Verify the preview deployment: build log clean, all routes 200, calculators work, sitemap and robots correct.
 4. [ ] Add `climateflowsystems.com` and `www.climateflowsystems.com` to the Vercel project (www redirects to apex in `next.config.ts`).
 5. [ ] (A) Hostinger DNS — **only after step 3 passes**:
    - Export a snapshot of the current zone first (Hostinger DNS snapshots) and keep it as the rollback point.
