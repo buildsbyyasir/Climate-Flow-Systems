@@ -9,6 +9,10 @@ export type Block =
   | { type: 'callout'; tone: 'safety' | 'note' | 'pro'; title: string; text: string }
   | { type: 'formula'; lines: string[]; where?: string }
   | { type: 'figure'; diagram: DiagramName; caption: string }
+  /** Process or system-flow diagram drawn from data: boxes in order with arrows between them. */
+  | { type: 'process'; caption: string; steps: { label: string; sub?: string }[] }
+  /** Horizontal bar diagram for real, sourced numbers only; note says where they come from. */
+  | { type: 'bars'; caption: string; unit: string; items: { label: string; value: number }[]; note: string }
   | { type: 'ad' };
 
 export type Article = {

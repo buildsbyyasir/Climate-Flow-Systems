@@ -49,3 +49,14 @@ test('every published page has a hero photo file', async () => {
   for (const [u, im] of Object.entries(PAGE_IMAGES)) assert.ok(fs.existsSync(`public${im.src}`), `${u} missing ${im.src}`);
   for (const u of Object.keys(ARTICLES)) assert.ok(PAGE_IMAGES[u], `${u} has no photo`);
 });
+
+test('articles meet the 1,800-word and diagram standard (legacy list may only shrink)', async () => {
+  const { wordCount, hasDiagram } = await import('./wordcount');
+  const legacy: string[] = (await import('./legacy-short.json', { with: { type: 'json' } })).default;
+  for (const [u, a] of Object.entries(ARTICLES)) {
+    const ok = wordCount(a) >= 1800 && hasDiagram(a);
+    if (legacy.includes(u)) { assert.ok(!ok, `${u} now meets the standard: remove it from legacy-short.json`); continue; }
+    assert.ok(wordCount(a) >= 1800, `${u} has ${wordCount(a)} words`);
+    assert.ok(hasDiagram(a), `${u} has no diagram`);
+  }
+});

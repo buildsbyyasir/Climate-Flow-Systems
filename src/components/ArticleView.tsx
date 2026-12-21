@@ -81,6 +81,27 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
             case 'callout': return <div key={i} className={`callout ${b.tone}`} role={b.tone === 'safety' ? 'note' : undefined}><strong>{b.title}.</strong> {b.text}</div>;
             case 'formula': return <div key={i} className="formula">{b.lines.map((l) => <span key={l}>{l}</span>)}{b.where && <small>{b.where}</small>}</div>;
             case 'figure': return <figure key={i}><Diagram name={b.diagram} /><figcaption>{b.caption}</figcaption></figure>;
+            case 'process': return (
+              <figure key={i} className="flow-fig">
+                <ol className={`flow${b.steps.length > 4 ? ' flow-v' : ''}`} aria-label={b.caption}>
+                  {b.steps.map((st, j) => <li key={j}><span className="flow-n">{j + 1}</span><strong>{st.label}</strong>{st.sub && <span>{st.sub}</span>}</li>)}
+                </ol>
+                <figcaption>{b.caption}</figcaption>
+              </figure>
+            );
+            case 'bars': {
+              const max = Math.max(...b.items.map((x) => x.value));
+              return (
+                <figure key={i} className="bars-fig">
+                  <div className="bars" role="img" aria-label={`${b.caption}: ${b.items.map((x) => `${x.label} ${x.value} ${b.unit}`).join('; ')}`}>
+                    {b.items.map((x) => (
+                      <div key={x.label} className="bar-row"><span className="bar-l">{x.label}</span><span className="bar-t"><span className="bar-f" style={{ width: `${(x.value / max) * 100}%` }} /></span><span className="bar-v">{x.value.toLocaleString('en-US')} {b.unit}</span></div>
+                    ))}
+                  </div>
+                  <figcaption>{b.caption} <em>{b.note}</em></figcaption>
+                </figure>
+              );
+            }
             case 'ad': return <AdSlot key={i} />;
           }
         })}
