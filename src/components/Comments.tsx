@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { useEffect, useState } from 'react';
 
 type C = { id: string; name: string; body: string; createdAt: string; parentId?: string };
@@ -7,7 +8,7 @@ type C = { id: string; name: string; body: string; createdAt: string; parentId?:
 /** Moderated comments. Loads approved comments after the page renders, so it never blocks content. */
 export function Comments({ path }: { path: string }) {
   const [items, setItems] = useState<C[]>([]);
-  const [enabled, setEnabled] = useState(true);
+  const [enabled, setEnabled] = useState<boolean | null>(null);
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle');
   const [msg, setMsg] = useState('');
   const [replyTo, setReplyTo] = useState<C | null>(null);
@@ -15,8 +16,8 @@ export function Comments({ path }: { path: string }) {
 
   useEffect(() => {
     fetch(`/api/comments?path=${encodeURIComponent(path)}`)
-      .then((r) => (r.status === 503 ? (setEnabled(false), null) : r.json()))
-      .then((d) => d && setItems(d.comments ?? []))
+      .then((r) => (r.ok ? r.json() : { enabled: false }))
+      .then((d) => { setEnabled(d.enabled !== false); setItems(d.comments ?? []); })
       .catch(() => setEnabled(false));
   }, [path]);
 
@@ -39,7 +40,7 @@ export function Comments({ path }: { path: string }) {
   return (
     <section className="comments" aria-labelledby="comments-h">
       <h2 id="comments-h" style={{ marginTop: 0, fontSize: 20 }}>Questions &amp; comments</h2>
-      {!enabled ? <p style={{ fontSize: 14, color: 'var(--muted)' }}>Comments are not open yet.</p> : (
+      {enabled === null ? <p style={{ fontSize: 14, color: 'var(--muted)' }}>Loading comments…</p> : !enabled ? <p style={{ fontSize: 14, color: 'var(--muted)' }}>Comments are not open yet.</p> : (
         <>
           {top.length === 0 && <p style={{ fontSize: 14, color: 'var(--muted)' }}>No comments yet. Ask a question about this topic.</p>}
           {top.map((c) => (
@@ -53,7 +54,7 @@ export function Comments({ path }: { path: string }) {
             </article>
           ))}
           <form onSubmit={submit} style={{ marginTop: 16 }}>
-            <p style={{ margin: 0, fontSize: 13, color: 'var(--muted)' }}>Comments are moderated before they appear. Your email is never published. See the <a href="/privacy-policy">privacy policy</a>.</p>
+            <p style={{ margin: 0, fontSize: 13, color: 'var(--muted)' }}>Comments are moderated before they appear. Your email is never published. See the <Link href="/privacy-policy">privacy policy</Link>.</p>
             {replyTo && <p style={{ margin: 0, fontSize: 14 }}>Replying to {replyTo.name} · <button type="button" onClick={() => setReplyTo(null)} style={{ background: 'none', border: 0, color: 'var(--teal)', cursor: 'pointer', padding: 0, font: 'inherit' }}>cancel</button></p>}
             <label className="field" htmlFor="c-body">Your comment<textarea id="c-body" name="body" rows={4} required minLength={10} maxLength={3000} /></label>
             <div style={{ display: 'flex', gap: 14, flexWrap: 'wrap' }}>

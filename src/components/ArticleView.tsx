@@ -6,8 +6,22 @@ import { Comments } from './Comments';
 import { Diagram } from './Diagrams';
 import { PAGE_IMAGES } from '@/content/images';
 
+/** Section ids, made unique so two sections with the same id never break anchors. */
+export function headingIds(blocks: Block[]): Map<number, string> {
+  const used = new Set<string>(['faq', 'key-takeaways', 'references', 'comments-h', 'formula', 'example', 'assumptions']);
+  const out = new Map<number, string>();
+  blocks.forEach((b, i) => {
+    if (b.type !== 'h2') return;
+    let id = b.id; let n = 2;
+    while (used.has(id)) id = `${b.id}-${n++}`;
+    used.add(id); out.set(i, id);
+  });
+  return out;
+}
+
 export function ArticleView({ a, path }: { a: Article; path: string }) {
-  const toc = a.blocks.filter((b): b is Extract<typeof b, { type: 'h2' }> => b.type === 'h2');
+  const ids = headingIds(a.blocks);
+  const toc = a.blocks.flatMap((b, i) => (b.type === 'h2' ? [{ id: ids.get(i)!, text: b.text }] : []));
   const modified = new Date(a.modified + 'T12:00:00Z').toLocaleDateString('en-US', { month: 'long', year: 'numeric' });
   return (
     <div className="layout">
@@ -68,11 +82,12 @@ export function RelatedBox({ links, title = 'Related tools & guides' }: { links:
 }
 
 export function Blocks({ blocks }: { blocks: Block[] }) {
+  const ids = headingIds(blocks);
   return (
     <>
         {blocks.map((b, i) => {
           switch (b.type) {
-            case 'h2': return <h2 key={i} id={b.id}>{b.text}</h2>;
+            case 'h2': return <h2 key={i} id={ids.get(i)}>{b.text}</h2>;
             case 'h3': return <h3 key={i}>{b.text}</h3>;
             case 'p': return <p key={i}>{b.text}</p>;
             case 'ul': return <ul key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ul>;
