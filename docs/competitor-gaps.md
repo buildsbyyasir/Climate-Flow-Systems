@@ -125,3 +125,29 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** add return and supply, 0.5 in. w.c. target, manometer basics.
 - **Gaps:** pressure-drop budget, port locations by equipment configuration, effects by motor type, system-curve airflow estimate, worked example with fixes, measurement mistakes.
 - **Our page adds:** budget table and chart, configuration table, motor table, square-root airflow formula, worked example.
+
+## New pages, batch 1 — checked 2026-12-21
+
+### AC replacement cost (`/heating-cooling/sizing-costs/ac-replacement-cost`)
+- **Ranking pages:** AllBetter, TradesQuote, Nearbyhunt, HVAC Gist, Pipeline, HVAC Review Hub, Heating News Journal.
+- **What they cover:** single price ranges by tonnage, often without saying what "replacement" includes; several still subtract the expired 25C credit.
+- **Gaps:** honest side-by-side of conflicting published ranges, engineering explanation of each cost driver, sizing before pricing, the 25C termination (IRS), refrigerant transition, quote checklist, repair-vs-replace table.
+- **Our page adds:** attributed price table, driver table, efficiency-tier table with payback math, quote checklist, timeline diagram.
+
+### Air purifier for allergies (`/indoor-air-quality/air-purifiers/air-purifier-for-allergies`)
+- **Ranking pages:** RTINGS, Filterbuy, GoodRx, Medical News Today, manufacturer pages, AAFA certification site.
+- **What they cover:** product picks, "use HEPA", certification mentions.
+- **Gaps:** which allergens a purifier can and cannot reach, CADR sizing for allergy rooms, what each certification actually tests, dust-mite plan, mistakes, noise.
+- **Our page adds:** allergen behavior table, sizing table and chart, certification table, pet and dust-mite plans. No product rankings (we have not tested models).
+
+### Dehumidifier buying guide (`/climate-moisture/dehumidifiers/dehumidifier-buying-guide`)
+- **Ranking pages:** retailer and brand guides, ENERGY STAR, GBA/Energy Vanguard, TCL, Sylvane.
+- **What they cover:** pint sizes, types, square-foot charts (often in pre-2019 pints).
+- **Gaps:** the 2019 DOE test change and old-vs-new pint conversion, sizing by dampness, cold-basement capacity loss, IEF running-cost math, drainage options, troubleshooting.
+- **Our page adds:** conversion table, dampness sizing table, leakage moisture formula, IEF cost formula, room-by-room table.
+
+### HVAC air filters (`/indoor-air-quality/air-filters/hvac-air-filters`)
+- **Ranking pages:** Bob Vila, Angi, HVAC.com, This Old House, Pick HVAC, Filterbuy, Popular Science.
+- **What they cover:** filter type lists and product picks.
+- **Gaps:** nominal vs actual sizes, thickness-vs-resistance data, filter locations, one-filter rule, mini-split filters, smoke-season steps, annual cost.
+- **Our page adds:** type table with MERV ranges, size table, thickness chart, change schedule, install steps, myths.

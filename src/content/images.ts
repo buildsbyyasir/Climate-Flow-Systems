@@ -66,4 +66,8 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/ventilation/attic-whole-house/attic-ventilation': img('/img/pages/ventilation--attic-whole-house--attic-ventilation.webp', 'Vented attic with loose-fill floor insulation, eave baffles and a ridge vent'),
   '/ventilation/erv-hrv/erv-vs-hrv': img('/img/pages/ventilation--erv-hrv--erv-vs-hrv.webp', 'Energy recovery ventilator with its access door open, showing the heat-exchange core'),
   '/ventilation/exhaust/bathroom-exhaust-fan': img('/img/pages/ventilation--exhaust--bathroom-exhaust-fan.webp', 'Ceiling bathroom exhaust fan above a glass-enclosed shower'),
+  '/heating-cooling/sizing-costs/ac-replacement-cost': img('/img/pages/heating-cooling--sizing-costs--ac-replacement-cost.webp', 'Technician connecting the refrigerant line set to the service valves of a new outdoor air conditioner on a concrete pad beside a house'),
+  '/indoor-air-quality/air-purifiers/air-purifier-for-allergies': img('/img/pages/indoor-air-quality--air-purifiers--air-purifier-for-allergies.webp', 'Living room with a dog resting on a rug and a white HEPA air purifier standing clear of the wall and sofa'),
+  '/climate-moisture/dehumidifiers/dehumidifier-buying-guide': img('/img/pages/climate-moisture--dehumidifiers--dehumidifier-buying-guide.webp', 'Portable dehumidifier in an unfinished basement with a drain hose running to a floor drain and a hygrometer on a shelf'),
+  '/indoor-air-quality/air-filters/hvac-air-filters': img('/img/pages/indoor-air-quality--air-filters--hvac-air-filters.webp', 'Hands sliding a new pleated 1-inch air filter into the filter slot of a furnace cabinet in a basement'),
 };
