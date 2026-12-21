@@ -45,3 +45,9 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - 20 articles + 2 reference charts + 23 tools.
 - Plan expanded to 208 content pages (150 from keywords + 58 from gap research).
 - Templates, SEO, structured data, comments with moderation, AdSense-ready slots, legal pages.
+
+## 2026-12-21 — Content standard complete for all published guides
+- All 34 published guides now have ≥1,800 words (range 1,804–1,995; 62k words total), at least one diagram, a Key takeaways box, and headline callouts.
+- `src/lib/legacy-short.json` is empty; the test suite now fails any guide below the standard.
+- Competitor gap checks for every expanded guide are logged in `docs/competitor-gaps.md`.
+- Next: the 150 planned pages in `src/data/pages-*.json` (each needs research, ≥1,800 words, diagram, takeaways and a FLUX photo).

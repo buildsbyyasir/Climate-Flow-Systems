@@ -105,3 +105,23 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** sensible vs latent, climate rule of thumb.
 - **Gaps:** SRE/TRE/ASRE ratings explained with a supply-temperature formula, ASHRAE 62.2 sizing, ducting layouts, frost protection, controls, troubleshooting, "ERV is not a dehumidifier".
 - **Our page adds:** SRE formula and chart, sizing formula, layout table, controls and problem tables.
+
+## Batch 9 — checked 2026-12-21
+
+### CFM per ton (`/airflow-ducts/duct-design/cfm-per-ton`)
+- **Ranking pages:** Green Building Advisor / Energy Vanguard, ACCA blog, measureQuick, Housecall Pro, LearnMetrics, HeatingHelp forum.
+- **What they cover:** 400 as nominal, 350 humid / 450 dry.
+- **Gaps:** sensible/latent math behind the number, heating airflow, measurement methods, static-pressure limits, altitude correction, dehumidify modes, retune example, technician checklist.
+- **Our page adds:** CFM table by size, SHR formula, climate table and chart, too-low/too-high table, measurement table, fixes.
+
+### What is CFM (`/airflow-ducts/duct-design/what-is-cfm`)
+- **Ranking pages:** Carrier, Lennox, Trane, AAON, Angi, Housecall Pro, ServiceTitan, Jobber.
+- **What they cover:** definition, CFM vs FPM, tons × 400, ACH formula.
+- **Gaps:** unit conversions, duct-area formulas, pitot velocity-pressure formula, fan laws, origin of the 1.08 factor, grille sizing, CFM50/CFM25 in testing, typical-value table.
+- **Our page adds:** four-formula diagram, worked-example table, velocity guide, measurement-tool table, fan laws.
+
+### External static pressure (`/airflow-ducts/static-pressure/external-static-pressure`)
+- **Ranking pages:** ACHR News (NCI), measureQuick, Contracting Business, HVAC School, TruTech, GBA.
+- **What they cover:** add return and supply, 0.5 in. w.c. target, manometer basics.
+- **Gaps:** pressure-drop budget, port locations by equipment configuration, effects by motor type, system-curve airflow estimate, worked example with fixes, measurement mistakes.
+- **Our page adds:** budget table and chart, configuration table, motor table, square-root airflow formula, worked example.
