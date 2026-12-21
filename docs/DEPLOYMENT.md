@@ -2,8 +2,8 @@
 
 Status legend: [x] done · [ ] pending · (A) needs the owner's approval or sign-in
 
-1. [ ] (A) Connect GitHub to Claude, or create an empty private repo `climateflowsystems` and grant access. Push `main`.
-2. [ ] (A) Vercel: import the GitHub repo (framework auto-detected: Next.js, Node 20+). Add environment variables from README.
+1. [x] GitHub repo `buildsbyyasir/Climate-Flow-Systems` connected; `main` = production, `develop` = preview work.
+2. [ ] (A) Vercel: connect GitHub under Account Settings → Authentication (API currently refuses to link: no GitHub login connection), then import the repo (framework auto-detected: Next.js, Node 20+). Add environment variables from README.
 3. [ ] Verify the preview deployment: build log clean, all routes 200, calculators work, sitemap and robots correct.
 4. [ ] Add `climateflowsystems.com` and `www.climateflowsystems.com` to the Vercel project (www redirects to apex in `next.config.ts`).
 5. [ ] (A) Hostinger DNS — **only after step 3 passes**:

@@ -1,24 +1,32 @@
-# Work log — 2026-12-20
+# Work log
 
-## Complete and tested
+## 2026-12-20 (session 2)
+
+### Done and verified in this session
+- **First real build.** `npm install`, `npm test` (64/64), `tsc --noEmit`, ESLint (via `next build`) and `next build` all pass. 114 static pages generated.
+- **Build fix:** `next/font/google` failed when Google Fonts was unreachable. Inter (SIL OFL 1.1) is now self-hosted from `src/fonts/` via `next/font/local`; no external request at build or run time.
+- **Wave 2A published (9 pages):** air-source heat pump guide, what is a BTU, how central AC works, aux vs emergency heat, CO vs CO₂, TXV expansion valve, do air purifiers work, ozone generators, MERV 8 vs 11 vs 13. Exposure limits, ENERGY STAR cold-climate criteria, EPA ozone position and AHAM CADR rule checked against primary sources on 2026-12-20 (listed in each page's references).
+- **Local QA crawl** (`next start`, every internal link followed): 110 pages → 200, each with one H1, title, canonical and meta description; unknown URL → 404; sitemap lists 103 URLs; robots.txt blocks all crawling until `ALLOW_INDEXING=1` (intentional for previews).
+- **Comments API without storage** returns 503 "not configured" (no fake success).
+- **GitHub:** repository `buildsbyyasir/Climate-Flow-Systems` is connected; work is pushed to the `develop` branch. `main` stays the production branch.
+
+### Published totals
+35 articles + 2 reference charts + 23 tools = 60 content pages (plus hubs and legal pages).
+
+### Blocked
+- **Vercel preview:** the Vercel API refused to link the repo — the Vercel account has no GitHub login connection. Owner action: Vercel → Account Settings → Authentication → connect GitHub (or import the repo at vercel.com/new). After that, the project can be created and `develop` deploys as a preview.
+- **Hostinger DNS:** untouched. Changes wait until the preview passes testing and the owner authorizes the cutover.
+- **Comments storage:** needs Upstash Redis variables in Vercel (see README).
+- **Real photos:** only crops of the reference screenshot exist; high-resolution originals needed.
+
+### Remaining content (150 planned pages)
+Cost guides and product/brand reviews need dated, sourced prices and manufacturer data before writing. Next technical pages by priority: dust collection systems, whole-house dehumidifier, energy recovery ventilator, whole-house humidifier, air handler, activated carbon filter, AC maintenance, coil cleaning.
+
+## 2026-12-20 (session 1)
 - Keyword classification: 2,179 keywords → 1,640 mapped to 150 pages, 539 excluded with reasons (workbook delivered).
 - Competitor and content-gap report (Claude doc).
 - Reference-matched design: homepage, mega menu, article and calculator templates (design canvas).
-- 13 calculators with formulas, examples, assumptions; 33 unit tests passing.
-- 20 articles + 2 reference charts + 23 tools = 45 published pages; 64 tests passing.
-- Plan expanded to 208 content pages (150 from keywords + 58 from gap research); every category has all 8 formats (test enforced).
-- Templates: category, subcategory, article/guide/comparison/troubleshooting, calculator, resource, legal, search, 404.
-- SEO: per-page metadata, canonicals, OpenGraph, BreadcrumbList, TechArticle, FAQPage, WebApplication, Organization, WebSite JSON-LD; sitemap (published pages only); robots.
-- Comments with honeypot, timing check, link limit, IP-hash rate limit, moderation queue.
-- AdSense-ready slots, ads.txt route, privacy/terms/disclaimer/advertising/editorial pages.
-
-## Not yet verified
-- `next build` has not run here (package installs are blocked in this workspace). First build happens on Vercel or locally with `npm install`.
-
-## Remaining content (163 planned pages)
-Cost guides and product/brand reviews need dated, sourced prices and manufacturer data before writing. Remaining waves follow `publishing_priority` in the keyword workbook.
-
-## Blocked
-- GitHub: no account linked to this session.
-- Vercel and Hostinger: connectors available; deployment and DNS changes wait for owner approval.
-- Real photos: only crops of the reference screenshot exist; high-resolution originals needed.
+- 13 calculators with formulas, examples, assumptions; unit tests.
+- 20 articles + 2 reference charts + 23 tools.
+- Plan expanded to 208 content pages (150 from keywords + 58 from gap research).
+- Templates, SEO, structured data, comments with moderation, AdSense-ready slots, legal pages.
