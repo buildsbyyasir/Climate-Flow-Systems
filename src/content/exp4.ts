@@ -233,7 +233,7 @@ export const EXP4: Record<string, Article> = {
       ] },
       { type: 'p', text: 'Staging and modulation also reduce the effect of oversizing. A furnace that can run at low fire for long periods distributes heat more evenly and reduces drafts and noise. To get the benefit, use a thermostat that supports the furnace’s staging — two-stage thermostats or the manufacturer’s communicating controls for modulating units.' },
       { type: 'h2', id: 'blower', text: 'Blower motors: PSC vs ECM' },
-      { type: 'p', text: 'The blower motor moves air through the furnace for heating and, in most homes, for air conditioning too. Older furnaces use permanent split capacitor (PSC) motors with a few fixed speeds. Newer furnaces use electronically commutated motors (ECMs), required for most new furnace fans since 2019 under DOE fan efficiency rules. ECMs use much less electricity, especially at low speed, and constant-airflow ECMs adjust their speed to hold the programmed airflow as filter and duct resistance change — at the cost of drawing more power when ducts are restrictive.' },
+      { type: 'p', text: 'The blower motor moves air through the furnace for heating and, in most homes, for air conditioning too. Older furnaces use permanent split capacitor (PSC) motors with a few fixed speeds. Newer furnaces use electronically commutated motors (ECMs), which DOE furnace fan efficiency standards effectively required for most new furnaces from 2019. ECMs use much less electricity, especially at low speed, and constant-airflow ECMs adjust their speed to hold the programmed airflow as filter and duct resistance change — at the cost of drawing more power when ducts are restrictive.' },
       { type: 'h2', id: 'configurations', text: 'Airflow configurations' },
       { type: 'table', head: ['Configuration', 'Air enters', 'Air leaves', 'Typical location'], rows: [
         ['Upflow', 'Bottom or sides', 'Top', 'Basements, closets'],
@@ -288,7 +288,7 @@ export const EXP4: Record<string, Article> = {
       { q: 'Why does a condensing furnace need a drain?', a: 'Its secondary heat exchanger cools flue gases enough to condense water vapor, producing several gallons of mildly acidic water per day in cold weather that must be drained.' },
       { q: 'How long do furnaces last?', a: 'Commonly 15 to 20 years or more with annual maintenance.' },
     ],
-    references: ['10 CFR 430.32(e), energy conservation standards for residential furnaces', 'US DOE, 2023 final rule for consumer furnaces (95% AFUE) and 2026 petition docket EERE-2026-BT-STD-0001', 'NFPA 54 / ANSI Z223.1, National Fuel Gas Code', 'ACCA Manual J and Manual S', 'US DOE, furnace fan energy conservation standards (2019)'],
+    references: ['10 CFR 430.32(e), energy conservation standards for residential furnaces', 'US DOE, 2023 final rule for consumer furnaces (95% AFUE) and the 2026 notice of an industry petition to delay compliance', 'NFPA 54 / ANSI Z223.1, National Fuel Gas Code', 'ACCA Manual J and Manual S', 'US DOE, furnace fan energy conservation standards (2019)'],
     related: [{ href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }],
   },
 
