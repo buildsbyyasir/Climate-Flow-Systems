@@ -329,3 +329,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | thermostat-wiring | Color-only charts | Terminal function table, configurations by system, O vs B, C-wire, Rc/Rh jumper, communicating-system warning |
 | ac-capacitor-failure | Symptom lists only | Ratings and tolerance chart, under-load µF formula (ACHR), replacement rules, safety, hard-start and blower caps |
 | fan-laws | Formulas without HVAC context | Power-vs-speed chart, filter, blower and pulley worked examples, system curve, ECM and damper effects |
+
+## Batch 15 (2026-12-21)
+| Page | Gap competitors leave | How we filled it |
+|---|---|---|
+| flex-duct-vs-metal-duct | Opinion pieces | ADC compression multipliers chart, support and sag limits, Texas A&M sag findings, buried-duct spec, comparison table |
+| available-static-pressure | Formula only | Blower table vs component losses, Manual D 0.03 defaults, pressure budget chart, field measurement method |
+| total-effective-length | Definition only | Critical run concept, Energy Vanguard ASP/TEL example, FR-vs-TEL chart, worked run and fitting what-if |
+| return-air-sizing | Generic charts | 400 fpm rule with catalog correction, filter grille 2 cfm/in² table, BASC 500 fpm duct target, symptoms and fixes |
+| transfer-grille-sizing | Rules of thumb | BSC orifice formula and table chart, undercut math, path options table, manometer test steps |
+| duct-leakage-test | Code numbers only | CFM25 method, total vs outdoors, IECC history chart, ACHR worked example, sealing points |
+| velocity-pressure | Theory only | 4005 formula, Pv chart, traverse procedure, worked airflow example, density correction |
+| bathroom-fan-not-working | Short tip lists | Symptom/cause table, damper and duct checks, tissue test, condensation drip fix, repair vs replace |
+| blower-door-test | Basic explainer | ACH50 math, IECC limits chart, small-home enclosure option, leak finding, combustion safety |
+| balanced-ventilation | Product pitches | ASHRAE 62.2 formula and rates chart, strategy table, HRV vs ERV, commissioning steps, maintenance |
