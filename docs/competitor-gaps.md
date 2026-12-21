@@ -79,3 +79,29 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** chemistry, colorless/odorless, outdoor CO2 ~400 ppm, ventilate.
 - **Gaps:** side-by-side ppm thresholds from EPA/OSHA/NIOSH/UL 2034, why a CO2 monitor is not a CO alarm (and eCO2 sensors), bedroom CO2 calculation, attached garages, gas stoves, what moderate-CO2 research actually shows.
 - **Our page adds:** threshold tables, detector table, CO2 rise formula, myths, when-to-call list.
+
+## Batch 8 — checked 2026-12-21
+
+### Efficiency ratings (`/heating-cooling/hvac-basics/efficiency-ratings`)
+- **Ranking pages:** Trane, Carrier, American Standard, Bryant, JLC, Ekotrope.
+- **What they cover:** acronym definitions, "higher is better", SEER2 is the new test.
+- **Gaps:** units and COP conversion, why ratings dropped (M1 static pressure), RESNET/AHRI conversion factors by equipment type, full regional minimum table, what AFUE excludes, savings math with diminishing returns, HSPF2 Region IV caveat, spec-sheet checklist.
+- **Our page adds:** conversion table, minimums table, savings formula and chart, AFUE limits, spec-sheet table.
+
+### Aux heat vs emergency heat (`/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat`)
+- **Ranking pages:** Lennox, Carrier, Trane, Honeywell, Angi, HomeServe, HVAC.com, Filterbuy.
+- **What they cover:** automatic vs manual, emergency only when broken, AUX in cold/defrost.
+- **Gaps:** cost per hour math, lockout/differential/smart-recovery settings table, wiring terminals, dual-fuel changeover calculation, bill-spike checklist, strip sizing, cold-climate heat pump context.
+- **Our page adds:** cost chart, settings table, wiring table, changeover formula, normal-vs-fault table.
+
+### MERV 8 vs 11 vs 13 (`/indoor-air-quality/air-filters/merv-8-vs-11-vs-13`)
+- **Ranking pages:** Filterbuy (several), Trane, Lennox, HVAC.com, Pick HVAC, AAON.
+- **What they cover:** what each captures, pressure-drop concerns, product pushes.
+- **Gaps:** several charts use the pre-2017 MERV table (MERV 11 shown with no E1 requirement), fan run-time math, depth comparison, annual cost, particle-size table, MERV-A.
+- **Our page adds:** corrected 2017 thresholds with a warning, published pressure-drop data by depth, run-time formula, cost formula, decision diagram.
+
+### ERV vs HRV (`/ventilation/erv-hrv/erv-vs-hrv`)
+- **Ranking pages:** Panasonic, Ferguson, HomeServe, Fine Homebuilding, Daikin, Rise, GBA.
+- **What they cover:** sensible vs latent, climate rule of thumb.
+- **Gaps:** SRE/TRE/ASRE ratings explained with a supply-temperature formula, ASHRAE 62.2 sizing, ducting layouts, frost protection, controls, troubleshooting, "ERV is not a dehumidifier".
+- **Our page adds:** SRE formula and chart, sizing formula, layout table, controls and problem tables.
