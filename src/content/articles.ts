@@ -4,6 +4,7 @@ import { WAVE1B } from './wave1b';
 import { WAVE1C } from './wave1c';
 import { WAVE2A } from './wave2a';
 import { EXP1 } from './exp1';
+import { EXP2 } from './exp2';
 
 const D = '2026-12-20';
 
@@ -302,4 +303,4 @@ const CORE: Record<string, Article> = {
   },
 };
 
-export const ARTICLES: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1 };
+export const ARTICLES: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2 };
