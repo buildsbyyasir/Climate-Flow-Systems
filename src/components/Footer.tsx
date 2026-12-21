@@ -12,7 +12,7 @@ export function Footer() {
       <div className="container">
         <div className="cols">
           <div>
-            <span style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#fff', fontWeight: 700, fontSize: 18, lineHeight: 1.15 }}><LogoMark light size={36} />CLIMATE FLOW<br />SYSTEMS</span>
+            <span style={{ display: 'flex', alignItems: 'center', gap: 10, color: '#fff', fontWeight: 700, fontSize: 18, lineHeight: 1.15 }}><LogoMark light size={44} />CLIMATE FLOW<br />SYSTEMS</span>
             <p style={{ fontSize: 13, lineHeight: 1.6 }}>Technical building-systems, HVAC, airflow and ventilation reference guides, calculators and engineering explanations.</p>
           </div>
           {comparisons.length > 0 && <FooterCol title="Comparisons" links={comparisons.map((p) => ({ href: p.url, label: p.title.split(':')[0] }))} />}
@@ -24,7 +24,7 @@ export function Footer() {
             { href: '/terms', label: 'Terms of Use' }, { href: '/disclaimer', label: 'Disclaimer' }, { href: '/contact', label: 'Contact' },
           ]} />
         </div>
-        <div className="legal">© {new Date().getFullYear()} ClimateFlowSystems.com. All rights reserved. Educational engineering information — not a substitute for a licensed professional.</div>
+        <div className="legal">© {new Date().getFullYear()} ClimateFlowSystems.com. All rights reserved.</div>
       </div>
     </footer>
   );
