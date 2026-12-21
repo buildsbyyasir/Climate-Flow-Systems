@@ -315,3 +315,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | repair-or-replace-ac | Single rule of thumb | ENERGY STAR 10/15-year guidance, $5,000 rule chart, refrigerant/matching issues, 5-year cost comparison, checklist |
 | ac-short-cycling | Causes list only | Sourced cycle lengths chart, diagnostic sequence, cause/clue/fixer table, humidity and fan-setting effects |
 | ac-frozen-coil | Thaw tips only | Physics of freezing, safe thaw steps, Carrier thaw-time chart, airflow-first rule, outdoor-line ice explained |
+
+## Batch 14 (2026-12-21)
+| Page | Gap competitors leave | How we filled it |
+|---|---|---|
+| 1-inch-vs-4-inch-filter | Retailer claims without measurements | Measured pressure-drop cases (GBA), Consumer Reports intervals chart, cost-per-year and face-velocity formulas, manometer method |
+| media-filter-cabinet-installation | No placement or sealing detail | Orientation table from manufacturer manuals, 500 fpm basis, face-velocity chart, return sealing (BASC), test before/after |
+| psychrometric-chart | Diagram without worked use | Line-by-line reading, saturation moisture chart, coil, mixing, evaporative and winter examples with numbers |
+| dew-point-vs-relative-humidity | Definitions only | NWS definitions, RH-at-60°F-dew-point chart, winter and summer condensation examples, window-opening rule |
+| bathroom-dehumidifier | Sells portable units for showers | Code airflow chart (50/20 cfm, ENERGY STAR 70), why fans beat dehumidifiers, ducting, controls, GFCI safety |
+| garage-dehumidifier | Ignores cold-temperature limits | GE 41°F limit, low-temp models, desiccant option, temperature threshold chart, source control, drainage |
+| dehumidifier-not-collecting-water | Generic tips | Psychrometric explanation and grains chart, frost limits, step-by-step test, sealed-system test (Sears) |
+| thermostat-wiring | Color-only charts | Terminal function table, configurations by system, O vs B, C-wire, Rc/Rh jumper, communicating-system warning |
+| ac-capacitor-failure | Symptom lists only | Ratings and tolerance chart, under-load µF formula (ACHR), replacement rules, safety, hard-start and blower caps |
+| fan-laws | Formulas without HVAC context | Power-vs-speed chart, filter, blower and pulley worked examples, system curve, ECM and damper effects |
