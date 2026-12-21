@@ -6,7 +6,8 @@ export type Block =
   | { type: 'p'; text: string }
   | { type: 'ul' | 'ol'; items: string[] }
   | { type: 'table'; caption?: string; head: string[]; rows: string[][] }
-  | { type: 'callout'; tone: 'safety' | 'note' | 'pro'; title: string; text: string }
+  /** Highlighted box with a coloured headline strip. 'key' = an important point the reader must not miss. */
+  | { type: 'callout'; tone: 'safety' | 'note' | 'pro' | 'key'; title: string; text: string }
   | { type: 'formula'; lines: string[]; where?: string }
   | { type: 'figure'; diagram: DiagramName; caption: string }
   /** Process or system-flow diagram drawn from data: boxes in order with arrows between them. */
@@ -24,6 +25,8 @@ export type Article = {
   modified: string;
   readMin: number;
   intro: string;
+  /** 3–6 short, factual takeaways shown in a coloured box at the top of the guide. */
+  keyPoints?: string[];
   blocks: Block[];
   faqs: { q: string; a: string }[];
   references: string[];

@@ -132,10 +132,23 @@ caption { caption-side: bottom; text-align: left; font-size: 12px; color: var(--
 .toc { background: var(--band); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
 .toc h2 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: 0.8px; color: var(--muted); }
 .toc ol { margin: 0; padding-left: 20px; font-size: 15px; }
-.callout { padding: 18px 20px; border-radius: var(--radius); margin: 20px 0; font-size: 15px; line-height: 1.6; }
-.callout.safety { border: 1px solid var(--peach-border); background: #fff7ef; color: #5b2e0a; }
-.callout.note { border: 1px solid #c7dbf2; background: #f3f8fd; color: #12345a; }
-.callout.pro { border: 1px solid #b9ddd6; background: #f1faf8; color: #0f3d36; }
+.callout { border-radius: var(--radius); margin: 24px 0; font-size: 15px; line-height: 1.6; overflow: hidden; border: 1px solid; }
+.callout-head { margin: 0; padding: 10px 16px; display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 15px; color: #fff; }
+.callout-head svg { flex: none; }
+.callout-body { margin: 0; padding: 14px 16px 16px; }
+.callout.safety { border-color: #f0c79a; background: #fff7ef; color: #5b2e0a; }
+.callout.safety .callout-head { background: #b45309; }
+.callout.note { border-color: #c7dbf2; background: #f3f8fd; color: #12345a; }
+.callout.note .callout-head { background: var(--blue); }
+.callout.pro { border-color: #b9ddd6; background: #f1faf8; color: #0f3d36; }
+.callout.pro .callout-head { background: #0f766e; }
+.callout.key { border-color: #c9d3e0; background: #f4f7fb; color: #0c2e4c; }
+.callout.key .callout-head { background: var(--navy); }
+.keypoints { margin: 24px 0; border: 1px solid #bcd3ee; border-radius: var(--radius); background: #f2f7fd; overflow: hidden; }
+.keypoints h2 { margin: 0; padding: 12px 18px; font-size: 17px; display: flex; align-items: center; gap: 8px; color: #fff; background: var(--blue); }
+.keypoints ul { margin: 0; padding: 14px 18px 16px; list-style: none; display: grid; gap: 8px; }
+.keypoints li { position: relative; padding-left: 26px; font-size: 15px; line-height: 1.55; color: #12345a; }
+.keypoints li::before { content: ''; position: absolute; left: 2px; top: 6px; width: 12px; height: 7px; border-left: 2.5px solid var(--blue); border-bottom: 2.5px solid var(--blue); transform: rotate(-45deg); }
 .formula { font-family: 'Times New Roman', Times, serif; font-size: 21px; background: var(--band); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 20px; margin: 16px 0; display: grid; gap: 6px; color: var(--ink); }
 .formula small { font-family: var(--font); font-size: 13px; color: var(--muted); }
 figure { margin: 24px 0; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }

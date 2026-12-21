@@ -7,6 +7,8 @@ import { EXP1 } from './exp1';
 import { EXP2 } from './exp2';
 import { EXP3 } from './exp3';
 import { EXP4 } from './exp4';
+import { EXP5 } from './exp5';
+import { KEY_POINTS } from './keypoints';
 
 const D = '2026-12-20';
 
@@ -305,4 +307,9 @@ const CORE: Record<string, Article> = {
   },
 };
 
-export const ARTICLES: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4 };
+const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4, ...EXP5 };
+
+/** All articles, with key takeaways attached where they are kept separately. */
+export const ARTICLES: Record<string, Article> = Object.fromEntries(
+  Object.entries(MERGED).map(([u, a]) => [u, a.keyPoints || !KEY_POINTS[u] ? a : { ...a, keyPoints: KEY_POINTS[u] }]),
+);

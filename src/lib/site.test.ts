@@ -58,5 +58,7 @@ test('articles meet the 1,800-word and diagram standard (legacy list may only sh
     if (legacy.includes(u)) { assert.ok(!ok, `${u} now meets the standard: remove it from legacy-short.json`); continue; }
     assert.ok(wordCount(a) >= 1800, `${u} has ${wordCount(a)} words`);
     assert.ok(hasDiagram(a), `${u} has no diagram`);
+    assert.ok(a.keyPoints && a.keyPoints.length >= 3 && a.keyPoints.length <= 6, `${u} needs 3–6 key takeaways`);
+    for (const k of a.keyPoints) assert.ok(k.length <= 220, `${u} takeaway too long: ${k.slice(0, 40)}`);
   }
 });

@@ -27,6 +27,12 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
             <figcaption>{PAGE_IMAGES[path].caption}</figcaption>
           </figure>
         )}
+        {a.keyPoints && a.keyPoints.length > 0 && (
+          <section className="keypoints" aria-labelledby="key-takeaways">
+            <h2 id="key-takeaways"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" /></svg>Key takeaways</h2>
+            <ul>{a.keyPoints.map((k) => <li key={k}>{k}</li>)}</ul>
+          </section>
+        )}
         {toc.length > 2 && (
           <nav className="toc" aria-label="On this page">
             <h2>On this page</h2>
@@ -78,7 +84,12 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
                 <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => k === 0 ? <th key={k} scope="row" style={{ fontWeight: 600 }}>{c}</th> : <td key={k}>{c}</td>)}</tr>)}</tbody>
               </table></div>
             );
-            case 'callout': return <div key={i} className={`callout ${b.tone}`} role={b.tone === 'safety' ? 'note' : undefined}><strong>{b.title}.</strong> {b.text}</div>;
+            case 'callout': return (
+              <aside key={i} className={`callout ${b.tone}`} aria-label={b.title}>
+                <p className="callout-head"><CalloutIcon tone={b.tone} />{b.title}</p>
+                <p className="callout-body">{b.text}</p>
+              </aside>
+            );
             case 'formula': return <div key={i} className="formula">{b.lines.map((l) => <span key={l}>{l}</span>)}{b.where && <small>{b.where}</small>}</div>;
             case 'figure': return <figure key={i}><Diagram name={b.diagram} /><figcaption>{b.caption}</figcaption></figure>;
             case 'process': return (
@@ -107,4 +118,15 @@ export function Blocks({ blocks }: { blocks: Block[] }) {
         })}
     </>
   );
+}
+
+const CALLOUT_ICON: Record<string, string> = {
+  safety: 'M12 3l10 18H2L12 3zM12 10v5M12 18h.01',
+  note: 'M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20zM12 11v6M12 7h.01',
+  pro: 'M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4 2.5-2.5z',
+  key: 'M12 2l3 6.5 7 .8-5.2 4.8 1.4 7L12 17.6 5.8 21l1.4-7L2 9.3l7-.8L12 2z',
+};
+
+function CalloutIcon({ tone }: { tone: string }) {
+  return <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={CALLOUT_ICON[tone]} /></svg>;
 }
