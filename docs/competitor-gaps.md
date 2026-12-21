@@ -151,3 +151,25 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** filter type lists and product picks.
 - **Gaps:** nominal vs actual sizes, thickness-vs-resistance data, filter locations, one-filter rule, mini-split filters, smoke-season steps, annual cost.
 - **Our page adds:** type table with MERV ranges, size table, thickness chart, change schedule, install steps, myths.
+
+## New pages, batch 2 — checked 2026-12-21
+
+### Residential heating and cooling (`/heating-cooling/hvac-basics/residential-heating-cooling`)
+- **Ranking pages:** manufacturer overviews (Carrier, Trane, Lennox), DOE Energy Saver, retailer guides.
+- **Gaps:** actual US fuel shares (EIA RECS 2020 and ACS 2024), side-by-side of every system type, running-cost per MMBtu method, regional patterns, electrification and panel capacity, humidity control by climate.
+- **Our page adds:** EIA fuel chart, system tables, choice matrix, load formulas, lifespans.
+
+### Furnace replacement cost (`/heating-cooling/sizing-costs/furnace-replacement-cost`)
+- **Ranking pages:** Carrier, NerdWallet (Angi data), This Old House, Modernize, Fixr, HomeServe, Inch Calculator.
+- **Gaps:** attributed comparison of sources, DOE-based 80% vs 95% installed cost, payback math, venting/liner add-ons, sizing from heat loss, fuel running-cost table, rule-status caveat, 25C end.
+- **Our page adds:** source table and chart, AFUE payback formula, running-cost table, quote checklist, process diagram.
+
+### Portable air conditioner (`/heating-cooling/air-conditioners/portable-air-conditioner`)
+- **Ranking pages:** product review sites and retailers.
+- **Gaps:** SACC vs ASHRAE Btu/h, single-hose infiltration physics with numbers, CEER running cost, window-kit types, condensate handling, when not to buy one.
+- **Our page adds:** infiltration formula and chart, hose comparison, sizing by SACC, comparison with window units and mini-splits.
+
+### Heat pump cost (`/heating-cooling/sizing-costs/heat-pump-cost`)
+- **Ranking pages:** EnergySage, Carrier, Bryant, Fixr, ConsumerAffairs, This Old House, Inch Calculator.
+- **Gaps:** quote averages vs planning ranges explained, state spread, cost per ton, electrical and duct requirements, running-cost comparison by fuel, 25C end, standard vs cold-climate decision.
+- **Our page adds:** source table and chart, per-ton formula, annual cost table, quote checklist, sequence diagram.
