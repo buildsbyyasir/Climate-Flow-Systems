@@ -203,3 +203,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | ERV | ERV vs HRV only | ASHRAE 62.2 formula + bars, SRE/TRE ratings, recovery formula, 4 install configs, frost control, humid/cold climate notes |
 | Gas leak detectors | Product lists without placement science | Methane-high/propane-low table, flammable-range bars, UL 1484 (2025) + NFPA 715 + NYC LL157, alarm steps |
 | IAQ testing | Monitor reviews without interpretation | Pollutant/test table, EPA radon 4 pCi/L, PM2.5 9.0 µg/m³ (2024) and WHO 5, CO2 bars, EPA mold-sampling advice, action table |
+
+## New batch 6 — 10 pages (2026-12-21)
+| Page | Gap found in top results | How we filled it |
+|---|---|---|
+| Activated carbon filter | Vague “removes odors” claims | What carbon does/doesn’t adsorb table, carbon-amount table, contact-time formula + calculated bars, impregnated media for formaldehyde |
+| Whole-house air purifier | Brand pages oversell ionizers/PCO | Technology comparison, effective clean-air formula, CARB in-duct rule (Oct 2020, 0.050 ppm), HEPA-bypass math, blower run-time |
+| Heat pump maintenance | Generic AC checklists | Defrost process diagram, aux-heat/lockout, 2026 costs (HomeGuide, Fixr, HVAC.com), twice-yearly service, snow placement |
+| Air purifier vs humidifier | Shallow comparisons | Symptom→device table, decision process, combo-unit trade-offs, dust-mite/humidity link, never run humidifier + dehumidifier together |
+| Air purifier for smoke | Product lists | EPA 2/3 CADR rule + bars, EPA DIY box-fan research, HVAC MERV 13 steps, what smoke components cannot be filtered |
+| Garage AC | “Just add a vent” advice | IRC R302.5.2 duct rules, CO safety, Btu/ft² by insulation level + bars, insulate-first process |
+| Manometer | Product specs only | Unit conversions (249 Pa per in. w.c.), TESP method, manifold 3.5/10 in. w.c. from manuals, draft/CAZ, blower door |
+| How to reduce humidity | Listicles | Source→fix table, AC fan Auto explanation, dew-point target, crawl space, duct leakage |
+| What is relative humidity | Definitions only | Saturation capacity bars (calculated), dew-point table (calculated), same-air-different-RH example, sensor accuracy |
+| What is a mini-split | Marketing | Parts table, refrigerant cycle diagram, configurations, indoor unit types, comparison with other systems |
