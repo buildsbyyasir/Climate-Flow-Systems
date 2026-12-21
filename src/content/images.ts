@@ -208,4 +208,12 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/resources/hvac-maintenance-checklist': img('/img/pages/resources--hvac-maintenance-checklist.webp', 'Homeowner gently rinsing an outdoor air conditioner coil with a garden hose in spring'),
   '/resources/indoor-air-quality-terms': img('/img/pages/resources--indoor-air-quality-terms.webp', 'Bedroom with a portable HEPA air purifier and an air quality monitor on the nightstand'),
   '/resources/hvac-glossary': img('/img/pages/resources--hvac-glossary.webp', 'Basement furnace with supply plenum, branch ducts, side return with filter, PVC vent pipes and refrigerant lines'),
+  '/resources/hvac-serial-number-lookup': img('/img/pages/resources--hvac-serial-number-lookup.webp', 'Homeowner photographing the rating plate area above the service valves of an outdoor air conditioner'),
+  '/resources/carrier-serial-number-lookup': img('/img/pages/resources--carrier-serial-number-lookup.webp', 'Outdoor condensing unit with insulated suction line and copper liquid line connected to service valves below a label'),
+  '/resources/trane-serial-number-lookup': img('/img/pages/resources--trane-serial-number-lookup.webp', 'Technician lighting the label on the inside of a removed furnace door panel in a basement'),
+  '/resources/lennox-serial-number-lookup': img('/img/pages/resources--lennox-serial-number-lookup.webp', 'HVAC technician recording equipment details beside a closed outdoor unit next to a brick house'),
+  '/resources/goodman-serial-number-age': img('/img/pages/resources--goodman-serial-number-age.webp', 'Outdoor air conditioner on a composite pad with a wall disconnect and line set entering the house'),
+  '/resources/york-serial-number-lookup': img('/img/pages/resources--york-serial-number-lookup.webp', 'Homeowner photographing the plate on the side of an outdoor air conditioner in autumn'),
+  '/heating-cooling/air-conditioners/ac-brands': img('/img/pages/heating-cooling--air-conditioners--ac-brands.webp', 'Three different outdoor air conditioner condensing units on separate pads beside a two-story house'),
+  '/indoor-air-quality/air-purifiers/air-purifier-brands': img('/img/pages/indoor-air-quality--air-purifiers--air-purifier-brands.webp', 'Three portable air purifiers of different shapes compared side by side in a living room'),
 };

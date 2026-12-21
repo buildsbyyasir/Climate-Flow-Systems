@@ -2,6 +2,7 @@ import type { Article } from './types';
 import { RES1 } from './res1';
 import { RES2 } from './res2';
 import { RES3 } from './res3';
+import { RES4 } from './res4';
 
 /** Engineering Library pages written to the full article standard. They render at /resources/<slug> and replace any short RESOURCES entry with the same URL. */
-export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3 };
+export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4 };

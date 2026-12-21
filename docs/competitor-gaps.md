@@ -399,3 +399,16 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Superheat & subcooling | Formula only | Target SH table, diagnostic patterns, TXV/EEV methods, worked R-410A example |
 | Attic ventilation | Ratios only | NFA table, IRC R806.2 exception with CZ 6–8 condition, vent counting, air sealing, ice dams |
 | R-value | Series sum only | CI table, parallel-path whole-wall table, R per inch, roofs/floors, code U-factor check |
+
+## Batch 20 (final 8 planned pages)
+
+| Page | Gaps found in ranking pages | How we filled them |
+|---|---|---|
+| /resources/hvac-serial-number-lookup | Brand decoders with no sources, no warranty registration comparison, no ambiguity rules | Family table with cited formats, week-to-month table, cross-check clues (refrigerant, SEER2 label, printed date), registration-window chart from official pages, American Standard lookup steps |
+| /resources/carrier-serial-number-lookup | ICP brands and 1970s codes missing; warranty labor option rarely explained | ICP letter-year-week format, older Carrier/Bryant/BDP codes, Consumer Choice coverage chart from Carrier pages |
+| /resources/trane-serial-number-lookup | 2002–2009 vs 2010 formats confused; GE-era serials ignored | How to tell formats apart, GE code caveats, Trane base vs registered terms, 60-day manufacture-date default, transfer rules |
+| /resources/lennox-serial-number-lookup | Plant code misread as year; Allied Air brands absent; dealer-only claims not mentioned | Month-letter key, other styles, Armstrong/AirEase/Concord/Ducane notes, Lennox series coverage chart, 45-day claim rule |
+| /resources/goodman-serial-number-age | Month vs week conflict never resolved | Majority reading with rules, computed gap chart, BLACKHORSE cipher, Goodman 60-day registration and state exceptions |
+| /resources/york-serial-number-lookup | Month letters presented with false certainty | Agreed A–H vs disputed K–N table, repeating year letters, Bosch ownership, York 90-day rule chart |
+| /heating-cooling/air-conditioners/ac-brands | Rankings without data; parent companies hidden | Six corporate families with cited ownership, DOE 2023 SEER2 chart, tier table, warranty comparison, quote checklist |
+| /indoor-air-quality/air-purifiers/air-purifier-brands | Coverage claims compared on different ACH bases | CADR × 1.55 method, computed room sizes, airflow vs CADR for IQAir and Austin Air, Honeywell licensing and filters, CARB ozone rule, Molekule NAD/NARB record |
