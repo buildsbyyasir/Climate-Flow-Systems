@@ -245,3 +245,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | home-climate-control | ASHRAE 55 six factors, coordinated envelope→controls→humidity→ventilation approach, heat pump setback caution |
 | pm2-5 | 2024 AQI breakpoints chart, 9.0 µg/m³ annual standard, WHO 5, cooking/range hood, sensor limits, NowCast |
 | air-purifier-for-dust | 2/3 CADR rule with ACH chart, what purifiers can't remove, speed vs CADR, running-cost math |
+
+## New batch 9 (10 pages)
+| Page | Gap filled |
+|---|---|
+| how-dehumidifiers-work | Heat-added formula (why rooms warm), IEF energy estimate, ENERGY STAR v6 IEF chart, desiccant vs compressor table, frost |
+| thermostats | Terminal table, C-wire options, ENERGY STAR run-time criteria chart, heat pump/heat-only/millivolt/RV cases, placement |
+| plumbing-vent-stack | Stack vent vs vent stack, clog signs, IRC 6 in rule vs state amendments chart, AAV limits (no positive-pressure relief), frost closure |
+| ac-blowing-warm-air | Ordered checks, outdoor unit symptom table, temperature split method, low airflow vs warm air, what not to do |
+| cadr-room-size | Volume-based CADR formula for any ceiling, CADR-by-area chart, ACH targets, multi-unit rooms, test limits |
+| diffusers-and-grilles | Diffuser/register/grille definitions, Coanda effect, face-velocity math + chart, NC, return sizing example |
+| parts-of-an-air-conditioner | Outdoor/indoor/control part tables with failure modes, "AC control panel" meanings, TXV vs piston, safeties |
+| heat-recovery-ventilator | SRE ranges from Broan and IMT, recovered-heat formula, supply-temp-by-effectiveness chart, defrost, ducting strategies |
+| mini-split-types | Wall/cassette/floor/ducted comparison, single vs multi-zone table, small-room minimum capacity issue, selection process |
+| ductwork-replacement-cost | Five published sources compared, midpoint chart, material costs, per-run pricing, seal vs replace, why figures differ |
