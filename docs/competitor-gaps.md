@@ -301,3 +301,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | ac-error-codes | Fake brand code lists | Category-based reading method, safe reset rules, no fabricated brand codes |
 | heat-pump-not-heating | Misses lukewarm-air and O/B wiring | Balance point, aux vs emergency, reversing valve, thermostat wiring after replacement |
 | mini-split-installation-guide | Skips nitrogen test and decay | Micron gauge placement, core tools, decay interpretation, electrical, line set reuse |
+
+## Batch 13 (2026-12-21)
+| Page | Gap competitors leave | How we filled it |
+|---|---|---|
+| manual-j-load-calculation | No worked math, vague design temps | 1%/99% design conditions, U×A×ΔT and infiltration formulas, component-by-component heat-loss example and chart, report checklist |
+| manual-s-equipment-selection | Nameplate tons only | Expanded performance data, 90/115/120/130% limits chart, latent test, heat pump and furnace rules, worked pass/fail table |
+| heat-pump-balance-point | Definition only | Thermal and economic formulas, worked 26°F example with backup-heat chart, break-even COP math, lockout settings |
+| multi-zone-mini-split | Sales-focused pros/cons | NY Clean Heat efficiency penalty (>3 heads), head minimum capacity, layout comparison, A2L room-size note |
+| superheat-and-subcooling | Formulas without context | R-410A worked example, piston vs TXV methods, BSC 5°F rule, diagnostic pattern table, glide handling |
+| hvac-tune-up-checklist | Generic “21-point” lists | ENERGY STAR items, cooling and furnace tables, readings to request, ACCA 4 reference, red flags |
+| hvac-diagnostic-tools | Product listicles | Tool-by-measurement mapping, diagnostic sequence, example diagnosis, homeowner tool list; no fabricated product tests |
+| repair-or-replace-ac | Single rule of thumb | ENERGY STAR 10/15-year guidance, $5,000 rule chart, refrigerant/matching issues, 5-year cost comparison, checklist |
+| ac-short-cycling | Causes list only | Sourced cycle lengths chart, diagnostic sequence, cause/clue/fixer table, humidity and fan-setting effects |
+| ac-frozen-coil | Thaw tips only | Physics of freezing, safe thaw steps, Carrier thaw-time chart, airflow-first rule, outdoor-line ice explained |
