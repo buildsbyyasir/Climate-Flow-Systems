@@ -22,7 +22,7 @@ export default async function Search({ searchParams }: P) {
   return (
     <div className="container" style={{ paddingBottom: 64 }}>
       <Breadcrumbs crumbs={[{ name: 'Search', path: '/search' }]} />
-      <h1 style={{ fontSize: 32 }}>{q ? `Results for “${q}”` : 'Search'}</h1>
+      <h1 className="hub-title">{q ? `Results for “${q}”` : 'Search'}</h1>
       {q && results.length === 0 && <p>No published guides match yet. Try a broader term, or browse the <Link href="/tools">calculators</Link>.</p>}
       <ul style={{ listStyle: 'none', padding: 0, display: 'grid', gap: 12 }}>
         {results.map(({ p }) => <li key={p.url} className="card" style={{ padding: 16 }}><Link href={p.url} style={{ fontWeight: 600 }}>{p.title}</Link><span style={{ display: 'block', fontSize: 13, color: 'var(--muted)' }}>{p.format}</span></li>)}

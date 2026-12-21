@@ -1,11 +1,11 @@
 'use client';
 
 import { useMemo, useState } from 'react';
-import { defaults, toolBySlug, type Values } from '@/lib/calc/tools';
+import { calcBySlug, defaults, type Values } from '@/lib/calc/catalog';
 
 /** Generic calculator UI. Takes only the slug so the compute functions stay in one module. */
 export function ToolForm({ slug }: { slug: string }) {
-  const tool = toolBySlug(slug)!;
+  const tool = calcBySlug(slug)!;
   const [v, setV] = useState<Values>(() => defaults(tool));
   const result = useMemo(() => tool.compute(v), [tool, v]);
   const method = v.method as string | undefined;

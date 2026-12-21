@@ -24,7 +24,7 @@ export function CatIcon({ parts, size = 22 }: { parts: IconPart[]; size?: number
 }
 
 /** Disclosure-pattern mega menu: click/Enter opens, Escape and outside click close, works without hover. */
-export function MainNav({ menu }: { menu: MenuData }) {
+export function MainNav({ menu, links = [] }: { menu: MenuData; links?: { href: string; label: string }[] }) {
   const [open, setOpen] = useState<string | null>(null);
   const [mobile, setMobile] = useState(false);
   const ref = useRef<HTMLElement>(null);
@@ -34,26 +34,31 @@ export function MainNav({ menu }: { menu: MenuData }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(null);
     const onClick = (e: MouseEvent) => { if (ref.current && !ref.current.contains(e.target as Node)) setOpen(null); };
+    const mq = window.matchMedia('(min-width: 1241px)');
+    const onMq = () => { if (mq.matches) setMobile(false); };
+    mq.addEventListener('change', onMq);
     document.addEventListener('keydown', onKey);
     document.addEventListener('click', onClick);
-    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('click', onClick); };
+    return () => { mq.removeEventListener('change', onMq); document.removeEventListener('keydown', onKey); document.removeEventListener('click', onClick); };
   }, []);
 
   return (
     <nav className="mainnav" aria-label="Main" ref={ref}>
       <div className="container">
-        <button className="menu-toggle" aria-expanded={mobile} aria-controls="top-list" onClick={() => setMobile((m) => !m)}>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
-          Menu
+        <button type="button" className="menu-toggle" aria-expanded={mobile} aria-controls="top-list" onClick={() => setMobile((m) => !m)}>
+          {mobile
+            ? <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
+            : <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" /></svg>}
+          {mobile ? 'Close menu' : 'Menu'}
         </button>
         <ul id="top-list" className={`top-list${mobile ? ' open' : ''}`}>
-          <li><Link href="/" className="top home" aria-label="Home" aria-current={path === '/' ? 'page' : undefined}><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3Z" /></svg></Link></li>
+          <li><Link href="/" className="top home" aria-label="Home" aria-current={path === '/' ? 'page' : undefined}><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3Z" /></svg><span className="mobile-only">Home</span></Link></li>
           {menu.map((c) => {
             const isOpen = open === c.slug;
             const active = path.startsWith(`/${c.slug}`);
             return (
               <li key={c.slug}>
-                <button className="top" aria-expanded={isOpen} aria-controls={`mega-${c.slug}`} aria-current={active ? 'page' : undefined} onClick={() => setOpen(isOpen ? null : c.slug)}>
+                <button type="button" className="top" aria-expanded={isOpen} aria-controls={`mega-${c.slug}`} aria-current={active ? 'page' : undefined} onClick={() => setOpen(isOpen ? null : c.slug)}>
                   {c.label} <span className="caret" aria-hidden="true">{isOpen ? '▴' : '▾'}</span>
                 </button>
                 {isOpen && (
@@ -81,10 +86,10 @@ export function MainNav({ menu }: { menu: MenuData }) {
                       <div className="mega-feature">
                         {c.feature ? (
                           <>
-                            <span style={{ fontSize: 12, textTransform: 'uppercase', letterSpacing: 0.8, color: '#8FD0C5' }}>Featured tool</span>
+                            <span className="mega-kicker">Featured tool</span>
                             <strong>{c.feature.title}</strong>
                             <span>{c.feature.description}</span>
-                            <Link className="btn" href={c.feature.href} style={{ alignSelf: 'flex-start', fontSize: 14, padding: '10px 16px' }}>Open Calculator →</Link>
+                            <Link className="btn mega-btn" href={c.feature.href}>Open Calculator →</Link>
                           </>
                         ) : <strong>{c.name}</strong>}
                       </div>
@@ -94,6 +99,11 @@ export function MainNav({ menu }: { menu: MenuData }) {
               </li>
             );
           })}
+          {links.map((l, i) => (
+            <li key={l.href} className={`mobile-only util-item${i === 0 ? ' util-first' : ''}`}>
+              <Link href={l.href} className="top" aria-current={path === l.href || path.startsWith(`${l.href}/`) ? 'page' : undefined}>{l.label}</Link>
+            </li>
+          ))}
         </ul>
       </div>
     </nav>
