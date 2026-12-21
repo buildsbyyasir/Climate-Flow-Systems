@@ -10,7 +10,7 @@ export default function Tools() {
   return (
     <div className="container" style={{ paddingBottom: 64 }}>
       <Breadcrumbs crumbs={[{ name: 'Tools', path: '/tools' }]} />
-      <h1 style={{ fontSize: 36, margin: '0 0 8px' }}>HVAC Calculators &amp; Engineering Tools</h1>
+      <h1 className="hub-title">HVAC Calculators &amp; Engineering Tools</h1>
       <p className="lede">Every calculator shows its formula, assumptions and a worked example, and is unit-tested against reference values.</p>
       <div className="grid3">
         {TOOLS.map((t) => (

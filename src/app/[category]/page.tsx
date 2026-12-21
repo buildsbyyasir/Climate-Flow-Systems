@@ -22,12 +22,12 @@ export default async function CategoryPage({ params }: P) {
   return (
     <div className="container">
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${c.slug}` }]} />
-      <h1 style={{ fontSize: 36, margin: '0 0 8px' }}>{c.name}</h1>
+      <h1 className="hub-title">{c.name}</h1>
       <p className="lede">Browse by topic. Published guides are linked; topics marked “coming soon” are on our research roadmap.</p>
       <nav aria-label="Browse by format" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 28 }}>
         {FORMATS.map((f) => {
           const n = pagesIn(c.slug).filter((p) => p.format === f).length;
-          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', borderColor: 'var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
+          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', border: '1px solid var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
         })}
       </nav>
       <div className="grid3" style={{ paddingBottom: 40 }}>

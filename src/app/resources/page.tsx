@@ -11,7 +11,7 @@ export default function Library() {
   return (
     <div className="container" style={{ paddingBottom: 64 }}>
       <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }]} />
-      <h1 style={{ fontSize: 36, margin: '0 0 8px' }}>Engineering Library</h1>
+      <h1 className="hub-title">Engineering Library</h1>
       <p className="lede">Reference charts and tables, computed from published equations or manufacturer data, with the method stated.</p>
       <div className="grid3">
         {Object.entries({ ...RESOURCES, ...RESOURCE_ARTICLES } as Record<string, { title: string; description: string }>).map(([u, r]) => (

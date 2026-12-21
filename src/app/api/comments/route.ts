@@ -8,12 +8,13 @@ const off = () => NextResponse.json({ error: 'Comments are not configured.' }, {
 const canComment = (path: string) => isPublished(path) && (ARTICLES[path]?.comments ?? path.startsWith('/tools/'));
 
 export async function GET(req: NextRequest) {
-  if (!commentsEnabled()) return off();
+  // Reading is never an error: without storage the thread is simply closed (no console noise).
+  if (!commentsEnabled()) return NextResponse.json({ enabled: false, comments: [] });
   const path = req.nextUrl.searchParams.get('path') ?? '';
-  if (!canComment(path)) return NextResponse.json({ comments: [] });
+  if (!canComment(path)) return NextResponse.json({ enabled: false, comments: [] });
   const list = await approved(path);
   // Never expose email hashes publicly.
-  return NextResponse.json({ comments: list.map(({ id, name, body, createdAt, parentId }) => ({ id, name, body, createdAt, parentId })) }, { headers: { 'cache-control': 's-maxage=60, stale-while-revalidate=300' } });
+  return NextResponse.json({ enabled: true, comments: list.map(({ id, name, body, createdAt, parentId }) => ({ id, name, body, createdAt, parentId })) }, { headers: { 'cache-control': 's-maxage=60, stale-while-revalidate=300' } });
 }
 
 export async function POST(req: NextRequest) {

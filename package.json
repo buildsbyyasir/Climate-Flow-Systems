@@ -9,7 +9,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
+    "lint": "eslint src",
     "typecheck": "tsc --noEmit",
     "test": "tsx --test src/lib/calc/formulas.test.ts src/lib/calc/formulas2.test.ts src/lib/calc/tools.test.ts src/lib/site.test.ts"
   },
