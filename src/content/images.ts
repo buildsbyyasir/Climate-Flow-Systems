@@ -74,4 +74,8 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/heating-cooling/sizing-costs/furnace-replacement-cost': img('/img/pages/heating-cooling--sizing-costs--furnace-replacement-cost.webp', 'Condensing gas furnace in a basement with two white PVC vent pipes, a gas shutoff valve and the supply plenum above'),
   '/heating-cooling/air-conditioners/portable-air-conditioner': img('/img/pages/heating-cooling--air-conditioners--portable-air-conditioner.webp', 'Single-hose portable air conditioner in a bedroom with its exhaust hose connected to a window kit'),
   '/heating-cooling/sizing-costs/heat-pump-cost': img('/img/pages/heating-cooling--sizing-costs--heat-pump-cost.webp', 'Two installers setting a heat pump outdoor unit on a raised stand above a gravel pad in early winter'),
+  '/indoor-air-quality/air-purifiers/air-purifier-buying-guide': img('/img/pages/indoor-air-quality--air-purifiers--air-purifier-buying-guide.webp', 'White tower HEPA air purifier on a wood floor beside a sofa in a bright living room'),
+  '/climate-moisture/dehumidifiers/basement-dehumidifier': img('/img/pages/climate-moisture--dehumidifiers--basement-dehumidifier.webp', 'Portable dehumidifier in an unfinished block-wall basement with a clear drain hose running to a floor drain'),
+  '/indoor-air-quality/dust/dust-collection-systems': img('/img/pages/indoor-air-quality--dust--dust-collection-systems.webp', 'Home woodshop with metal dust collection ducts and blast gates dropping to a table saw and jointer, cyclone collector in the corner'),
+  '/hvac-troubleshooting/maintenance/ac-maintenance': img('/img/pages/hvac-troubleshooting--maintenance--ac-maintenance.webp', 'Gloved hands gently rinsing an outdoor air conditioner condenser coil with a garden hose'),
 };

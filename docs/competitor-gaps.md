@@ -173,3 +173,11 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **Ranking pages:** EnergySage, Carrier, Bryant, Fixr, ConsumerAffairs, This Old House, Inch Calculator.
 - **Gaps:** quote averages vs planning ranges explained, state spread, cost per ton, electrical and duct requirements, running-cost comparison by fuel, 25C end, standard vs cold-climate decision.
 - **Our page adds:** source table and chart, per-ton formula, annual cost table, quote checklist, sequence diagram.
+
+## New batch 3 (2026-12-21)
+| Page | Gap found in top results | How we filled it |
+|---|---|---|
+| Air purifier buying guide | Retailer guides repeat "room size" claims and list features without numbers; few explain CADR at the speed actually used, carbon weight, or 5-year running cost | ACH formula + CADR bars, "compare at the speed you use" key box, total-cost formula, certification table (AHAM, ENERGY STAR, CARB, AAFA, FDA), at-home PM2.5 check |
+| Basement dehumidifier | Product pages give pint sizes on the old pre-2019 basis and ignore why basements are damp | Moisture-source table, RH-vs-temperature chart (psychrometric), current-pint sizing table, cold-basement/defrost, rim-joist sealing, "don't open windows in summer" (GBA/JLC) |
+| Dust collection systems | Tool-maker blogs give CFM numbers but rarely explain velocity vs duct area, static pressure, or fire/health rules | CFM = fpm × area formula + duct bars, 4,000/3,500 fpm design rule (Rockler/Spiral), SP formula, cyclone vs single-stage table, IARC/NIOSH wood dust, NFPA 664 / OSHA note, exhaust-heat-loss formula |
+| AC maintenance | Contractor pages are sales-led checklists; little on what readings a tune-up should record | DOE 5–15% filter savings with $ bars, homeowner vs pro table, ACCA Std 4 tune-up checklist, refrigerant-leak truth, temperature-split check, keep-your-readings advice |
