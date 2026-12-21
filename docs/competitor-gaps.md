@@ -217,3 +217,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | How to reduce humidity | Listicles | Source→fix table, AC fan Auto explanation, dew-point target, crawl space, duct leakage |
 | What is relative humidity | Definitions only | Saturation capacity bars (calculated), dew-point table (calculated), same-air-different-RH example, sensor accuracy |
 | What is a mini-split | Marketing | Parts table, refrigerant cycle diagram, configurations, indoor unit types, comparison with other systems |
+
+## New batch 7 — 10 pages (2026-12-21)
+| Page | Gap found in top results | How we filled it |
+|---|---|---|
+| Washable vs disposable filters | Brand pages claim washable = better | MERV/ASHRAE 52.2 framing, mold risk from damp filters, 5-year cost bars from stated assumptions, cleaning process, fit/bypass |
+| VOCs | Lists of sources only | EPA “up to 10× higher indoors”, TSCA Title VI limit bars (0.05/0.09/0.11/0.13 ppm), indoor chemistry, measurement-method table |
+| Humidistats & sensors | Product listings | Capacitive sensor process, accuracy/drift, placement rules, salt-test calibration, control logic per equipment |
+| Smoke alarms | Basic tips | NFPA locations process, ionization/photoelectric/dual table, smoke vs CO table (UL 217/2034), power options, statistics |
+| Air ionizers | Marketing vs scare pieces | EPA bipolar-ionization statement, ozone limit bars (UL 2998 5 ppb, CARB 50, FDA 50, 70 ppb standard), CARB 2023 white paper |
+| Mold in AC | Generic cleaning tips | Growth process, signs table, window/mini-split/central steps, EPA biocide caution, 10 ft² guidance |
+| How to reduce dust | Cleaning listicles | Source table, cleaning sequence, HVAC/duct-leak role, air sealing, mite humidity, EPA duct-cleaning position |
+| Dehumidifier for mold | Product pages | Surface-RH explanation, target table, 2019 pint ratings, 24–48 h drying, source-control table |
+| What is IAQ | Definitions | Pollutant/source/control table, “three strategies” callout, assessment table, EPA VOC fact |
+| Duct insulation | Product specs | IECC R-8/R-6 (R403.3.1), heat-gain formula + bars incl. buried R-25, faced vs unfaced, condensation, install steps |
