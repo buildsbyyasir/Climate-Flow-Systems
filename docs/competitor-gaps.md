@@ -385,3 +385,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Air velocity | Air only | Duct velocity/VP tables, copper velocity limits (CDA), gpm limits table |
 | Darcy–Weisbach | Theory only | Type L head-loss table with Hazen–Williams comparison, temperature effect, pump example |
 | SEER2 savings | Old SEER numbers | DOE 2023 regional minimums, SEER→SEER2 conversion, cost table, hours from bills |
+
+## Batch 19 (2026-12-21) — remaining calculator guides
+| Calculator | Gap in typical ranking pages | Filled with |
+|---|---|---|
+| Heat loss | Single total | Component chart, UA method, design-temp table, improvement comparison, room-by-room |
+| Dew point | Formula only | Dew point table, window surface/max-RH table, wall/attic/crawl condensation, dew point vs RH |
+| Psychrometric | Bare properties | Property table, processes, coil and mixing examples, altitude table, humidification |
+| Air purifier size | CADR rule only | 2/3 rule vs EPA 4.8 ACH table (sourced), eACH removal times, speed/noise, worked bedroom |
+| Fan laws | Equations only | Speed table, power chart, energy example, size laws, ECM vs PSC, commissioning use |
+| TEL | Definition | Friction-rate table, longest-run example, fitting improvements, ASP scenarios |
+| Return grille | Single rule | Area table, sourced velocity guidance, filter grille capacity, transfer/jumper paths |
+| Superheat & subcooling | Formula only | Target SH table, diagnostic patterns, TXV/EEV methods, worked R-410A example |
+| Attic ventilation | Ratios only | NFA table, IRC R806.2 exception with CZ 6–8 condition, vent counting, air sealing, ice dams |
+| R-value | Series sum only | CI table, parallel-path whole-wall table, R per inch, roofs/floors, code U-factor check |
