@@ -27,7 +27,7 @@ export default async function CategoryPage({ params }: P) {
       <nav aria-label="Browse by format" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 28 }}>
         {FORMATS.map((f) => {
           const n = pagesIn(c.slug).filter((p) => p.format === f).length;
-          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', borderColor: 'var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
+          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', border: '1px solid var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
         })}
       </nav>
       <div className="grid3" style={{ paddingBottom: 40 }}>

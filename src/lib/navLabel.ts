@@ -5,5 +5,5 @@
 export function navLabel(title: string): string {
   const head = title.split(':')[0].trim();
   const short = head.replace(/\s*\([^)]*\)\s*$/, '').trim();
-  return (short || head).replace(/\?$/, '');
+  return short || head;
 }

@@ -81,6 +81,13 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 .mega-btn { align-self: flex-start; font-size: 14px; padding: 10px 16px; }
 .menu-toggle { display: none; }
 .mobile-only { display: none; }
+/* Laptop widths: tighten the bar so all categories fit on one row. */
+@media (min-width: 1241px) and (max-width: 1439px) {
+  .mainnav .top { padding: 0 8px; font-size: 12.5px; }
+  .mainnav .home { padding: 0 14px; margin-right: 2px; }
+  .search { flex-basis: 240px; }
+  .utility { gap: 16px; }
+}
 /* Desktop mega menu never runs taller than the screen. */
 @media (min-width: 1241px) {
   .mega-inner { max-height: calc(100vh - 140px); overflow-y: auto; }
