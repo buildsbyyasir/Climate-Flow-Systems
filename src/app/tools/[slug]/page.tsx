@@ -1,5 +1,6 @@
 import { notFound } from 'next/navigation';
 import { Blocks, RelatedBox } from '@/components/ArticleView';
+import { PAGE_IMAGES } from '@/content/images';
 import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { Comments } from '@/components/Comments';
@@ -48,7 +49,16 @@ export default async function ToolPage({ params }: P) {
           <ul>{t.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
           <Comments path={path} />
         </article>
-        <aside><RelatedBox links={t.related} /><AdSlot variant="sidebar" /></aside>
+        <aside>
+          {PAGE_IMAGES[`/tools/${t.slug}`] && (
+            <figure className="art-photo" style={{ margin: 0 }}>
+              <img src={PAGE_IMAGES[`/tools/${t.slug}`].src} width={PAGE_IMAGES[`/tools/${t.slug}`].width} height={PAGE_IMAGES[`/tools/${t.slug}`].height} alt={PAGE_IMAGES[`/tools/${t.slug}`].alt} loading="lazy" />
+              <figcaption>{PAGE_IMAGES[`/tools/${t.slug}`].caption}</figcaption>
+            </figure>
+          )}
+          <RelatedBox links={t.related} />
+          <AdSlot variant="sidebar" />
+        </aside>
       </div>
     </div>
   );
