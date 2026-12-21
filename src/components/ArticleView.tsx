@@ -4,6 +4,7 @@ import { isPublished } from '@/lib/site';
 import { AdSlot } from './AdSlot';
 import { Comments } from './Comments';
 import { Diagram } from './Diagrams';
+import { PAGE_IMAGES } from '@/content/images';
 
 export function ArticleView({ a, path }: { a: Article; path: string }) {
   const toc = a.blocks.filter((b): b is Extract<typeof b, { type: 'h2' }> => b.type === 'h2');
@@ -20,6 +21,12 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
           <span>{a.readMin} min read</span>
           <Link href="/editorial-policy">How we research</Link>
         </div>
+        {PAGE_IMAGES[path] && (
+          <figure className="art-photo">
+            <img src={PAGE_IMAGES[path].src} width={PAGE_IMAGES[path].width} height={PAGE_IMAGES[path].height} alt={PAGE_IMAGES[path].alt} fetchPriority="high" />
+            <figcaption>{PAGE_IMAGES[path].caption}</figcaption>
+          </figure>
+        )}
         {toc.length > 2 && (
           <nav className="toc" aria-label="On this page">
             <h2>On this page</h2>

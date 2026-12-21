@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
+import type { IconPart } from '@/lib/categoryMeta';
 
 export type MenuData = {
   slug: string;
@@ -10,7 +11,17 @@ export type MenuData = {
   name: string;
   groups: { slug: string; name: string; links: { title: string; url: string; published: boolean }[] }[];
   feature: { title: string; description: string; href: string } | null;
+  icon: IconPart[];
+  blurb: string;
 }[];
+
+export function CatIcon({ parts, size = 22 }: { parts: IconPart[]; size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {parts.map((p, i) => p.t === 'path' ? <path key={i} d={p.d} /> : p.t === 'circle' ? <circle key={i} cx={p.cx} cy={p.cy} r={p.r} /> : <rect key={i} x={p.x} y={p.y} width={p.w} height={p.h} rx={p.rx} />)}
+    </svg>
+  );
+}
 
 /** Disclosure-pattern mega menu: click/Enter opens, Escape and outside click close, works without hover. */
 export function MainNav({ menu }: { menu: MenuData }) {
@@ -48,17 +59,24 @@ export function MainNav({ menu }: { menu: MenuData }) {
                 {isOpen && (
                   <div className="mega" id={`mega-${c.slug}`}>
                     <div className="mega-inner">
-                      <div className="mega-cols">
-                        {c.groups.map((g) => (
-                          <div key={g.slug}>
-                            <h3><Link href={`/${c.slug}/${g.slug}`}>{g.name}</Link></h3>
-                            <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
-                              {g.links.map((l) => (
-                                <li key={l.url}>{l.published ? <Link href={l.url}>{l.title}</Link> : <span className="planned">{l.title}</span>}</li>
-                              ))}
-                            </ul>
-                          </div>
-                        ))}
+                      <div className="mega-main">
+                        <div className="mega-head">
+                          <span className="mega-ico"><CatIcon parts={c.icon} /></span>
+                          <span className="mega-title"><strong>{c.name}</strong><span>{c.blurb}</span></span>
+                          <Link className="mega-all" href={`/${c.slug}`}>View all guides →</Link>
+                        </div>
+                        <div className="mega-cols">
+                          {c.groups.map((g) => (
+                            <div key={g.slug} className="mega-group">
+                              <h3><Link href={`/${c.slug}/${g.slug}`}>{g.name}</Link></h3>
+                              {g.links.length > 0 ? (
+                                <ul>{g.links.map((l) => <li key={l.url}><Link href={l.url}>{l.title}</Link></li>)}</ul>
+                              ) : (
+                                <Link className="mega-overview" href={`/${c.slug}/${g.slug}`}>Topic overview →</Link>
+                              )}
+                            </div>
+                          ))}
+                        </div>
                       </div>
                       <div className="mega-feature">
                         {c.feature ? (
@@ -69,7 +87,6 @@ export function MainNav({ menu }: { menu: MenuData }) {
                             <Link className="btn" href={c.feature.href} style={{ alignSelf: 'flex-start', fontSize: 14, padding: '10px 16px' }}>Open Calculator →</Link>
                           </>
                         ) : <strong>{c.name}</strong>}
-                        <Link href={`/${c.slug}`} style={{ color: '#fff', fontSize: 13, marginTop: 'auto' }}>View all {c.label} guides →</Link>
                       </div>
                     </div>
                   </div>

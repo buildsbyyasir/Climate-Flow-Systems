@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { CATEGORIES, NAV_LABEL, SITE, pagesIn, subcategoriesOf } from '@/lib/site';
 import { TOOLS } from '@/lib/calc/tools';
+import { CATEGORY_META } from '@/lib/categoryMeta';
 import { LogoMark } from './Logo';
 import { MainNav, type MenuData } from './MainNav';
 
@@ -16,10 +17,13 @@ function menuData(): MenuData {
         slug: s.slug,
         name: s.name,
         links: pagesIn(c.slug, s.slug)
-          .sort((a, b) => Number(b.published) - Number(a.published) || b.volume - a.volume)
-          .slice(0, 6)
-          .map((p) => ({ title: p.title.split(':')[0], url: p.url, published: p.published })),
+          .filter((p) => p.published)
+          .sort((a, b) => b.volume - a.volume)
+          .slice(0, 5)
+          .map((p) => ({ title: p.title.split(':')[0].split('(')[0].trim(), url: p.url, published: true })),
       })),
+      icon: CATEGORY_META[c.slug]?.icon ?? [],
+      blurb: CATEGORY_META[c.slug]?.blurb ?? '',
       feature: tool ? { title: tool.title.split(':')[0].split('(')[0].trim(), description: tool.description, href: `/tools/${tool.slug}` } : null,
     };
   });
