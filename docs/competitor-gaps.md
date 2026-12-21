@@ -287,3 +287,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | coefficient-of-performance | COP and Carnot formulas, HSPF→COP chart, cost per MMBtu, primary-energy view, part-load and defrost effects |
 | blower-motor | PSC vs ECM table and efficiency chart, DOE FER rule (July 3, 2019), airflow formula, capacitor and ECM module diagnosis |
 | fan-coil-unit | 500 × gpm × ΔT formula, two-pipe vs four-pipe, DOAS ventilation, low-temperature hot water for heat pumps |
+
+## Batch 12 (2026-12-21)
+| Page | Gap competitors leave | How we filled it |
+|---|---|---|
+| sensible-heat-ratio | No worked grains/cfm math, room vs coil SHR | SHR formulas, 30-person room example, SHR bar chart computed from 0.68 × cfm × Δgr |
+| refrigerants | Vague on dates and A2L safety | EPA Technology Transitions context, GWP chart, A2L charge limits, leak sensors, matched-system rule |
+| air-balancing | No procedure or tolerances | Step-by-step proportional balancing, TESP first, room pressure, flow hood vs anemometer |
+| evaporative-cooler | No sizing math or water use | DOE ACH 20–40 sizing example, DOE relief opening 1–2 sq ft/1,000 cfm, CLIMAS water and cost figures |
+| makeup-air | Code threshold only | Passive vs powered, depressurization testing, duct sizing, hood capture vs cfm |
+| packaged-unit | Generic pros/cons | DOE SEER2/HSPF2 floors chart, condensate trap, duct transitions, rooftop vs ground |
+| furnace-maintenance | Short checklists | Flame sensor, igniter, inducer, limit tests, condensing extras, sourced tune-up cost ranges |
+| ac-error-codes | Fake brand code lists | Category-based reading method, safe reset rules, no fabricated brand codes |
+| heat-pump-not-heating | Misses lukewarm-air and O/B wiring | Balance point, aux vs emergency, reversing valve, thermostat wiring after replacement |
+| mini-split-installation-guide | Skips nitrogen test and decay | Micron gauge placement, core tools, decay interpretation, electrical, line set reuse |
