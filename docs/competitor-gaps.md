@@ -273,3 +273,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | how-to-increase-humidity | Why heated air is dry (Aprilaire 10°F→6% example), MCEE winter limits chart, air sealing first, white dust |
 | indoor-co2-levels | 420 ppm outdoor, 1,000 ppm myth (NIST/ASHRAE), steady-state CO2 formula + chart, occupational limits, NDIR monitors |
 | dual-fuel-heat-pump | Thermal vs economic balance point, breakeven COP formula + chart by gas price, worked switchover example, lockouts |
+
+## New batch 11 (10 pages)
+| Page | Gap filled |
+|---|---|
+| uv-air-purifiers | UV dose formula, EPA "limited effectiveness" for home units, coil vs air treatment, ozone, eye/skin safety, far-UVC |
+| hvac-zoning | Smallest-zone airflow rule, bypass vs variable-speed, CEE >10% heating savings modeling, commissioning, alternatives |
+| types-of-hvac-systems | System comparison table, DOE AFUE ranges, 95% AFUE rule (2028), DOE heat pump 50% claim, commercial overview |
+| reversing-valve | Flow table by mode, O/B logic and de-energized failure mode, internal bypass signs, solenoid vs valve, brazing care |
+| heat-pump-vs-furnace | DOE Btu/kWh chart, cost-per-MMBtu formulas + worked example incl. propane, climate fit, 2028 furnace standard |
+| furnace-blowing-cold-air | Ignition sequence diagram, high-limit and flame sensor detail, condensing furnace drains/vents, error codes, gas safety |
+| hvac-vs-ac | Clear definitions, system examples table, quote scope differences, ventilation as the forgotten V |
+| coefficient-of-performance | COP and Carnot formulas, HSPF→COP chart, cost per MMBtu, primary-energy view, part-load and defrost effects |
+| blower-motor | PSC vs ECM table and efficiency chart, DOE FER rule (July 3, 2019), airflow formula, capacitor and ECM module diagnosis |
+| fan-coil-unit | 500 × gpm × ΔT formula, two-pipe vs four-pipe, DOAS ventilation, low-temperature hot water for heat pumps |
