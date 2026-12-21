@@ -1,7 +1,69 @@
 /**
- * Hero photos per page URL. Files live in public/img/pages/. Every entry must describe what the
- * image actually shows; generated or illustrative images say so in the caption.
+ * Hero photos per page URL. Files live in public/img/pages/. Original images generated for this site with
+ * FLUX 3.1 via Vercel AI Gateway (2026-12-21) from docs/image-plan.json; illustrative, never presented as field
+ * or test photographs. Every entry must describe what the image actually shows.
  */
 export type PageImage = { src: string; alt: string; caption: string; width: number; height: number };
 
-export const PAGE_IMAGES: Record<string, PageImage> = {};
+const img = (src: string, alt: string): PageImage => ({ src, alt, caption: 'Illustrative image.', width: 1536, height: 864 });
+
+export const PAGE_IMAGES: Record<string, PageImage> = {
+  '/airflow-ducts/duct-design/cfm-per-ton': img('/img/pages/airflow-ducts--duct-design--cfm-per-ton.webp', 'Furnace with blower door removed showing a direct-drive blower wheel, with the evaporator coil and supply plenum above'),
+  '/airflow-ducts/duct-design/what-is-cfm': img('/img/pages/airflow-ducts--duct-design--what-is-cfm.webp', 'Technician on a stepladder measuring a ceiling register’s airflow with a capture hood'),
+  '/airflow-ducts/static-pressure/external-static-pressure': img('/img/pages/airflow-ducts--static-pressure--external-static-pressure.webp', 'Technician reading a digital manometer connected to test ports in the supply plenum and return duct of a gas furnace'),
+  '/climate-moisture/crawl-basement/basement-moisture': img('/img/pages/climate-moisture--crawl-basement--basement-moisture.webp', 'Unfinished basement with a dehumidifier draining to a floor drain and a lidded sump pit'),
+  '/climate-moisture/crawl-basement/crawl-space-encapsulation': img('/img/pages/climate-moisture--crawl-basement--crawl-space-encapsulation.webp', 'Encapsulated crawl space with a white vapor barrier sealed up the foundation walls'),
+  '/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier': img('/img/pages/climate-moisture--humidifiers--ultrasonic-vs-evaporative-humidifier.webp', 'Ultrasonic humidifier releasing visible mist beside a fan-driven evaporative humidifier'),
+  '/climate-moisture/humidity/ideal-indoor-humidity': img('/img/pages/climate-moisture--humidity--ideal-indoor-humidity.webp', 'Digital hygrometer on a living room shelf'),
+  '/heating-cooling/air-conditioners/how-central-ac-works': img('/img/pages/heating-cooling--air-conditioners--how-central-ac-works.webp', 'Central air conditioner condensing unit with insulated refrigerant lines entering the house and an electrical disconnect'),
+  '/heating-cooling/furnaces/furnace-types': img('/img/pages/heating-cooling--furnaces--furnace-types.webp', 'Condensing gas furnace with supply plenum, return duct, PVC vent pipes, condensate drain and gas shutoff'),
+  '/heating-cooling/furnaces/what-is-a-furnace': img('/img/pages/heating-cooling--furnaces--what-is-a-furnace.webp', 'Gas furnace with its burner compartment open, showing burners, gas valve and draft inducer'),
+  '/heating-cooling/heat-pumps/air-source-heat-pump': img('/img/pages/heating-cooling--heat-pumps--air-source-heat-pump.webp', 'Air-source heat pump outdoor unit on raised stands above snow beside a house'),
+  '/heating-cooling/heat-pumps/how-does-a-heat-pump-work': img('/img/pages/heating-cooling--heat-pumps--how-does-a-heat-pump-work.webp', 'Heat pump outdoor unit with an insulated refrigerant line set entering the house'),
+  '/heating-cooling/hvac-basics/efficiency-ratings': img('/img/pages/heating-cooling--hvac-basics--efficiency-ratings.webp', 'Outdoor heat pump unit beside a house, and a condensing gas furnace with PVC vent pipes in a basement'),
+  '/heating-cooling/hvac-basics/what-is-btu': img('/img/pages/heating-cooling--hvac-basics--what-is-btu.webp', 'Residential utility room with a gas furnace, supply plenum ductwork and a water heater'),
+  '/heating-cooling/hvac-basics/what-is-hvac': img('/img/pages/heating-cooling--hvac-basics--what-is-hvac.webp', 'Home mechanical room with furnace, coil, ductwork and refrigerant lines, outdoor unit and thermostat beyond'),
+  '/heating-cooling/mini-splits/ductless-mini-split': img('/img/pages/heating-cooling--mini-splits--ductless-mini-split.webp', 'Wall-mounted ductless mini-split indoor unit in a living room'),
+  '/heating-cooling/sizing-costs/ac-tonnage': img('/img/pages/heating-cooling--sizing-costs--ac-tonnage.webp', 'Two outdoor AC condensing units of different sizes beside a large house'),
+  '/hvac-equipment/coils-refrigerant/evaporator-coil': img('/img/pages/hvac-equipment--coils-refrigerant--evaporator-coil.webp', 'A-frame evaporator coil with copper tubes and aluminum fins above its condensate drain pan'),
+  '/hvac-equipment/coils-refrigerant/txv-expansion-valve': img('/img/pages/hvac-equipment--coils-refrigerant--txv-expansion-valve.webp', 'Thermostatic expansion valve feeding an evaporator coil distributor, with its sensing bulb strapped to the insulated suction line'),
+  '/hvac-troubleshooting/ac-problems/ac-not-working': img('/img/pages/hvac-troubleshooting--ac-problems--ac-not-working.webp', 'Technician testing an air conditioner’s outdoor disconnect with a multimeter'),
+  '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat': img('/img/pages/hvac-troubleshooting--heating-problems--aux-heat-vs-emergency-heat.webp', 'Open air handler cabinet showing electric resistance heat strips, inspected with a flashlight'),
+  '/hvac-troubleshooting/maintenance/ac-unit-cover': img('/img/pages/hvac-troubleshooting--maintenance--ac-unit-cover.webp', 'Outdoor AC unit in autumn with a breathable cover over only the top grille'),
+  '/hvac-troubleshooting/maintenance/how-to-change-air-filter': img('/img/pages/hvac-troubleshooting--maintenance--how-to-change-air-filter.webp', 'Replacing a dirty furnace filter with a new pleated filter'),
+  '/indoor-air-quality/air-filters/hepa-filter': img('/img/pages/indoor-air-quality--air-filters--hepa-filter.webp', 'Cylindrical HEPA filter cartridge lifted out of a portable air purifier'),
+  '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13': img('/img/pages/indoor-air-quality--air-filters--merv-8-vs-11-vs-13.webp', 'Three 1-inch pleated furnace filters of increasing pleat density beside a 4-inch media filter'),
+  '/indoor-air-quality/air-filters/merv-ratings': img('/img/pages/indoor-air-quality--air-filters--merv-ratings.webp', 'Sliding a pleated filter into the return-duct filter slot of a gas furnace, airflow arrow toward the blower'),
+  '/indoor-air-quality/air-purifiers/do-air-purifiers-work': img('/img/pages/indoor-air-quality--air-purifiers--do-air-purifiers-work.webp', 'Portable HEPA air purifier running in a bedroom'),
+  '/indoor-air-quality/air-purifiers/ozone-generators': img('/img/pages/indoor-air-quality--air-purifiers--ozone-generators.webp', 'Commercial ozone generator in an empty, fire-damaged room with windows open and no occupants'),
+  '/indoor-air-quality/gas-safety/carbon-monoxide-detectors': img('/img/pages/indoor-air-quality--gas-safety--carbon-monoxide-detectors.webp', 'Installing a combination smoke and carbon monoxide alarm on a hallway ceiling'),
+  '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide': img('/img/pages/indoor-air-quality--gas-safety--carbon-monoxide-vs-carbon-dioxide.webp', 'Carbon monoxide alarm on a hallway wall outside bedrooms, with an indoor air monitor on a shelf'),
+  '/indoor-air-quality/pollutants/mold-in-house': img('/img/pages/indoor-air-quality--pollutants--mold-in-house.webp', 'Mold growth on drywall above a damp baseboard, checked with a moisture meter'),
+  '/resources/duct-size-chart': img('/img/pages/resources--duct-size-chart.webp', 'Round galvanized branch ducts of several diameters leaving a rectangular trunk duct'),
+  '/tools/air-changes-per-hour-calculator': img('/img/pages/tools--air-changes-per-hour-calculator.webp', 'Living room with a ceiling cassette unit and a wall return grille'),
+  '/tools/air-purifier-room-size-calculator': img('/img/pages/tools--air-purifier-room-size-calculator.webp', 'Portable air purifier in a large open-plan living and dining room'),
+  '/tools/air-velocity-calculator': img('/img/pages/tools--air-velocity-calculator.webp', 'Hot-wire anemometer probe inserted into a test hole in a round duct'),
+  '/tools/attic-ventilation-calculator': img('/img/pages/tools--attic-ventilation-calculator.webp', 'Perforated soffit vent under a roof overhang'),
+  '/tools/btu-calculator': img('/img/pages/tools--btu-calculator.webp', 'Window air conditioner in a sunny bedroom window'),
+  '/tools/cfm-calculator': img('/img/pages/tools--cfm-calculator.webp', 'Technician on a stepladder measuring a ceiling diffuser’s airflow with a capture hood'),
+  '/tools/darcy-weisbach-calculator': img('/img/pages/tools--darcy-weisbach-calculator.webp', 'Copper and PEX pipe runs with tees and ball valves on a mechanical room wall'),
+  '/tools/dehumidifier-size-calculator': img('/img/pages/tools--dehumidifier-size-calculator.webp', 'Portable dehumidifier draining to a floor drain in a finished basement room'),
+  '/tools/dew-point-calculator': img('/img/pages/tools--dew-point-calculator.webp', 'Condensation droplets dripping from a cold copper pipe'),
+  '/tools/duct-size-calculator': img('/img/pages/tools--duct-size-calculator.webp', 'Measuring the diameter of a round galvanized duct section on a workbench'),
+  '/tools/fan-law-calculator': img('/img/pages/tools--fan-law-calculator.webp', 'Centrifugal blower with scroll housing and motor on a workbench'),
+  '/tools/flow-rate-calculator': img('/img/pages/tools--flow-rate-calculator.webp', 'Rectangular supply trunk duct with round takeoffs along basement joists'),
+  '/tools/heat-loss-calculator': img('/img/pages/tools--heat-loss-calculator.webp', 'Two-story house on a frosty winter morning with lit windows'),
+  '/tools/hvac-unit-converter': img('/img/pages/tools--hvac-unit-converter.webp', 'HVAC measurement tools: manometer, thermometer, clamp meter, hygrometer and refrigerant gauges'),
+  '/tools/pipe-volume-calculator': img('/img/pages/tools--pipe-volume-calculator.webp', 'Wall-hung boiler with insulated hydronic piping, circulator pump and expansion tank'),
+  '/tools/psychrometric-calculator': img('/img/pages/tools--psychrometric-calculator.webp', 'Technician measuring supply-air conditions at a wall register with a probe meter'),
+  '/tools/r-value-calculator': img('/img/pages/tools--r-value-calculator.webp', 'Wall framing filled with mineral wool insulation before drywall'),
+  '/tools/return-grille-size-calculator': img('/img/pages/tools--return-grille-size-calculator.webp', 'Hinged ceiling return grille swung open to show its filter'),
+  '/tools/seer-savings-calculator': img('/img/pages/tools--seer-savings-calculator.webp', 'New outdoor AC unit on its pad beside a rusted old unit awaiting removal'),
+  '/tools/static-pressure-calculator': img('/img/pages/tools--static-pressure-calculator.webp', 'Digital manometer with hoses and static pressure probes beside a furnace'),
+  '/tools/superheat-subcooling-calculator': img('/img/pages/tools--superheat-subcooling-calculator.webp', 'Digital refrigerant gauges and pipe-clamp probes connected at an outdoor AC unit'),
+  '/tools/total-effective-length-calculator': img('/img/pages/tools--total-effective-length-calculator.webp', 'Galvanized duct fittings: elbows, register boots, a wye and a reducer'),
+  '/tools/ventilation-rate-calculator': img('/img/pages/tools--ventilation-rate-calculator.webp', 'Fresh-air intake and exhaust hoods spaced apart on a house wall'),
+  '/ventilation/attic-whole-house/attic-ventilation': img('/img/pages/ventilation--attic-whole-house--attic-ventilation.webp', 'Vented attic with loose-fill floor insulation, eave baffles and a ridge vent'),
+  '/ventilation/erv-hrv/erv-vs-hrv': img('/img/pages/ventilation--erv-hrv--erv-vs-hrv.webp', 'Energy recovery ventilator with its access door open, showing the heat-exchange core'),
+  '/ventilation/exhaust/bathroom-exhaust-fan': img('/img/pages/ventilation--exhaust--bathroom-exhaust-fan.webp', 'Ceiling bathroom exhaust fan above a glass-enclosed shower'),
+};

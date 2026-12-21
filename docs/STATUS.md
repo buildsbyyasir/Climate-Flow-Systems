@@ -1,5 +1,11 @@
 # Work log
 
+## 2026-12-21 — original photography
+- 65 original images generated with FLUX 3.1 (bfl/flux-3.1-image) via Vercel AI Gateway, ~$0.0225 each (~$1.75 incl. redos): 7 homepage photos + one hero photo for each of the 35 articles and 23 calculators. Each was reviewed for technical accuracy; ones showing wrong equipment (inverted capture hood, boiler-like furnace, belt drive in a residential furnace, full-height "crawl space") were regenerated.
+- Gemini image models were requested but Vercel classes them as language models, so the image tool cannot return them; FLUX 3.1 was chosen by the owner as the cheaper alternative.
+- `src/content/images.ts` maps every page to its photo; a unit test fails if any article lacks one or a file is missing. All captions say "Illustrative image."
+- Mega menu rebuilt (category icon, scope line, published links only); header utility icons; article and tool templates carry the hero photo.
+
 ## 2026-12-21 — design correction
 - Owner flagged the site as generic. Compared against the reference screenshot and corrected: full-bleed section bug, collapsed home icon, header icons, search field, nav sizing (fits at 1280/1366/1440 px), hero with photo, trending cards with photos, photo comparison cards with pill tags, matrix card on gray band, stacked-fraction formulas, page tone, radii, shadows, footer grid.
 - Reference wording that claimed field testing or peer review by licensed engineers, and the reference's placeholder matrix numbers, were not copied; ASHRAE 52.2 minimums are used.

@@ -8,24 +8,24 @@ export const metadata = pageMeta({ title: `${SITE.name} — HVAC, Airflow & Vent
 
 /*
  * Layout follows the supplied homepage reference section by section.
- * Photos in /img/photos are interim crops of that reference (see public/img/photos/README.md);
- * they are labelled as illustrative and will be replaced by original high-resolution images.
+ * Photos in /img/photos are original images generated for this site (FLUX 3.1 via Vercel AI Gateway)
+ * and are labelled as illustrative; none is presented as a field or test photograph.
  */
 const FEATURED = {
   url: '/airflow-ducts/duct-design/what-is-cfm',
   img: '/img/photos/hero-airflow-measurement.webp',
-  alt: 'Illustrative photo: a technician holds a capture hood over a ceiling supply register to measure its airflow in CFM',
+  alt: 'Illustrative photo: a technician on a stepladder measures a ceiling supply register’s airflow with a capture hood and handheld meter',
   summary: 'Learn what cubic feet per minute measures, how much airflow each room and each ton of cooling needs, and how technicians verify register CFM with a capture hood.',
 };
 const TRENDING = [
-  { url: '/airflow-ducts/static-pressure/external-static-pressure', img: '/img/photos/thumb-static-pressure.webp', alt: 'Digital manometer connected to test ports on an air handler' },
-  { url: '/airflow-ducts/duct-design/cfm-per-ton', img: '/img/photos/thumb-return-grille.webp', alt: 'Hand at a wall-mounted return air grille' },
+  { url: '/airflow-ducts/static-pressure/external-static-pressure', img: '/img/photos/thumb-static-pressure.webp', alt: 'Digital manometer with tubes connected to test ports on an air handler' },
+  { url: '/airflow-ducts/duct-design/cfm-per-ton', img: '/img/photos/thumb-return-grille.webp', alt: 'Technician holding a vane anemometer at a wall return grille' },
   { url: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/thumb-erv-ducts.webp', alt: 'Energy recovery ventilator with insulated duct connections' },
 ];
 const COMPARE = [
-  { href: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/card-erv-basement.webp', alt: 'Illustrative photo: energy recovery ventilator mounted between basement joists with four insulated duct connections', title: 'ERV vs. HRV: Sensible vs. Latent Performance', tag: 'Climate-Zone Guide', text: 'Sensible vs. total heat recovery, ASHRAE 62.2 airflow, winter humidity, and frost control compared across US climates.' },
-  { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', img: '/img/photos/card-merv-filters.webp', alt: 'Illustrative photo: three pleated HVAC filters of increasing media density side by side in a test frame', title: 'MERV 8 vs. 11 vs. 13: Filtration vs. Static Pressure', tag: 'Airflow & IAQ', text: 'Particle capture by size range, how filter depth changes pressure drop, and how to check whether your blower can handle MERV 13.' },
-  { href: '/heating-cooling/hvac-basics/efficiency-ratings', img: '/img/photos/card-heatpump-furnace.webp', alt: 'Illustrative photo: an outdoor heat pump unit beside a house next to a gas furnace in a basement', title: 'Inverter Heat Pump vs. Gas Furnace Efficiency', tag: 'Operating Cost Study', text: 'Seasonal COP, SEER2, HSPF2 and AFUE explained, with cost-per-MMBtu math using your own utility rates.' },
+  { href: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/card-erv-basement.webp', alt: 'Illustrative photo: energy recovery ventilator suspended from basement joists with four insulated flexible ducts', title: 'ERV vs. HRV: Sensible vs. Latent Performance', tag: 'Climate-Zone Guide', text: 'Sensible vs. total heat recovery, ASHRAE 62.2 airflow, winter humidity, and frost control compared across US climates.' },
+  { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', img: '/img/photos/card-merv-filters.webp', alt: 'Illustrative photo: three pleated HVAC filters standing side by side', title: 'MERV 8 vs. 11 vs. 13: Filtration vs. Static Pressure', tag: 'Airflow & IAQ', text: 'Particle capture by size range, how filter depth changes pressure drop, and how to check whether your blower can handle MERV 13.' },
+  { href: '/heating-cooling/hvac-basics/efficiency-ratings', img: '/img/photos/card-heatpump-furnace.webp', alt: 'Illustrative photo: an outdoor heat pump unit beside a house, and a gas furnace with PVC vent pipes in a basement', title: 'Inverter Heat Pump vs. Gas Furnace Efficiency', tag: 'Operating Cost Study', text: 'Seasonal COP, SEER2, HSPF2 and AFUE explained, with cost-per-MMBtu math using your own utility rates.' },
 ];
 const WALKTHROUGHS = [
   { href: '/tools/cfm-calculator', t: 'Room Airflow & CFM Sizing', lhs: 'CFM', num: 'Volume × ACH', den: '60', d: 'Step-by-step calculation of required room airflow from floor area, ceiling height and air changes per hour, or from the room’s sensible load.' },
@@ -44,7 +44,7 @@ export default function Home() {
             <h1>{f.title}</h1>
             <p className="lede-lg">{f.description}</p>
             <p className="byline">By the ClimateFlowSystems Editorial Team · References: ASHRAE Handbook, ACCA Manual D · Updated {new Date(f.modified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</p>
-            <img className="photo photo-hero" src={FEATURED.img} width={1227} height={426} alt={FEATURED.alt} fetchPriority="high" />
+            <img className="photo photo-hero" src={FEATURED.img} width={1536} height={539} alt={FEATURED.alt} fetchPriority="high" />
             <p className="summary">{FEATURED.summary}</p>
             <Link className="btn" href={FEATURED.url}>Read the Full Engineering Guide →</Link>
           </div>
@@ -53,7 +53,7 @@ export default function Home() {
             <div className="trend-list">
               {TRENDING.map((t) => (
                 <Link key={t.url} href={t.url} className="card trend-card">
-                  <img src={t.img} width={174} height={108} alt={t.alt} loading="lazy" />
+                  <img src={t.img} width={320} height={200} alt={t.alt} loading="lazy" />
                   <span>
                     <span className="t">{ARTICLES[t.url].title}</span>
                     <span className="m">{ARTICLES[t.url].readMin} min read</span>
@@ -72,7 +72,7 @@ export default function Home() {
         <div className="grid3">
           {COMPARE.map((c) => (
             <article key={c.href} className="card cmp-card">
-              <img src={c.img} width={808} height={404} alt={c.alt} loading="lazy" />
+              <img src={c.img} width={960} height={480} alt={c.alt} loading="lazy" />
               <div className="body">
                 <h3>{c.title}</h3>
                 <span className="pill">{c.tag}</span>

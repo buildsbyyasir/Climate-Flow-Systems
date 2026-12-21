@@ -42,3 +42,10 @@ test('article metadata lengths are sane', () => {
     assert.ok(a.description.length >= 70 && a.description.length <= 165, `${u} description ${a.description.length}`);
   }
 });
+
+test('every published page has a hero photo file', async () => {
+  const { PAGE_IMAGES } = await import('../content/images');
+  const fs = await import('node:fs');
+  for (const [u, im] of Object.entries(PAGE_IMAGES)) assert.ok(fs.existsSync(`public${im.src}`), `${u} missing ${im.src}`);
+  for (const u of Object.keys(ARTICLES)) assert.ok(PAGE_IMAGES[u], `${u} has no photo`);
+});
