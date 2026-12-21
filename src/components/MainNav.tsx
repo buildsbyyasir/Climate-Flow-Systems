@@ -36,14 +36,14 @@ export function MainNav({ menu }: { menu: MenuData }) {
           Menu
         </button>
         <ul id="top-list" className={`top-list${mobile ? ' open' : ''}`}>
-          <li><Link href="/" className="top" aria-label="Home" aria-current={path === '/' ? 'page' : undefined}><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3Z" /></svg></Link></li>
+          <li><Link href="/" className="top home" aria-label="Home" aria-current={path === '/' ? 'page' : undefined}><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 11h3v9h5v-6h4v6h5v-9h3Z" /></svg></Link></li>
           {menu.map((c) => {
             const isOpen = open === c.slug;
             const active = path.startsWith(`/${c.slug}`);
             return (
               <li key={c.slug}>
                 <button className="top" aria-expanded={isOpen} aria-controls={`mega-${c.slug}`} aria-current={active ? 'page' : undefined} onClick={() => setOpen(isOpen ? null : c.slug)}>
-                  {c.label} <span aria-hidden="true">{isOpen ? '▴' : '▾'}</span>
+                  {c.label} <span className="caret" aria-hidden="true">{isOpen ? '▴' : '▾'}</span>
                 </button>
                 {isOpen && (
                   <div className="mega" id={`mega-${c.slug}`}>
