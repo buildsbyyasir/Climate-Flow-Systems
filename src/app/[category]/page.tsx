@@ -22,7 +22,7 @@ export default async function CategoryPage({ params }: P) {
   return (
     <div className="container">
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${c.slug}` }]} />
-      <h1 style={{ fontSize: 36, margin: '0 0 8px' }}>{c.name}</h1>
+      <h1 className="hub-title">{c.name}</h1>
       <p className="lede">Browse by topic. Published guides are linked; topics marked “coming soon” are on our research roadmap.</p>
       <nav aria-label="Browse by format" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 28 }}>
         {FORMATS.map((f) => {

@@ -27,7 +27,7 @@ export default async function SubcategoryPage({ params }: P) {
   return (
     <div className="container" style={{ paddingBottom: 64 }}>
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${cs}` }, { name: s.name, path: `/${cs}/${sub}` }]} />
-      <h1 style={{ fontSize: 34, margin: '0 0 8px' }}>{s.name}</h1>
+      <h1 className="hub-title">{s.name}</h1>
       <p className="lede">{pages.filter((p) => p.published).length} published · {pages.length} topics planned in this section.</p>
       {formats.map((fmt) => (
         <section key={fmt} style={{ marginBottom: 32 }}>
