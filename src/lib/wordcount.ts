@@ -1,11 +1,15 @@
-import type { Article } from '@/content/types';
+import type { Article, Block } from '@/content/types';
 
 const w = (s: string | undefined) => (s ? s.split(/\s+/).filter(Boolean).length : 0);
 
 /** Visible words in an article: intro, body blocks, tables, diagrams' text and FAQs. */
 export function wordCount(a: Article): number {
-  let n = w(a.title) + w(a.intro);
-  for (const b of a.blocks) {
+  return w(a.title) + w(a.intro) + blockWords(a.blocks) + a.faqs.reduce((s, f) => s + w(f.q) + w(f.a), 0);
+}
+
+export function blockWords(blocks: Block[]): number {
+  let n = 0;
+  for (const b of blocks) {
     switch (b.type) {
       case 'h2': case 'h3': case 'p': n += w(b.text); break;
       case 'ul': case 'ol': n += b.items.reduce((s, t) => s + w(t), 0); break;
@@ -17,7 +21,14 @@ export function wordCount(a: Article): number {
       case 'bars': n += w(b.caption) + w(b.note) + b.items.reduce((s, x) => s + w(x.label), 0); break;
     }
   }
-  return n + a.faqs.reduce((s, f) => s + w(f.q) + w(f.a), 0);
+  return n;
 }
+
+/** Visible words on a calculator page: heading, description, formula, explanation, example, assumptions, guide and FAQs. */
+export function toolWordCount(t: { h1: string; description: string; formula: string[]; explanation: string; example: string; assumptions: string[]; keyPoints?: string[]; guide?: Block[]; faqs?: { q: string; a: string }[] }): number {
+  return w(t.h1) + w(t.description) + w(t.formula.join(' ')) + w(t.explanation) + w(t.example) + t.assumptions.reduce((s, x) => s + w(x), 0) + (t.keyPoints ?? []).reduce((s, x) => s + w(x), 0) + blockWords(t.guide ?? []) + (t.faqs ?? []).reduce((s, f) => s + w(f.q) + w(f.a), 0);
+}
+
+export const blocksHaveDiagram = (blocks: Block[]) => blocks.some((b) => b.type === 'figure' || b.type === 'process' || b.type === 'bars');
 
 export const hasDiagram = (a: Article) => a.blocks.some((b) => b.type === 'figure' || b.type === 'process' || b.type === 'bars');

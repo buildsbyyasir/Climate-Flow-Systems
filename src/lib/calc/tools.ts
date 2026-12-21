@@ -1,6 +1,7 @@
 import * as F from './formulas';
 import type { Block } from '@/content/types';
 import { TOOLS2 } from './tools2';
+import { TOOL_GUIDES } from '@/content/tool-guides';
 
 export type Input =
   | { id: string; label: string; kind: 'number'; unit?: string; default: number; min?: number; step?: number; help?: string }
@@ -27,6 +28,8 @@ export type Tool = {
   related: { href: string; label: string }[];
   /** Long-form guide shown under the calculator. */
   guide?: Block[];
+  /** Key takeaways shown under the calculator. */
+  keyPoints?: string[];
   faqs?: { q: string; a: string }[];
 };
 
@@ -336,6 +339,9 @@ const BASE_TOOLS: Tool[] = [
   },
 ];
 
-export const TOOLS: Tool[] = [...BASE_TOOLS, ...TOOLS2];
+export const TOOLS: Tool[] = [...BASE_TOOLS, ...TOOLS2].map((t) => {
+  const g = TOOL_GUIDES[t.slug];
+  return g ? { ...t, keyPoints: g.keyPoints, guide: [...(t.guide ?? []), ...g.guide], faqs: [...(t.faqs ?? []), ...g.faqs], references: [...t.references, ...g.references] } : t;
+});
 export const toolBySlug = (slug: string) => TOOLS.find((t) => t.slug === slug);
 export const defaults = (t: Tool): Values => Object.fromEntries(t.inputs.map((i) => [i.id, i.default]));

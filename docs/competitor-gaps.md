@@ -357,3 +357,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Refrigerant PT chart | Single-source charts, no glide explanation | CoolProp-computed R-410A/R-454B/R-32, cross-check vs published charts, bubble/dew usage |
 | Properties of air | Missing US units or HVAC context | Computed property table, Prandtl/Reynolds examples, mass-flow worked example |
 | ASHRAE 62.2 table | Formula without table or fan selection | Computed cfm table, local exhaust rates, edition change, worked compliance example |
+
+## Batch 17 (2026-12-21)
+| Page | Gap in typical ranking pages | Filled with |
+|---|---|---|
+| Vapor pressure of water | Metric-only tables, no HVAC use | psia/in. Hg/kPa + saturated grains (computed), dew point and vapor drive examples |
+| Refrigerant types | Out-of-date R-410A deadline claims | May 2026 EPA rule change, NY exception, A1/A2L/A3, GWP chart, CO2e math |
+| Duct fitting equivalent length | Tables without method | Le = C·D/f derivation, TEL worked example, poor-vs-good fitting chart |
+| Load calculation worksheet | Square-foot rules | Full worked heating example, cooling cross-check, improvement priorities |
+| HVAC maintenance checklist | Generic lists | Monthly/seasonal/pro tasks per ENERGY STAR, measured tune-up items, DOE 5–10% savings |
+| IAQ terms | Short glossaries | 38 terms, VOC classes, ratings table, measurement units, myths, priorities |
+| HVAC glossary | Definitions only | 53 terms, efficiency ratings table, quote-reading example, acronyms |
+| BTU calculator | Chart only | Full ENERGY STAR chart, worked adjustments, oversizing, CEER cost estimate |
+| Flow rate calculator | Formula only | Area tables, traverse method, heat equations, hydronic and fan-check examples |
+| Duct size calculator | Ductulator only | Sizing table from formula, ASP/TEL input, velocity limits, worked system |

@@ -35,6 +35,12 @@ export default async function ToolPage({ params }: P) {
           <p className="intro">{t.description}</p>
           {/* No ad units inside or adjacent to the calculator. */}
           <ToolForm slug={t.slug} />
+          {t.keyPoints && t.keyPoints.length > 0 && (
+            <section className="keypoints" aria-labelledby="key-takeaways">
+              <h2 id="key-takeaways">Key takeaways</h2>
+              <ul>{t.keyPoints.map((k) => <li key={k}>{k}</li>)}</ul>
+            </section>
+          )}
           <h2 id="formula">Formula</h2>
           <div className="formula">{t.formula.map((f) => <span key={f}>{f}</span>)}</div>
           <p>{t.explanation}</p>

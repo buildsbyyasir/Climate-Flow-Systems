@@ -201,4 +201,11 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/resources/refrigerant-pt-chart': img('/img/pages/resources--refrigerant-pt-chart.webp', 'Pipe clamp temperature probe on bare copper suction line next to a refrigerant hose at an outdoor unit\'s service valves'),
   '/resources/properties-of-air': img('/img/pages/resources--properties-of-air.webp', 'Conceptual image of cool air visualized with fog flowing from a ceiling supply register into a living room'),
   '/resources/ashrae-62.2-ventilation-table': img('/img/pages/resources--ashrae-62.2-ventilation-table.webp', 'Bathroom ceiling exhaust fan grille with shower steam drifting toward it'),
+  '/resources/vapor-pressure-of-water': img('/img/pages/resources--vapor-pressure-of-water.webp', 'Condensation forming on a glass of ice water next to a steaming cup of tea'),
+  '/resources/refrigerant-types': img('/img/pages/resources--refrigerant-types.webp', 'Refrigerant recovery machine connected to a dual-valve recovery cylinder beside an outdoor AC unit'),
+  '/resources/duct-fitting-equivalent-length': img('/img/pages/resources--duct-fitting-equivalent-length.webp', 'Galvanized duct fittings on a workbench: adjustable elbows, flanged conical takeoff collars and reducers'),
+  '/resources/load-calculation-worksheet': img('/img/pages/resources--load-calculation-worksheet.webp', 'Energy auditor measuring a window with a tape measure while recording house data on a clipboard'),
+  '/resources/hvac-maintenance-checklist': img('/img/pages/resources--hvac-maintenance-checklist.webp', 'Homeowner gently rinsing an outdoor air conditioner coil with a garden hose in spring'),
+  '/resources/indoor-air-quality-terms': img('/img/pages/resources--indoor-air-quality-terms.webp', 'Bedroom with a portable HEPA air purifier and an air quality monitor on the nightstand'),
+  '/resources/hvac-glossary': img('/img/pages/resources--hvac-glossary.webp', 'Basement furnace with supply plenum, branch ducts, side return with filter, PVC vent pipes and refrigerant lines'),
 };

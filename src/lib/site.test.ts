@@ -64,3 +64,15 @@ test('articles meet the 1,800-word and diagram standard (legacy list may only sh
     for (const k of a.keyPoints) assert.ok(k.length <= 220, `${u} takeaway too long: ${k.slice(0, 40)}`);
   }
 });
+
+test('calculators with a long-form guide meet the 1,800-word and diagram standard', async () => {
+  const { TOOL_GUIDES } = await import('../content/tool-guides');
+  const { toolWordCount, blocksHaveDiagram } = await import('./wordcount');
+  for (const slug of Object.keys(TOOL_GUIDES)) {
+    const t = TOOLS.find((x) => x.slug === slug);
+    assert.ok(t, slug);
+    assert.ok(toolWordCount(t!) >= 1800, `${slug}: ${toolWordCount(t!)} words`);
+    assert.ok(blocksHaveDiagram(t!.guide ?? []), `${slug}: no diagram`);
+    assert.ok((t!.keyPoints ?? []).length >= 3 && (t!.keyPoints ?? []).length <= 6, `${slug}: key points`);
+  }
+});
