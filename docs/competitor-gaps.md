@@ -231,3 +231,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Dehumidifier for mold | Product pages | Surface-RH explanation, target table, 2019 pint ratings, 24–48 h drying, source-control table |
 | What is IAQ | Definitions | Pollutant/source/control table, “three strategies” callout, assessment table, EPA VOC fact |
 | Duct insulation | Product specs | IECC R-8/R-6 (R403.3.1), heat-gain formula + bars incl. buried R-25, faced vs unfaced, condensation, install steps |
+
+## New batch 8 (10 pages)
+| Page | Gap filled |
+|---|---|
+| furnace-filter-direction | Upflow/downflow/horizontal/grille cases, why arrow matters (support grid), tissue airflow test, return-duct slot safety |
+| vav-box | Pressure-independent control + K-factor math, dual-maximum reheat, static pressure reset (G36), series vs parallel FPB, TAB |
+| mold-in-air-ducts | EPA biocide/sealant caution, liner/flex replacement vs cleaning, soot vs mold, coil/pan origin, UV limits |
+| whole-house-ventilation | ASHRAE 62.2 rate chart by bedrooms, exhaust/supply/balanced risks by climate, energy formula, verification |
+| inline-duct-fans | Velocity-by-duct-size chart, when boosters hurt, return paths, dampers/flex fixes first |
+| coil-replacement-cost | Four published cost sources compared, cased vs uncased, warranty labor, A2L matching, repair vs replace |
+| condenser | Desuperheat/condense/subcool process, heat-rejection formula, subcooling example, recirculation, clearance |
+| home-climate-control | ASHRAE 55 six factors, coordinated envelope→controls→humidity→ventilation approach, heat pump setback caution |
+| pm2-5 | 2024 AQI breakpoints chart, 9.0 µg/m³ annual standard, WHO 5, cooking/range hood, sensor limits, NowCast |
+| air-purifier-for-dust | 2/3 CADR rule with ACH chart, what purifiers can't remove, speed vs CADR, running-cost math |
