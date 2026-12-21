@@ -1,5 +1,10 @@
 # Work log
 
+## 2026-12-21 — design correction
+- Owner flagged the site as generic. Compared against the reference screenshot and corrected: full-bleed section bug, collapsed home icon, header icons, search field, nav sizing (fits at 1280/1366/1440 px), hero with photo, trending cards with photos, photo comparison cards with pill tags, matrix card on gray band, stacked-fraction formulas, page tone, radii, shadows, footer grid.
+- Reference wording that claimed field testing or peer review by licensed engineers, and the reference's placeholder matrix numbers, were not copied; ASHRAE 52.2 minimums are used.
+- **Photos are interim** crops of the reference (`public/img/photos/README.md`). Original images blocked: Vercel AI Gateway requires a credit card on file before it releases its free credit.
+
 ## 2026-12-20 (session 2)
 
 ### Done and verified in this session
