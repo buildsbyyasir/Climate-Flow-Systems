@@ -2,16 +2,12 @@
   "/airflow-ducts/duct-design/cfm-per-ton",
   "/airflow-ducts/duct-design/what-is-cfm",
   "/airflow-ducts/static-pressure/external-static-pressure",
-  "/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier",
   "/climate-moisture/humidity/ideal-indoor-humidity",
-  "/heating-cooling/furnaces/what-is-a-furnace",
   "/heating-cooling/hvac-basics/efficiency-ratings",
   "/hvac-equipment/coils-refrigerant/txv-expansion-valve",
   "/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat",
   "/hvac-troubleshooting/maintenance/ac-unit-cover",
   "/indoor-air-quality/air-filters/merv-8-vs-11-vs-13",
-  "/indoor-air-quality/air-filters/merv-ratings",
   "/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide",
-  "/ventilation/erv-hrv/erv-vs-hrv",
-  "/ventilation/exhaust/bathroom-exhaust-fan"
+  "/ventilation/erv-hrv/erv-vs-hrv"
 ]

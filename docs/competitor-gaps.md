@@ -27,3 +27,29 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 - **What they cover:** "AC in reverse", extracts heat from cold air, dual-fuel mention, cold-climate models exist.
 - **Gaps:** COP explained with numbers and how it falls with temperature, balance point, defrost cycle (steam and noise are normal), when aux heat runs, what "cold climate" means in the ENERGY STAR spec (COP ≥ 1.75 and ≥ 70% capacity at 5°F), heating cost per MMBtu vs gas, sizing for heating not cooling.
 - **Our page adds:** COP-vs-temperature diagram, cost comparison formula with worked example, ENERGY STAR cold-climate criteria, defrost and aux-heat sections, federal minimums (14.3 SEER2 / 7.5 HSPF2 for split heat pumps).
+
+## Batch 6 — checked 2026-12-21
+
+### MERV ratings (`/indoor-air-quality/air-filters/merv-ratings`)
+- **Ranking pages:** EPA, Lennox, Wikipedia, HVAC.com, Bob Vila, Filterbuy, MSC, Systemair.
+- **What they cover:** 1–16 scale, vague "captures pollen/bacteria" bands, "check your system", MERV 13 recommended.
+- **Gaps:** the actual ASHRAE 52.2 test steps and E1/E2/E3 thresholds for every rating, the fact that MERV 8 has no sub-micron requirement, face-velocity math and how filter depth changes pressure drop, MERV-A (Appendix J) for charged media, honest note that MPR/FPR conversions are approximate, code requirements.
+- **Our page adds:** full 52.2 table, test-process diagram, E1 bar chart, face-velocity formula, situation table, codes section.
+
+### Ultrasonic vs evaporative humidifier (`/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier`)
+- **Ranking pages:** Bob Vila, Molekule, Levoit, Blueair, Lasko, HVAC Training Shop, RTINGS.
+- **What they cover:** how each works, noise, white dust, product picks. Several pages contradict each other on which suits large rooms.
+- **Gaps:** the physics (both cool the room equally per pound of water evaporated), moisture-need sizing from air leakage, EPA/CPSC cleaning rules, a window-condensation humidity limit table, wattage comparison.
+- **Our page adds:** latent-heat formula, sizing formula with worked example, EPA cleaning steps, RH-by-outdoor-temperature table.
+
+### What is a furnace (`/heating-cooling/furnaces/what-is-a-furnace`)
+- **Ranking pages:** Carrier (several), Bryant, Angi, Trane, Modernize, Penn State course page.
+- **What they cover:** "burns fuel, heats air, blower distributes", parts list, maintenance tips.
+- **Gaps:** the real sequence of operation with safety proofs, temperature-rise check, what each safety switch protects against, fault-code meanings, electric furnace circuit size, running-cost math.
+- **Our page adds:** 7-step sequence diagram, parts/failure table, temperature-rise formula, fault-code table, cost formula.
+
+### Bathroom exhaust fan (`/ventilation/exhaust/bathroom-exhaust-fan`)
+- **Ranking pages:** PNNL BASC, Home Depot, Bob Vila, HVI, Fine Homebuilding, Zoro, Contracting Business.
+- **What they cover:** 1 CFM/ft², fixture method, code 50/20 CFM.
+- **Gaps:** why installed airflow falls short (fan curves, NCI field data), duct diameter limits, insulated-flex length penalty, condensation in attic ducts, controls that make the fan run long enough, IECC efficacy.
+- **Our page adds:** fan-curve diagram, duct-size table, controls table, install steps, troubleshooting table.
