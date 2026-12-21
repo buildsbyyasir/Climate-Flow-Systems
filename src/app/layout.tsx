@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from 'next';
-import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 import Script from 'next/script';
 import './globals.css';
 import { Header } from '@/components/Header';
@@ -8,7 +8,8 @@ import { JsonLd } from '@/components/JsonLd';
 import { INDEXABLE, SITE } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
 
-const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-inter' });
+// Inter (SIL OFL 1.1) is self-hosted so builds never depend on an external font host.
+const inter = localFont({ src: '../fonts/InterVariable-latin.woff2', weight: '100 900', display: 'swap', variable: '--font-inter' });
 const ADSENSE = process.env.NEXT_PUBLIC_ADSENSE_CLIENT;
 
 export const metadata: Metadata = {
