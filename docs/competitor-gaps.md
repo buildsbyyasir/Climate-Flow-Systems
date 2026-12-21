@@ -181,3 +181,11 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Basement dehumidifier | Product pages give pint sizes on the old pre-2019 basis and ignore why basements are damp | Moisture-source table, RH-vs-temperature chart (psychrometric), current-pint sizing table, cold-basement/defrost, rim-joist sealing, "don't open windows in summer" (GBA/JLC) |
 | Dust collection systems | Tool-maker blogs give CFM numbers but rarely explain velocity vs duct area, static pressure, or fire/health rules | CFM = fpm × area formula + duct bars, 4,000/3,500 fpm design rule (Rockler/Spiral), SP formula, cyclone vs single-stage table, IARC/NIOSH wood dust, NFPA 664 / OSHA note, exhaust-heat-loss formula |
 | AC maintenance | Contractor pages are sales-led checklists; little on what readings a tune-up should record | DOE 5–15% filter savings with $ bars, homeowner vs pro table, ACCA Std 4 tune-up checklist, refrigerant-leak truth, temperature-split check, keep-your-readings advice |
+
+## New batch 4 (2026-12-21)
+| Page | Gap found in top results | How we filled it |
+|---|---|---|
+| Clean AC coils | Product/retail pages push one cleaner; few separate condenser vs evaporator work, cleaner chemistry, or microchannel cautions | Acid/alkaline/no-rinse table (ACHR News, Ferguson), microchannel "no foaming cleaner" note, inside-out rinse steps, fin comb (DOE), drain-pan check, verify-after-cleaning section |
+| Whole-house humidifier | Manufacturer pages list types and GPD but not how to size from house leakage, or safe winter setpoints | Carrier/Bryant GPD data, psychrometric sizing formula + bars by ACH, Minnesota RH-by-outdoor-temp table, steam energy formula (≈2.75 kWh/gal), summer shutdown, water-quality notes |
+| Humidifier buying guide | Listicles rank products; little on output sizing, white dust science or the EPA care routine | Type table with EPA dispersal findings, run-time formula, output-by-room table, EPA daily/every-third-day care, hygrometer use, side-by-side type comparison |
+| Furnace not working | Brand pages cover blink codes for one brand; generic posts skip the sequence of operation | Sequence-of-operation diagram, brand-neutral blink-code category table (Goodman/Rheem/Trane manuals), symptom table, flame sensor and condensing-furnace sections, safety-first callout |
