@@ -16,6 +16,8 @@ import { NEW1 } from './new1';
 import { NEW2 } from './new2';
 import { NEW3 } from './new3';
 import { NEW4 } from './new4';
+import { NEW5 } from './new5';
+import { NEW6 } from './new6';
 import { KEY_POINTS } from './keypoints';
 
 const D = '2026-12-20';
@@ -315,7 +317,7 @@ const CORE: Record<string, Article> = {
   },
 };
 
-const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4, ...EXP5, ...EXP6, ...EXP7, ...EXP8, ...EXP9, ...NEW1, ...NEW2, ...NEW3, ...NEW4 };
+const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4, ...EXP5, ...EXP6, ...EXP7, ...EXP8, ...EXP9, ...NEW1, ...NEW2, ...NEW3, ...NEW4, ...NEW5, ...NEW6 };
 
 /** All articles, with key takeaways attached where they are kept separately. */
 export const ARTICLES: Record<string, Article> = Object.fromEntries(

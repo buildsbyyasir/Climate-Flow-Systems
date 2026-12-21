@@ -189,3 +189,17 @@ For each guide: what the pages ranking on page 1 cover, what they leave out, and
 | Whole-house humidifier | Manufacturer pages list types and GPD but not how to size from house leakage, or safe winter setpoints | Carrier/Bryant GPD data, psychrometric sizing formula + bars by ACH, Minnesota RH-by-outdoor-temp table, steam energy formula (≈2.75 kWh/gal), summer shutdown, water-quality notes |
 | Humidifier buying guide | Listicles rank products; little on output sizing, white dust science or the EPA care routine | Type table with EPA dispersal findings, run-time formula, output-by-room table, EPA daily/every-third-day care, hygrometer use, side-by-side type comparison |
 | Furnace not working | Brand pages cover blink codes for one brand; generic posts skip the sequence of operation | Sequence-of-operation diagram, brand-neutral blink-code category table (Goodman/Rheem/Trane manuals), symptom table, flame sensor and condensing-furnace sections, safety-first callout |
+
+## New batch 5 — 10 pages (2026-12-21)
+| Page | Gap found in top results | How we filled it |
+|---|---|---|
+| Gas monitors | Vendor pages sell features; few give the actual limits or bump-test logic | NIOSH/OSHA H2S table + bars, O2/LEL/CO thresholds, sensor-technology table, bump/calibration process, confined-space test order |
+| Whole-house dehumidifier | Cost pages skip *why* AC fails to dehumidify and how to size from moisture load | AC-limits table, psychrometric moisture-load formula + bars, DOE 73°F rating note, 4 ducting configs, dew-point section |
+| Mini-split cost | Ranges without context; few compare per ton/per zone | Carrier/Bryant/Fixr/EnergySage table, per-ton bars, cost-driver table, quote checklist, 25C expiry, scenarios |
+| Window & wall AC | Window vs sleeve confusion; no 2026 standard | ENERGY STAR sizing table + bars, sleeve checks, CEER cost formula, DOE May 26, 2026 compliance, inverter/U-shaped |
+| Air handler | Definitions only | Component table, airflow-per-ton bars, motor comparison, heat-strip kW formula, A2L notes, location/static |
+| Commercial HVAC | Contractor marketing | System-type table, ASHRAE 62.1 Vbz formula, IEER, EPA Technology Transitions 2025–2027 dates, economizers, kitchens |
+| Whole-house fan | Sizing rules conflict | Volume vs 2–3 cfm/ft² methods, NFA 1 ft²/750 cfm + window-area table (PNNL), backdraft safety, climate fit |
+| ERV | ERV vs HRV only | ASHRAE 62.2 formula + bars, SRE/TRE ratings, recovery formula, 4 install configs, frost control, humid/cold climate notes |
+| Gas leak detectors | Product lists without placement science | Methane-high/propane-low table, flammable-range bars, UL 1484 (2025) + NFPA 715 + NYC LL157, alarm steps |
+| IAQ testing | Monitor reviews without interpretation | Pollutant/test table, EPA radon 4 pCi/L, PM2.5 9.0 µg/m³ (2024) and WHO 5, CO2 bars, EPA mold-sampling advice, action table |
