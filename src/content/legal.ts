@@ -1,8 +1,8 @@
 /**
- * Trust and compliance pages. Items in [BRACKETS] must be completed by the site owner before launch:
- * they are facts only the owner can supply (legal entity, address, contact email).
+ * Trust and compliance pages. Owner-supplied facts (Dec 2026): the site is run by the ClimateFlowSystems
+ * engineering team, contact email contact@climateflowsystems.com, no public location or street address.
  */
-const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || '[YOUR CONTACT EMAIL]';
+const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'contact@climateflowsystems.com';
 const UPDATED = 'December 20, 2026';
 
 export type LegalPage = { title: string; description: string; sections: { h: string; p: string[] }[] };
@@ -12,10 +12,11 @@ export const LEGAL: Record<string, LegalPage> = {
     title: 'About ClimateFlowSystems',
     description: 'Who we are, what ClimateFlowSystems publishes, and how we research HVAC, airflow, ventilation and moisture-control engineering content.',
     sections: [
+      { h: 'Who we are', p: ['ClimateFlowSystems is run by a team of engineering specialists in heating and cooling, airflow and duct design, ventilation, indoor air quality and moisture control. The team brings practical industry experience to every topic and researches standards, manufacturer documentation and published studies from around the world, so each guide explains how equipment behaves in real buildings as well as on paper.'] },
       { h: 'What we publish', p: ['ClimateFlowSystems is an independent engineering knowledge site covering heating and cooling, airflow and ducts, ventilation, indoor air quality and moisture control. We publish educational guides, engineering explanations, troubleshooting guides and free calculators for homeowners, students, technicians and engineers.'] },
       { h: 'How we work', p: ['Every technical page is written from primary references — ASHRAE, ACCA, AHRI, HVI, ENERGY STAR, the US Department of Energy, the EPA, building codes and manufacturer documentation — and cites them. Calculators are unit-tested against worked reference values. See our Editorial Policy for details.'] },
       { h: 'What we do not do', p: ['We do not claim to have tested products we have not tested, and we do not publish invented data. Our content is educational and is not a substitute for a licensed professional assessing your building.'] },
-      { h: 'Who runs the site', p: ['ClimateFlowSystems.com is operated by [LEGAL ENTITY NAME], [CITY, STATE, USA]. Contact: ' + EMAIL + '.'] },
+      { h: 'Who runs the site', p: ['ClimateFlowSystems.com is operated by the ClimateFlowSystems engineering team. We do not publish an office address; email is the way to reach us: ' + EMAIL + '.'] },
     ],
   },
   contact: {
@@ -37,7 +38,7 @@ export const LEGAL: Record<string, LegalPage> = {
       { h: 'How we use information', p: ['To operate and secure the site, moderate comments, prevent spam, and understand aggregate usage. We do not sell personal information.'] },
       { h: 'Your choices and rights', p: ['You can block or delete cookies in your browser. Depending on where you live (for example California, other US states, the EEA or UK) you may have rights to access, delete or correct personal information and to opt out of certain processing. Contact ' + EMAIL + ' to exercise them.'] },
       { h: 'Children', p: ['This site is not directed to children under 13, and we do not knowingly collect their personal information.'] },
-      { h: 'Contact', p: ['[LEGAL ENTITY NAME], [MAILING ADDRESS]. Email: ' + EMAIL + '.'] },
+      { h: 'Contact', p: ['ClimateFlowSystems engineering team. Email: ' + EMAIL + '.'] },
     ],
   },
   terms: {
@@ -48,7 +49,6 @@ export const LEGAL: Record<string, LegalPage> = {
       { h: 'Calculators', p: ['Calculators provide estimates based on stated formulas and assumptions. You are responsible for verifying results and for any design, purchase or installation decision.'] },
       { h: 'Comments', p: ['By posting a comment you grant us a license to display it. We may edit, decline or remove comments that are off-topic, abusive, promotional, unlawful or that include personal information. See the comment guidelines on each article.'] },
       { h: 'No warranty; limitation of liability', p: ['The site is provided “as is”. To the extent permitted by law, we are not liable for damages arising from use of the site or reliance on its content.'] },
-      { h: 'Governing law', p: ['These terms are governed by the laws of [STATE], USA.'] },
     ],
   },
   disclaimer: {
