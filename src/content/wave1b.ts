@@ -237,7 +237,7 @@ export const WAVE1B: Record<string, Article> = {
       ] },
       { type: 'ad' },
       { type: 'h2', id: 'efficiency', text: '80% vs condensing furnaces' },
-      { type: 'table', head: ['', 'Non-condensing (≈80% AFUE)', 'Condensing (90–98% AFUE)'], rows: [
+      { type: 'table', head: ['Feature', 'Non-condensing (≈80% AFUE)', 'Condensing (90–98% AFUE)'], rows: [
         ['Heat exchangers', 'One primary', 'Primary plus secondary that condenses flue vapor'],
         ['Venting', 'Metal vent, often into a chimney', 'PVC or CPVC pipe through a wall or roof'],
         ['Condensate', 'None', 'Acidic condensate drained, sometimes neutralized'],

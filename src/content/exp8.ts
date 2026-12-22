@@ -125,7 +125,7 @@ export const EXP8: Record<string, Article> = {
     ],
     blocks: [
       { type: 'h2', id: 'difference', text: 'The difference in one table' },
-      { type: 'table', head: ['', 'Auxiliary heat (AUX)', 'Emergency heat (EM HEAT)'], rows: [
+      { type: 'table', head: ['Feature', 'Auxiliary heat (AUX)', 'Emergency heat (EM HEAT)'], rows: [
         ['How it starts', 'Automatically, by the thermostat or control', 'Manually, by switching the thermostat mode'],
         ['Heat pump running?', 'Yes, both run together', 'No, the compressor is locked out'],
         ['Heat source', 'Backup heat (electric strips or furnace)', 'Same backup heat'],

@@ -83,3 +83,9 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Mold in the house: mold foggers section (EPA guidance) and two FAQs.
 - CO vs CO2: formula heading and molecule facts, CO2 blood test note (MedlinePlus).
 - AC blowing warm air: "hot air" wording in title and a start-up FAQ. Dehumidifier for mold: mildew smell FAQ.
+
+## 2026-12-22 — Full-site QA and component redesign
+- Checked all 357 sitemap pages plus legal, search and 404: status codes, internal links, anchors, duplicate ids, meta/OG/canonical, JSON-LD, heading order, images, text artifacts; browser sweep at 390 px for horizontal overflow, console errors, failed requests and broken images; Lighthouse on four page types.
+- Fixed: JSON-LD headlines over 110 characters (now the SEO title), 18 empty table cells and 6 blank header cells, 15 duplicate H2 headings, brand link accessible name, sources missing from five reference lists, mobile tap targets on footer/TOC/sidebar/breadcrumb links, 404 page padding on phones, closed-comments dead end replaced with a questions & corrections box.
+- Redesigned: equation panels (calculation-pad grid, math type, real subscripts and superscripts), Computed / Published data tags on table and chart captions, sticky first column for wide tables on phones, FAQ accordion, two-column table of contents, numbered references, dollar and percent formatting in bar charts, search results page (thumbnails, count, ranking by title and phrase) and 404 page (guide cards).
+- Still open, owner input needed: contact email, legal entity name, city/state and mailing address shown as [PLACEHOLDERS] on About, Contact and Privacy Policy.

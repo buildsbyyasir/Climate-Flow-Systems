@@ -28,7 +28,7 @@ export default async function ContentPage({ params }: P) {
   if (!a || !c || !s) notFound();
   return (
     <div className="container">
-      <JsonLd data={articleLd({ title: a.title, description: a.description, path, published: a.published, modified: a.modified, image: PAGE_IMAGES[path]?.src })} />
+      <JsonLd data={articleLd({ title: a.title, short: a.seoTitle, description: a.description, path, published: a.published, modified: a.modified, image: PAGE_IMAGES[path]?.src })} />
       {a.faqs.length > 0 && <JsonLd data={faqLd(a.faqs)} />}
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${c.slug}` }, { name: s.name, path: `/${c.slug}/${s.slug}` }, { name: a.title.split(':')[0], path }]} />
       <ArticleView a={a} path={path} />

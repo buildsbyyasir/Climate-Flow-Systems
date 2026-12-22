@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { RefList, SourceTag } from '@/components/ContentParts';
 import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
@@ -26,7 +27,7 @@ export default async function ResourcePage({ params }: P) {
   const a = RESOURCE_ARTICLES[path];
   if (a) return (
     <div className="container">
-      <JsonLd data={articleLd({ title: a.title, description: a.description, path, published: a.published, modified: a.modified, image: PAGE_IMAGES[path]?.src })} />
+      <JsonLd data={articleLd({ title: a.title, short: a.seoTitle, description: a.description, path, published: a.published, modified: a.modified, image: PAGE_IMAGES[path]?.src })} />
       {a.faqs.length > 0 && <JsonLd data={faqLd(a.faqs)} />}
       <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: a.title.split(':')[0], path }]} />
       <ArticleView a={a} path={path} />
@@ -43,15 +44,14 @@ export default async function ResourcePage({ params }: P) {
         <h1>{r.title}</h1>
         <p className="intro">{r.intro}</p>
         <div className="table-wrap"><table>
-          <caption>{r.table.caption}</caption>
+          <caption><SourceTag text={r.table.caption} />{r.table.caption}</caption>
           <thead><tr>{r.table.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
           <tbody>{r.table.rows.map((row) => <tr key={row[0]}>{row.map((c, i) => i === 0 ? <th key={i} scope="row">{c}</th> : <td key={i}>{c}</td>)}</tr>)}</tbody>
         </table></div>
         <h2>Notes</h2>
         <ul>{r.notes.map((n) => <li key={n}>{n}</li>)}</ul>
         <AdSlot />
-        <h2 style={{ fontSize: 18 }}>References</h2>
-        <ul>{r.references.map((x) => <li key={x} style={{ fontSize: 14 }}>{x}</li>)}</ul>
+        <RefList refs={r.references} />
       </article>
     </div>
   );

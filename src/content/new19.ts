@@ -407,7 +407,7 @@ export const NEW19: Record<string, Article> = {
       { type: 'p', text: 'Some homes use evaporative cooling for most of the summer and switch to refrigerated air during humid periods. Others use evaporative precooling on air conditioner condensers to improve efficiency, though this requires careful water treatment.' },
       { type: 'h2', id: 'sizing-example', text: 'Sizing example' },
       { type: 'p', text: 'DOE notes that manufacturers recommend enough capacity for 20 to 40 air changes per hour, depending on climate. For a 1,500 square foot home with 8-foot ceilings (12,000 cubic feet), that is about 4,000 to 8,000 cfm (12,000 × 20 ÷ 60 = 4,000; 12,000 × 40 ÷ 60 = 8,000). Hotter, drier climates sit toward the high end.' },
-      { type: 'h2', id: 'water-use', text: 'Water use' },
+      { type: 'h2', id: 'water-use', text: 'How much water a swamp cooler uses' },
       { type: 'p', text: 'Evaporative coolers consume water continuously while running. A University of Arizona climate newsletter (CLIMAS) reported that a swamp cooler in Tucson summer conditions used an average of about 150 gallons per day in the analysis it described. Bleed-off adds to consumption. Where water is scarce or expensive, this is a significant factor.' },
       { type: 'h2', id: 'up-ducts', text: 'Up-ducts and security' },
       { type: 'p', text: 'DOE notes that where open windows create security concerns, up-ducts in the ceiling can exhaust warm air into the attic as cooler air comes in. The attic must then be vented well enough to let that air escape outdoors.' },

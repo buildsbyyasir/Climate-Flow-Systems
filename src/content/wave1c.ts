@@ -197,7 +197,7 @@ export const WAVE1C: Record<string, Article> = {
     intro: 'Room humidifiers add moisture in three ways: ultrasonic units vibrate water into a fine mist, evaporative units blow air through a wet wick, and steam units boil water. The choice affects noise, maintenance, mineral dust and how easily a room gets too humid.',
     blocks: [
       { type: 'h2', id: 'compare', text: 'Side-by-side comparison' },
-      { type: 'table', head: ['', 'Ultrasonic (cool mist)', 'Evaporative', 'Steam (warm mist)'], rows: [
+      { type: 'table', head: ['Feature', 'Ultrasonic (cool mist)', 'Evaporative', 'Steam (warm mist)'], rows: [
         ['How it works', 'Piezoelectric plate shakes water into droplets', 'Fan pushes air through a wet wick', 'Heater boils water'],
         ['Noise', 'Very quiet', 'Fan noise', 'Quiet, some bubbling'],
         ['White mineral dust', 'Yes with tap water', 'No — minerals stay in the wick', 'No — minerals stay in the tank'],

@@ -65,7 +65,7 @@ export const RES1: Record<string, Article> = {
       { q: 'Which way does the arrow go?', a: 'Toward the blower, in the direction of airflow.' },
       { q: 'What size air filter does a 3 ton AC need?', a: 'At about 1,200 cfm, a 3-ton system needs roughly 4 ft² of filter face to stay near 300 ft/min with a 1 or 2-inch filter: one 20x30 or two 16x20 filters. A single 16x25x1 is undersized for that airflow; a 4 or 5-inch media filter is another option.' },
     ],
-    references: ['ANSI/ASHRAE Standard 52.2, MERV test method', 'Manufacturer filter dimension sheets (Filtrete, Honeywell, Aprilaire)', 'US EPA, Guide to Air Cleaners in the Home', 'ACCA Manual D (return and filter sizing)'],
+    references: ['ANSI/ASHRAE Standard 52.2, MERV test method', 'Manufacturer filter dimension sheets (Filtrete, Honeywell, Aprilaire)', 'US EPA, Guide to Air Cleaners in the Home', 'ACCA Manual D (return and filter sizing)', 'Filterbuy and Atomic Filters published size charts (nominal vs actual dimensions, 2025–2026)'],
     related: [{ href: '/indoor-air-quality/air-filters/1-inch-vs-4-inch-filter', label: '1-Inch vs 4-Inch Filters' }, { href: '/indoor-air-quality/air-filters/media-filter-cabinet-installation', label: 'Media Filter Cabinet Installation' }, { href: '/airflow-ducts/air-distribution/return-air-sizing', label: 'Return Air Sizing' }, { href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/resources/duct-size-chart', label: 'Duct Size Chart' }],
   },
   '/resources/duct-size-chart': {
@@ -200,7 +200,7 @@ export const RES1: Record<string, Article> = {
       { q: 'Can I use the ideal gas law for refrigerants?', a: 'Not near saturation; use refrigerant property tables.' },
       { q: 'What is the value of R in PV = nRT?', a: 'R = 8.314 J/(mol·K) in SI units, or 0.08206 L·atm/(mol·K) when pressure is in atmospheres and volume in liters. Since 2019 the SI value, 8.314 462 618... J/(mol·K), is exact. In US units it is 10.73 psia·ft³/(lb-mol·°R).' },
     ],
-    references: ['NASA Glenn Research Center, Equation of State', 'NASA Glenn Research Center, Gas properties (specific heats, gas constant for air)', 'ASHRAE Handbook—Fundamentals, Psychrometrics', 'US Standard Atmosphere 1976', 'CoolProp thermophysical property library'],
+    references: ['NASA Glenn Research Center, Equation of State', 'NASA Glenn Research Center, Gas properties (specific heats, gas constant for air)', 'ASHRAE Handbook—Fundamentals, Psychrometrics', 'US Standard Atmosphere 1976', 'CoolProp thermophysical property library', 'NIST, CODATA recommended values of the fundamental physical constants (molar gas constant R)', 'CoolProp 8.1 (molar masses and compressibility factors computed on this page)'],
     related: [{ href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }],
   },
   '/resources/refrigerant-pt-chart': {

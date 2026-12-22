@@ -91,7 +91,7 @@ export const EXP4: Record<string, Article> = {
       { q: 'What is the largest residential AC unit?', a: 'Five tons is the practical maximum for a single residential split system; larger homes use multiple systems.' },
       { q: 'How much does a 3 ton AC cost installed?', a: 'National 2026 guides put a 3-ton central air conditioner at about $2,500–$8,000 (Fixr) or $4,000–$11,000 with an average near $7,500 (PickHVAC), installed on existing ducts. Efficiency level, the indoor coil, electrical work and local labor rates explain most of the spread.' },
     ],
-    references: ['ACCA Manual J, Residential Load Calculation, 8th edition', 'ACCA Manual S, Residential Equipment Selection', 'ACCA Manual D, Residential Duct Systems', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'ASHRAE Handbook — Fundamentals, refrigeration units and load calculation'],
+    references: ['ACCA Manual J, Residential Load Calculation, 8th edition', 'ACCA Manual S, Residential Equipment Selection', 'ACCA Manual D, Residential Duct Systems', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'ASHRAE Handbook — Fundamentals, refrigeration units and load calculation', 'Fixr, How Much Does AC Installation Cost? (2026 data, cost by tons)', 'PickHVAC, Residential AC Unit Cost by Tonnage: 1 to 5 Ton (May 2026)'],
     related: [{ href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }],
   },
 

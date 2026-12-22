@@ -24,7 +24,7 @@ export const LEGAL: Record<string, LegalPage> = {
     sections: [
       { h: 'Email', p: ['Write to ' + EMAIL + '. We read every message; corrections to technical content are prioritized.'] },
       { h: 'Corrections', p: ['If you find an error, tell us the page URL, the statement, and the source that shows it is wrong. Verified corrections are made promptly and dated on the page.'] },
-      { h: 'Technical questions', p: ['For questions about a specific article, use the comments section on that page so other readers benefit. We cannot diagnose individual systems remotely.'] },
+      { h: 'Technical questions', p: ['For questions about a specific article, include the page address so we can answer from the same sources the page cites. We cannot diagnose individual systems remotely.'] },
     ],
   },
   'privacy-policy': {

@@ -184,7 +184,7 @@ const CORE: Record<string, Article> = {
     blocks: [
       { type: 'figure', diagram: 'erv-hrv', caption: 'Balanced ventilation: outdoor air and exhaust air cross in the core without mixing. An HRV core exchanges heat; an ERV core exchanges heat and moisture.' },
       { type: 'h2', id: 'difference', text: 'The core difference' },
-      { type: 'table', head: ['', 'HRV', 'ERV'], rows: [
+      { type: 'table', head: ['Feature', 'HRV', 'ERV'], rows: [
         ['Transfers', 'Sensible heat only', 'Sensible heat and moisture (latent)'],
         ['HVI rating to compare', 'Sensible recovery efficiency (SRE)', 'Total recovery efficiency (TRE) and SRE'],
         ['Winter indoor humidity', 'Lowers it (exhausts moist air)', 'Retains some moisture'],

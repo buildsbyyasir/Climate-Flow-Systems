@@ -39,8 +39,13 @@ export function Comments({ path }: { path: string }) {
 
   return (
     <section className="comments" aria-labelledby="comments-h">
-      <h2 id="comments-h" style={{ marginTop: 0, fontSize: 20 }}>Questions &amp; comments</h2>
-      {enabled === null ? <p style={{ fontSize: 14, color: 'var(--muted)' }}>Loading comments…</p> : !enabled ? <p style={{ fontSize: 14, color: 'var(--muted)' }}>Comments are not open yet.</p> : (
+      <h2 id="comments-h">Questions &amp; corrections</h2>
+      {!enabled ? (
+        <div className="ask">
+          <p>Have a question about this topic, or spotted a figure that looks wrong? Send it to the editorial team. Corrections are checked against the cited sources and the page is updated.</p>
+          <Link className="btn btn-quiet" href="/contact">Ask a question or report an error</Link>
+        </div>
+      ) : (
         <>
           {top.length === 0 && <p style={{ fontSize: 14, color: 'var(--muted)' }}>No comments yet. Ask a question about this topic.</p>}
           {top.map((c) => (

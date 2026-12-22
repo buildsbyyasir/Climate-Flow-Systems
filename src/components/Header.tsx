@@ -44,7 +44,7 @@ export function Header() {
       <a href="#main" className="skip">Skip to content</a>
       <div className="masthead">
         <div className="container">
-          <Link href="/" className="brand" aria-label={`${SITE.name} home`}>
+          <Link href="/" className="brand">
             <LogoMark />
             <span>
               <span className="brand-name">{SITE.name}</span>
@@ -53,7 +53,7 @@ export function Header() {
           </Link>
           <form className="search" role="search" action="/search" method="get">
             <label htmlFor="q" className="sr-only">Search the site</label>
-            <input id="q" name="q" type="search" placeholder="Search guides, tools, equipment, or topics..." />
+            <input id="q" name="q" type="search" placeholder="Search guides, tools and topics" />
             <button type="submit" aria-label="Search">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
             </button>

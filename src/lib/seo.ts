@@ -45,10 +45,11 @@ export const websiteLd = () => ({
   potentialAction: { '@type': 'SearchAction', target: `${SITE.url}/search?q={search_term_string}`, 'query-input': 'required name=search_term_string' },
 });
 
-export const articleLd = (a: { title: string; description: string; path: string; published: string; modified: string; image?: string }) => ({
+export const articleLd = (a: { title: string; short?: string; description: string; path: string; published: string; modified: string; image?: string }) => ({
   '@context': 'https://schema.org',
   '@type': 'TechArticle',
-  headline: a.title,
+  // Google truncates long headlines; fall back to the shorter SEO title when the full title runs past 110 characters.
+  headline: a.title.length <= 110 ? a.title : a.short && a.short.length <= 110 ? a.short : a.title.slice(0, a.title.lastIndexOf(' ', 107)).replace(/[,:;\s]+$/, '') + '…',
   description: a.description,
   ...(a.image ? { image: [absolute(a.image)] } : {}),
   mainEntityOfPage: absolute(a.path),

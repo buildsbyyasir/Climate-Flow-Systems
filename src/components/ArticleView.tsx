@@ -7,6 +7,7 @@ import { Diagram } from './Diagrams';
 import { PAGE_IMAGES } from '@/content/images';
 import { BASE, Linker } from '@/lib/autolink';
 import { variant } from '@/lib/summary';
+import { FaqList, Formula, RefList, SourceTag } from './ContentParts';
 
 /** Section ids, made unique so two sections with the same id never break anchors. */
 export function headingIds(blocks: Block[]): Map<number, string> {
@@ -50,7 +51,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
           </section>
         )}
         {toc.length > 2 && (
-          <nav className="toc" aria-label="On this page">
+          <nav className={`toc${toc.length > 7 ? ' toc-2' : ''}`} aria-label="On this page">
             <h2>On this page</h2>
             <ol>{toc.map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}{a.faqs.length > 0 && <li><a href="#faq">FAQs</a></li>}</ol>
           </nav>
@@ -59,13 +60,10 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
         {a.faqs.length > 0 && (
           <>
             <h2 id="faq">FAQs</h2>
-            {a.faqs.map((f, i) => <details key={f.q} open={i === 0}><summary>{f.q}</summary><p style={{ margin: '10px 0 0' }}>{f.a}</p></details>)}
+            <FaqList faqs={a.faqs} />
           </>
         )}
-        <section style={{ borderTop: '1px solid var(--line-soft)', marginTop: 32, paddingTop: 16 }}>
-          <h2 style={{ fontSize: 18, marginTop: 0 }}>References</h2>
-          <ul style={{ fontSize: 14 }}>{a.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
-        </section>
+        <RefList refs={a.references} />
         <AdSlot />
         {a.comments && <Comments path={path} />}
       </article>
@@ -101,7 +99,7 @@ export function SectionBox({ path, exclude }: { path: string; exclude: string[] 
     <div className="sidebox">
       <h2>More in {s.name}</h2>
       <ul>{list.map((p) => <li key={p.url}><Link href={p.url}>{p.title.split(':')[0]}</Link></li>)}</ul>
-      <Link href={`/${me.category}/${me.subcategory}`} style={{ display: 'inline-block', marginTop: 10, fontSize: 13, fontWeight: 600 }}>All {s.name} guides →</Link>
+      <Link href={`/${me.category}/${me.subcategory}`} className="sidebox-all">All {s.name} guides →</Link>
     </div>
   );
 }
@@ -120,7 +118,7 @@ export function Blocks({ blocks, path }: { blocks: Block[]; path?: string }) {
             case 'ol': return <ol key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ol>;
             case 'table': return (
               <div className="table-wrap" key={i}><table>
-                {b.caption && <caption>{b.caption}</caption>}
+                {b.caption && <caption><SourceTag text={b.caption} />{b.caption}</caption>}
                 <thead><tr>{b.head.map((h) => <th key={h} scope="col">{h}</th>)}</tr></thead>
                 <tbody>{b.rows.map((r, j) => <tr key={j}>{r.map((c, k) => k === 0 ? <th key={k} scope="row" style={{ fontWeight: 600 }}>{c}</th> : <td key={k}>{c}</td>)}</tr>)}</tbody>
               </table></div>
@@ -131,7 +129,7 @@ export function Blocks({ blocks, path }: { blocks: Block[]; path?: string }) {
                 <p className="callout-body">{b.text}</p>
               </aside>
             );
-            case 'formula': return <div key={i} className="formula">{b.lines.map((l) => <span key={l}>{l}</span>)}{b.where && <small>{b.where}</small>}</div>;
+            case 'formula': return <Formula key={i} lines={b.lines} where={b.where} />;
             case 'figure': return <figure key={i}><Diagram name={b.diagram} /><figcaption>{b.caption}</figcaption></figure>;
             case 'process': return (
               <figure key={i} className="flow-fig">
@@ -145,12 +143,12 @@ export function Blocks({ blocks, path }: { blocks: Block[]; path?: string }) {
               const max = Math.max(...b.items.map((x) => x.value));
               return (
                 <figure key={i} className="bars-fig">
-                  <div className="bars" role="img" aria-label={`${b.caption}: ${b.items.map((x) => `${x.label} ${x.value} ${b.unit}`).join('; ')}`}>
+                  <div className="bars" role="img" aria-label={`${b.caption}: ${b.items.map((x) => `${x.label} ${fmtVal(x.value, b.unit)}`).join('; ')}`}>
                     {b.items.map((x) => (
-                      <div key={x.label} className="bar-row"><span className="bar-l">{x.label}</span><span className="bar-t"><span className="bar-f" style={{ width: `${(x.value / max) * 100}%` }} /></span><span className="bar-v">{x.value.toLocaleString('en-US')} {b.unit}</span></div>
+                      <div key={x.label} className="bar-row"><span className="bar-l">{x.label}</span><span className="bar-t"><span className="bar-f" style={{ width: `${(x.value / max) * 100}%` }} /></span><span className="bar-v">{fmtVal(x.value, b.unit)}</span></div>
                     ))}
                   </div>
-                  <figcaption>{b.caption} <em>{b.note}</em></figcaption>
+                  <figcaption><SourceTag text={b.note} />{b.caption} <em>{b.note}</em></figcaption>
                 </figure>
               );
             }
@@ -159,6 +157,14 @@ export function Blocks({ blocks, path }: { blocks: Block[]; path?: string }) {
         })}
     </>
   );
+}
+
+/** Money reads $2,750 per ton; percentages and degrees attach to the number. */
+function fmtVal(v: number, unit: string) {
+  const n = v.toLocaleString('en-US');
+  if (unit.startsWith('$')) return `$${n}${unit.slice(1)}`;
+  if (unit.startsWith('%') || unit.startsWith('°')) return `${n}${unit}`;
+  return `${n} ${unit}`;
 }
 
 const CALLOUT_ICON: Record<string, string> = {

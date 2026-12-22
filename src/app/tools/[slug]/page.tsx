@@ -1,4 +1,5 @@
 import { notFound } from 'next/navigation';
+import { FaqList, Formula, RefList } from '@/components/ContentParts';
 import { Blocks, RelatedBox, SectionBox } from '@/components/ArticleView';
 import { PAGE_IMAGES } from '@/content/images';
 import { variant } from '@/lib/summary';
@@ -43,7 +44,7 @@ export default async function ToolPage({ params }: P) {
             </section>
           )}
           <h2 id="formula">Formula</h2>
-          <div className="formula">{t.formula.map((f) => <span key={f}>{f}</span>)}</div>
+          <Formula lines={t.formula} />
           <p>{t.explanation}</p>
           <h2 id="example">Worked example</h2>
           <p>{t.example}</p>
@@ -51,9 +52,8 @@ export default async function ToolPage({ params }: P) {
           <h2 id="assumptions">Assumptions and limits</h2>
           <ul>{t.assumptions.map((a) => <li key={a}>{a}</li>)}</ul>
           {t.guide && <Blocks blocks={t.guide} path={path} />}
-          {t.faqs?.length ? (<><h2 id="faq">FAQs</h2>{t.faqs.map((f, i) => <details key={f.q} open={i === 0}><summary>{f.q}</summary><p style={{ margin: '10px 0 0' }}>{f.a}</p></details>)}</>) : null}
-          <h2 id="references" style={{ fontSize: 18 }}>References</h2>
-          <ul>{t.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
+          {t.faqs?.length ? (<><h2 id="faq">FAQs</h2><FaqList faqs={t.faqs} /></>) : null}
+          <RefList refs={t.references} />
           <Comments path={path} />
         </article>
         <aside>

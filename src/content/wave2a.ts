@@ -159,7 +159,7 @@ export const WAVE2A: Record<string, Article> = {
     intro: 'Auxiliary (AUX) heat is backup heat that the thermostat adds automatically while the heat pump keeps running. Emergency (EM) heat is a mode you select manually that shuts the heat pump off and runs only the backup. Both usually use the same electric heat strips — the difference is who turns them on and whether the compressor runs.',
     blocks: [
       { type: 'h2', id: 'comparison', text: 'Side-by-side' },
-      { type: 'table', head: ['', 'AUX heat', 'EM heat'], rows: [
+      { type: 'table', head: ['Feature', 'AUX heat', 'EM heat'], rows: [
         ['Turned on by', 'Thermostat, automatically', 'You, manually'],
         ['Heat pump compressor', 'Keeps running', 'Locked out'],
         ['Typical triggers', 'Large setpoint increase, cold outdoor temperature, defrost cycle', 'Heat pump failed or outdoor unit damaged'],
