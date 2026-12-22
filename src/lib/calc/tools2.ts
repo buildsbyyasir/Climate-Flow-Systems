@@ -69,7 +69,10 @@ export const TOOLS2: Tool[] = [
       { id: 's', label: 'Surface temperature to check (optional)', kind: 'number', unit: '°F', default: 48, step: 0.5, help: 'Window glass, cold-water pipe, supply duct' },
     ],
     compute: (v) => {
-      const dp = G.dewPointF(n(v, 't'), n(v, 'rh'));
+      const t0 = n(v, 't'), rh0 = n(v, 'rh');
+      if (!(t0 >= -40 && t0 <= 122)) return { error: 'Enter an air temperature between −40 and 122 °F, the range where this formula is accurate.' };
+      if (!(rh0 >= 1 && rh0 <= 100)) return { error: 'Relative humidity must be between 1 and 100%.' };
+      const dp = G.dewPointF(t0, rh0);
       if (dp === null) return { error: 'Relative humidity must be between 1 and 100%.' };
       const s = n(v, 's');
       const rows = [{ label: 'Dew point (°C)', value: fmt(G.fToC(dp), 1) }];
@@ -112,6 +115,8 @@ export const TOOLS2: Tool[] = [
       { id: 'z', label: 'Elevation', kind: 'number', unit: 'ft', default: 0, step: 100, min: 0 },
     ],
     compute: (v) => {
+      if (!(n(v, 't') >= -40 && n(v, 't') <= 122)) return { error: 'Enter a dry-bulb temperature between −40 and 122 °F, the range where these equations are accurate.' };
+      if (!(n(v, 'z') <= 15000)) return { error: 'Enter an elevation of 15,000 ft or less.' };
       const s = G.psychrometrics(n(v, 't'), n(v, 'rh'), n(v, 'z'));
       if (s === null) return { error: 'Relative humidity must be between 1 and 100% and elevation zero or above.' };
       return { primary: { label: 'Humidity ratio', value: fmt(s.grains, 1), unit: 'gr/lb' }, rows: [{ label: 'Humidity ratio (lb/lb)', value: fmt(s.humidityRatio, 5) }, { label: 'Enthalpy', value: `${fmt(s.enthalpy, 2)} Btu/lb dry air` }, { label: 'Specific volume', value: `${fmt(s.specificVolume, 2)} ft³/lb dry air` }, { label: 'Dew point', value: `${fmt(s.dewPoint, 1)} °F` }, { label: 'Barometric pressure', value: `${fmt(s.pressurePsia, 3)} psia` }] };
@@ -245,7 +250,8 @@ export const TOOLS2: Tool[] = [
     compute: (v) => {
       const g = G.grilleSize(n(v, 'cfm'), n(v, 'fv'), n(v, 'fa'));
       if (g === null) return { error: 'Free-area ratio must be between 0 and 1, and other values positive.' };
-      const sizes = [[10, 10], [12, 12], [14, 14], [20, 10], [20, 14], [20, 20], [24, 12], [24, 18], [30, 20], [30, 30]].filter(([a, b]) => a * b >= g.grossIn2);
+      // Common nominal return grille sizes, smallest area first.
+      const sizes = [[10, 10], [12, 12], [14, 14], [20, 10], [20, 12], [16, 16], [20, 14], [24, 12], [20, 16], [24, 14], [20, 20], [24, 18], [20, 25], [24, 24], [20, 30], [30, 24], [30, 30]].filter(([a, b]) => a * b >= g.grossIn2);
       return { primary: { label: 'Minimum gross grille area', value: fmt(g.grossIn2), unit: 'in²' }, rows: [{ label: 'Free area needed', value: `${fmt(g.freeIn2)} in²` }, { label: 'Smallest common size', value: sizes.length ? `${sizes[0][0]} × ${sizes[0][1]} in` : 'Use two grilles' }] };
     },
     formula: ['Free area (in²) = CFM ÷ face velocity × 144', 'Gross area = Free area ÷ free-area ratio'],

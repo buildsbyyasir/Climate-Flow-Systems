@@ -53,7 +53,8 @@ export default async function CategoryPage({ params }: P) {
       <div className="grid3">
         {subs.map((s) => {
           const list = live(c.slug, s.slug);
-          const img = list.map((p) => PAGE_IMAGES[p.url]).find(Boolean);
+          // Skip photos already shown in the Start here row so the same picture never appears twice on the page.
+          const img = list.filter((p) => !(h?.start ?? []).includes(p.url)).map((p) => PAGE_IMAGES[p.url]).find(Boolean) ?? list.map((p) => PAGE_IMAGES[p.url]).find(Boolean);
           const sh = SUB_HUBS[`${c.slug}/${s.slug}`];
           return (
             <section key={s.slug} className="card sub-card">

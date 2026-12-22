@@ -7,15 +7,15 @@ import { pageByUrl } from './site';
 /** Site launch content date, used where a page carries no date of its own (calculators). */
 export const BASE_DATE = '2026-12-20';
 
-export type Summary = { url: string; title: string; description: string; format: string; readMin?: number; img?: PageImage; modified: string };
+export type Summary = { url: string; title: string; description: string; format: string; readMin?: number; img?: PageImage; modified: string; published: string };
 
 /** Card data for any published page: title, description, format, read time, hero image and last update. */
 export function summary(url: string): Summary | null {
   const a = ARTICLES[url] ?? RESOURCE_ARTICLES[url];
   const p = pageByUrl(url);
-  if (a) return { url, title: a.title, description: a.description, format: p?.format ?? a.badge, readMin: a.readMin, img: PAGE_IMAGES[url], modified: a.modified };
+  if (a) return { url, title: a.title, description: a.description, format: p?.format ?? a.badge, readMin: a.readMin, img: PAGE_IMAGES[url], modified: a.modified, published: a.published };
   const t = url.startsWith('/tools/') ? TOOLS.find((x) => `/tools/${x.slug}` === url) : undefined;
-  if (t) return { url, title: t.h1, description: t.description, format: 'Calculator', img: PAGE_IMAGES[url], modified: BASE_DATE };
+  if (t) return { url, title: t.h1, description: t.description, format: 'Calculator', img: PAGE_IMAGES[url], modified: BASE_DATE, published: BASE_DATE };
   return null;
 }
 

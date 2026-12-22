@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { MathText } from '@/components/ContentParts';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { PAGE_IMAGES } from '@/content/images';
@@ -34,7 +35,7 @@ export default function Tools() {
                     <span className="pcard-fmt">Calculator</span>
                     <span className="pcard-t">{t.h1}</span>
                     <span className="pcard-d">{t.description}</span>
-                    <span style={{ fontFamily: "'Times New Roman', serif", fontSize: 16, color: 'var(--ink)', marginTop: 'auto', paddingTop: 4 }}>{t.formula[0]}</span>
+                    <span className="card-eq"><MathText t={t.formula[0]} /></span>
                   </span>
                 </Link>
               );

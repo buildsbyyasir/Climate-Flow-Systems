@@ -143,8 +143,10 @@ const BASE_TOOLS: Tool[] = [
       const t = F.totalExternalStatic(n(v, 'sup'), n(v, 'ret'));
       const fr = F.designFrictionRate(n(v, 'asp'), n(v, 'tel'));
       if (t === null || fr === null) return bad;
-      const pct = (t / n(v, 'rated')) * 100;
-      return { primary: { label: 'Total external static pressure', value: fmt(t, 2), unit: 'in. w.c.' }, rows: [{ label: 'Percent of rated ESP', value: `${fmt(pct)}%` }, { label: 'Design friction rate', value: `${fmt(fr, 3)} in. w.c./100 ft` }], note: pct > 100 ? 'Measured TESP exceeds the rating; read actual CFM from the blower table and look for restrictions.' : undefined };
+      const rated = n(v, 'rated');
+      const pct = Number.isFinite(rated) && rated > 0 ? (t / rated) * 100 : NaN;
+      const rows = [...(Number.isFinite(pct) ? [{ label: 'Percent of rated ESP', value: `${fmt(pct)}%` }] : []), { label: 'Design friction rate', value: `${fmt(fr, 3)} in. w.c./100 ft` }];
+      return { primary: { label: 'Total external static pressure', value: fmt(t, 2), unit: 'in. w.c.' }, rows, note: pct > 100 ? 'Measured TESP exceeds the rating; read actual CFM from the blower table and look for restrictions.' : !Number.isFinite(pct) ? 'Enter the equipment’s rated ESP from its nameplate to compare.' : undefined };
     },
     formula: ['TESP = |Psupply| + |Preturn|', 'Friction rate = (ASP × 100) ÷ TEL'],
     explanation: 'TESP is the total resistance outside the blower cabinet. Manual D subtracts component losses (coil, filter, grilles) from the blower’s rated pressure to get ASP, then spreads it over the longest effective run.',
@@ -171,7 +173,7 @@ const BASE_TOOLS: Tool[] = [
     },
     formula: ['Base BTU/h from area chart', '× 0.9 shaded · × 1.1 sunny', '+ 600 BTU/h per occupant over 2', '+ 4,000 BTU/h for a kitchen'],
     explanation: 'This is a room-unit rule of thumb published by ENERGY STAR. It is not a whole-house load calculation and should not be used to size central systems.',
-    example: '400 ft², very sunny, 3 occupants: 9,000 × 1.1 + 600 = 10,500 BTU/h.',
+    example: '400 ft² with normal sun and 2 occupants (the default inputs): 9,000 BTU/h. The same room very sunny with 3 occupants: 9,000 × 1.1 + 600 = 10,500 BTU/h.',
     assumptions: ['Typical 8 ft ceilings and average insulation.', 'Central AC and heat pumps must be sized with ACCA Manual J.'],
     references: ['ENERGY STAR, Room Air Conditioner sizing guidance'],
     related: [{ href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/tools/hvac-unit-converter', label: 'BTU to Tons Converter' }],

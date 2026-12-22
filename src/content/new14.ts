@@ -440,7 +440,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Ductwork Replacement Cost (2026): Per Foot, Per Run, Whole House',
     title: 'Ductwork Replacement Cost in 2026: Published Per-Foot Ranges, Costs by Material, Whole-House Estimates, and When to Replace vs Seal',
     description: 'What ductwork replacement costs in 2026: published per-foot and per-run prices, material costs, whole-house ranges, insulation and permits, and replace vs seal.',
-    badge: 'Cost Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Cost Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Ductwork replacement is priced very differently by different contractors and cost guides — per linear foot, per run, or as a whole-house project — and published ranges vary widely. That makes quotes hard to compare. This guide gathers current published figures from major cost guides, explains why they differ, breaks costs down by material and scope, shows how to estimate a whole-house job, and helps you decide when replacing ducts makes sense versus repairing, sealing or redesigning only the problem runs.',
     keyPoints: [
       'This Old House puts replacement at about $16–$19 per linear foot, around $3,100–$3,700 for 200 feet.',
@@ -523,7 +523,7 @@ export const NEW14: Record<string, Article> = {
       { type: 'h2', id: 'testing', text: 'Testing after replacement' },
       { type: 'p', text: 'Ask for duct leakage testing after replacement to verify the work. Some energy codes require testing for new duct systems; even where not required, testing confirms that new ducts are sealed. Airflow measurements at registers confirm each room receives its design airflow.' },
       { type: 'h2', id: 'financing', text: 'Rebates and financing' },
-      { type: 'p', text: 'Some utilities and state programs offer rebates for duct sealing and insulation, and occasionally for duct replacement as part of a whole-home efficiency upgrade. Check local programs before starting. Federal tax credits apply to some efficiency improvements; eligibility rules change, so verify current details.' },
+      { type: 'p', text: 'Some utilities and state programs offer rebates for duct sealing and insulation, and occasionally for duct replacement as part of a whole-home efficiency upgrade. Check local programs before starting. The federal 25C credit, which covered some insulation and air-sealing materials, ended for property placed in service after December 31, 2025, so check state and utility programs instead.' },
       { type: 'h2', id: 'timeline', text: 'Timeline' },
       { type: 'p', text: 'A few runs can be replaced in a day. A whole-house replacement with redesign might take several days, depending on access and size. The HVAC system may be unavailable for part of that time, so schedule work in mild weather when possible.' },
       { type: 'h2', id: 'per-run', text: 'Per-run pricing explained' },

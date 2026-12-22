@@ -43,7 +43,7 @@ const LIBRARY = ['/resources/duct-size-chart', '/resources/refrigerant-pt-chart'
 
 export default function Home() {
   const f = ARTICLES[FEATURED.url];
-  const latest = publishedPages().filter((p) => !p.url.startsWith('/tools/') && summary(p.url)).sort((a, b) => (summary(b.url)!.modified + b.url).localeCompare(summary(a.url)!.modified + a.url)).slice(0, 8);
+  const latest = publishedPages().filter((p) => !p.url.startsWith('/tools/') && summary(p.url)).sort((a, b) => { const x = summary(a.url)!, y = summary(b.url)!; return y.published.localeCompare(x.published) || y.modified.localeCompare(x.modified) || b.volume - a.volume; }).slice(0, 8);
   return (
     <>
       <div className="home-top">

@@ -91,6 +91,9 @@ h1, h2, h3 { color: var(--ink); line-height: 1.25; }
 /* Desktop mega menu never runs taller than the screen. */
 @media (min-width: 1241px) {
   .mega-inner { max-height: calc(100vh - 140px); overflow-y: auto; }
+  /* The empty space beside the panel belongs to the page, so a click there closes the menu. */
+  .mega { pointer-events: none; }
+  .mega-inner { pointer-events: auto; }
 }
 /* Below 1240px the eight top-level items no longer fit on one row: switch to the menu button. */
 @media (max-width: 1240px) {
@@ -282,7 +285,7 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .calc-card h3 { margin: 0; font-size: 15px; }
 .calc-card p { margin: 0; font-size: 13px; line-height: 1.55; color: #374151; }
 .calc-card .more { font-weight: 600; font-size: 13.5px; color: var(--teal); margin-top: auto; }
-.math { font-family: 'Times New Roman', Times, serif; font-size: 21px; color: var(--ink); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 58px; }
+.math { font-family: 'STIX Two Math', 'STIX Two Text', 'Cambria Math', Cambria, 'Times New Roman', serif; font-size: 21px; color: var(--ink); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; min-height: 58px; }
 .frac { display: inline-flex; flex-direction: column; align-items: center; line-height: 1.15; }
 .frac > span { padding: 0 4px; }
 .frac > span:first-child { border-bottom: 1.4px solid currentColor; padding-bottom: 2px; }
@@ -491,3 +494,8 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .sidebox-all { display: inline-block; margin-top: 10px; padding: 4px 0; font-size: 13px; font-weight: 600; }
 .cmp-card .more, .calc-card .more { padding: 4px 0; }
 @media (max-width: 640px) { .sidebox-all { padding: 10px 0 4px; } .cmp-card .more { padding: 10px 0 2px; } }
+
+/* Formula line on calculator cards: same math type as the equation panels, on a short ruled strip */
+.card-eq { margin-top: auto; padding: 8px 10px; border-left: 3px solid var(--teal); background: #f6fafb; border-radius: 0 6px 6px 0; font-family: 'STIX Two Math', 'STIX Two Text', 'Cambria Math', Cambria, 'Times New Roman', serif; font-size: 15.5px; line-height: 1.4; color: var(--ink); }
+.card-eq sub, .card-eq sup { font-size: .7em; line-height: 0; }
+.pcard-body { flex: 1 1 auto; }
