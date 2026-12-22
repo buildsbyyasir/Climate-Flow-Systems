@@ -5,6 +5,7 @@ import { RES3 } from './res3';
 import { RES4 } from './res4';
 import { RES5 } from './res5';
 import { RES6 } from './res6';
+import { RES7 } from './res7';
 
 /** Engineering Library pages written to the full article standard. They render at /resources/<slug> and replace any short RESOURCES entry with the same URL. */
-export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6 };
+export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6, ...RES7 };

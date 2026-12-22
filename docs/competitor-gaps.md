@@ -446,3 +446,20 @@ Competitor and reference pages seen in this batch's searches: oil-filled heater 
 | /hvac-equipment/controls/thermostat-replacement | Line-voltage danger and mercury disposal often skipped | Thermostat type table, C-wire options, label mapping, EPA 4 g mercury figure and TRC process, DOE setback savings chart |
 | /resources/latent-heat | Water values only, no HVAC application | CoolProp h_fg table and chart, refrigerant latent heats, ton-of-refrigeration derivation, 0.68 × CFM × Δgr examples with computed humidity ratios |
 | /resources/heat-vs-temperature | Definitions without numbers | Coffee/skillet/bath/water-heater heat chart, units table, first law, HVAC implications (thermostat vs Btu/h), misconceptions |
+
+## Batch 23 (73-page plan, pages 21–30)
+
+Competitor and reference pages seen in this batch's searches: DOE and PNNL boiler and water-heating pages, NIST/IUPAC/EPA definitions of standard conditions, Hydraulic Institute NPSH material, ISO 5167 orifice references, SAE J300 viscosity grade summaries, DOE absorption-chiller fact sheets, and NASA thermodynamics pages. The second column lists what was missing from those results; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/boilers-radiant/how-boilers-work | Combi ratings quoted without the hot-water flow they actually give | Computed gpm at 70°F and 80°F rise for 120k/150k/199k Btu/h, indirect vs tankless-coil comparison (DOE), condensing return-temperature rule |
+| /hvac-equipment/coils-refrigerant/refrigeration-cycle | Cycle diagrams with no state-point numbers | CoolProp R-410A cycle (118/392 psig, 162 kJ/kg effect, COP 3.59), COP vs condensing temperature chart, Carnot comparison, R-32/R-22/R-134a table |
+| /resources/laws-of-thermodynamics | Definitions without HVAC examples | Zeroth to third law tied to thermostats, energy balances, heat-pump COP limits and absolute zero, with worked numbers |
+| /resources/thermodynamic-processes | Isothermal/adiabatic shown only as curves | 3:1 compression from 300 K: final temperatures and steady-flow work for each process, compressor intercooling explained |
+| /resources/standard-temperature-and-pressure | Old 0°C/1 atm and newer conventions mixed up | Table of STP/NTP/standard-air definitions with molar volumes (22.414–24.790 L/mol), altitude pressure ratios, CFM vs SCFM |
+| /resources/heat-exchanger-types | Type lists without sizing logic | LMTD worked example (parallel 55.8°F vs counterflow 69.5°F), type comparison table, fouling and approach temperature |
+| /resources/npsh | NPSHa formula without worked cases | Vapor-pressure head table (0.59–35.4 ft), five NPSHa examples, HI 3% definition and margin guidance, suction piping checklist |
+| /resources/orifice-flow | Equation without a sizing example | Discharge coefficient ranges, β 0.5 at 5 psi = 44.9 gpm, bore sizing for 40 gpm (β ≈ 0.473), ISO 5167 notes |
+| /resources/fluid-mechanics-basics | Theory without duct and pipe numbers | Reynolds numbers for five HVAC cases, stack effect 9.2 Pa example, speed of sound, Bernoulli and pressure measurement |
+| /resources/viscosity | Water only; glycol and oil grades missing | Water viscosity 0–100°C chart, propylene and ethylene glycol values, SAE J300 grade notes, Newtonian vs non-Newtonian |
