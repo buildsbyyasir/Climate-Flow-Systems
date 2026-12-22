@@ -725,3 +725,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /heating-cooling/sizing-costs/ac-rental | Added heat-load sizing with IT examples, power/venting/condensate checks, labeled 2026 cost ranges, rent-vs-buy | portable air conditioner rental, spot cooler rental, ac rental |
 | /heating-cooling/air-conditioners/portable-swamp-cooler | Added computed outlet temperature and RH by humidity, water use per 1,000 CFM, DOE opening rule, two-stage cooling | swamp cooler portable, portable evaporative cooler |
 | /indoor-air-quality/outdoor-air/air-quality-index | Added full 2024 breakpoint table, before/after PM2.5 table, worked AQI calculations, NowCast and forecasts, indoor protection | why is air quality bad today, air now, AQI |
+
+## Batch 42 — December 2026 keyword plan, batch 2
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /hvac-equipment/instruments/ac-manifold-gauges | Retail pages list gauge sets; added pressure-to-saturation method with computed values, superheat/subcooling diagnosis table, hose ratings, vacuum and accuracy checks | ac manifold gauge set, ac gauges, manifold gauges |
+| /hvac-equipment/controls/hvac-temperature-sensors | Added thermistor and RTD resistance curves, IEC 60751 tolerances, lead-resistance error, placement and ice-bath test, transmitters | temp sensor, thermistor sensor, temperature transmitter |
+| /hvac-equipment/coils-refrigerant/condenser-fan-motor | Added capacitor tolerance math, motor and capacitor tests, matching specs, fan-law effects, head pressure control, ECM upgrades | condenser fan motor, ac fan motor, condenser fan |
+| /hvac-equipment/refrigeration/walk-in-cooler-freezer | Vendor pages skip rules; added DOE definition and insulation minimums, 2027/2028 compliance dates, food-code temperatures, computed loads, inside-release law | walk in freezer, walk in cooler, walk in refrigerator |
+| /ventilation/fans/outdoor-fans | Added damp vs wet ratings, ENERGY STAR sizing, mosquito research, misting limits by climate, GFCI rules, layout and cost | outdoor fan, outdoor fans waterproof |
+| /ventilation/fans/bedroom-fan | Added placement, AC setpoint pairing, running-cost math, noise and safety, humidity effects | fan for bedroom, bedroom fan, quiet fan |
+| /hvac-troubleshooting/ac-problems/window-ac-not-cooling | Added ordered checks, ENERGY STAR sizing chart, icing and airflow causes, extension-cord voltage drop, repair-or-replace rules | window air conditioner repair, window ac repair |
+| /indoor-air-quality/outdoor-air/smog | Added formation chemistry diagram, London vs Los Angeles smog, ozone standard history, EPA trend bars, building ventilation controls | photochemical smog, smog meaning, smog definition |
+| /indoor-air-quality/outdoor-air/types-of-air-pollutants | Added primary/secondary table, full NAAQS table, HAP count history, source categories, pollutant scale and control selection | primary pollutants, secondary pollutants, air contamination causes |
+| /resources/density-formula | Added exact conversion table, computed water/air density tables, humid air density, weight density, HVAC uses and common mistakes | density units, mass density, density mass volume triangle |

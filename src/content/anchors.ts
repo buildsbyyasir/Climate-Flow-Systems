@@ -388,4 +388,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/sizing-costs/ac-rental': ['spot cooler', 'spot coolers', 'AC rental', 'portable AC rental'],
   '/heating-cooling/air-conditioners/portable-swamp-cooler': ['portable swamp cooler', 'portable evaporative cooler', 'evaporative air cooler'],
   '/indoor-air-quality/outdoor-air/air-quality-index': ['Air Quality Index', 'AQI'],
+  // Batch 42
+  '/hvac-equipment/instruments/ac-manifold-gauges': ['manifold gauges', 'manifold gauge set', 'AC gauges', 'gauge manifold'],
+  '/hvac-equipment/controls/hvac-temperature-sensors': ['temperature sensor', 'temperature sensors', 'thermistor', 'thermistors', 'temperature transmitter'],
+  '/hvac-equipment/coils-refrigerant/condenser-fan-motor': ['condenser fan motor', 'condenser fan motors', 'condenser fan'],
+  '/hvac-equipment/refrigeration/walk-in-cooler-freezer': ['walk-in cooler', 'walk-in coolers', 'walk-in freezer', 'walk-in freezers'],
+  '/ventilation/fans/outdoor-fans': ['outdoor fan', 'outdoor fans', 'patio fan', 'misting fan', 'misting fans'],
+  '/ventilation/fans/bedroom-fan': ['bedroom fan', 'bedroom fans'],
+  '/hvac-troubleshooting/ac-problems/window-ac-not-cooling': ['window AC not cooling', 'window AC repair', 'window air conditioner repair'],
+  '/indoor-air-quality/outdoor-air/smog': ['smog', 'photochemical smog'],
+  '/indoor-air-quality/outdoor-air/types-of-air-pollutants': ['criteria pollutants', 'primary pollutants', 'secondary pollutants', 'hazardous air pollutants'],
+  '/resources/density-formula': ['density formula', 'specific gravity'],
 };

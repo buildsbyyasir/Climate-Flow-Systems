@@ -210,7 +210,7 @@ export const NEW24: Record<string, Article> = {
     seoTitle: 'AC Capacitor Failure: Symptoms, Testing and Replacement',
     title: 'AC Capacitor Failure: What Run and Start Capacitors Do, Symptoms, How Technicians Test Them, Replacement Ratings and Safety',
     description: 'How AC run and start capacitors work, signs of failure, testing with a meter or under load (µF = amps × 2,652 ÷ volts), replacement ratings and safety.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The capacitor is one of the smallest and cheapest parts in an air conditioner, and one of the most common reasons it stops working. It helps single-phase motors in the compressor and fans start and run efficiently. When it weakens or fails, motors hum without starting, run hot, trip on overload or stop altogether. This guide explains what run, start and dual capacitors do, the symptoms of failure, how technicians test them both with a capacitance meter and under load, how to choose the correct replacement, and the safety hazards that make capacitor work a job for trained hands.',
     keyPoints: ['Run capacitors help single-phase motors run efficiently; start capacitors give extra starting torque.', 'Common symptoms: outdoor unit humming without starting, fan not spinning, clicking, warm air, random shut-offs.', 'Technicians test capacitance with a meter or calculate it under load: µF = start winding amps × 2,652 ÷ capacitor volts.', 'Replace with the same microfarad rating and an equal or higher voltage rating.', 'Capacitors store energy even with power off; they must be discharged safely before handling.'],
     blocks: [
@@ -273,7 +273,7 @@ export const NEW24: Record<string, Article> = {
       { q: 'Is it safe to replace a capacitor myself?', a: 'It involves stored energy and line voltage; it should be done by a trained technician.' },
     ],
     references: ['ACHR News, Testing the Run Capacitor While the System Is Running', 'ACHR News, Capacitors and Single-Phase Compressors', 'ACHR News, Ice Breaker: Testing Capacitors', 'Ferguson, AC Capacitor Guide', 'RepairClinic capacitor testing guide', 'Angi, How to Test an AC Capacitor'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser', label: 'Condensers' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/hvac-troubleshooting/maintenance/hvac-diagnostic-tools', label: 'HVAC Diagnostic Tools' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'Condensers' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/hvac-troubleshooting/maintenance/hvac-diagnostic-tools', label: 'HVAC Diagnostic Tools' }],
   },
   '/hvac-equipment/air-handlers/fan-laws': {
     seoTitle: 'Fan Laws Explained: CFM, Static Pressure and Power vs Speed',
@@ -343,6 +343,6 @@ export const NEW24: Record<string, Article> = {
       { q: 'What is a system curve?', a: 'The relationship between airflow and pressure for a duct system, where pressure rises with airflow squared.' },
     ],
     references: ['HVAC School, The 3 Fan Laws and Fan Curve Charts', 'EASA, Fan Laws and System Resistance Curves', 'Affinity laws (engineering references)', 'ASHRAE Handbook—HVAC Systems and Equipment, Fans', 'AMCA fan performance publications'],
-    related: [{ href: '/ventilation/fans/industrial-fans', label: 'Industrial Fans' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/resources/air-density', label: 'Air Density' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/ventilation/fans/industrial-fans', label: 'Industrial Fans' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/resources/air-density', label: 'Air Density' }],
   },
 };

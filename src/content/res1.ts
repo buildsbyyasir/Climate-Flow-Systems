@@ -210,7 +210,7 @@ export const RES1: Record<string, Article> = {
       { q: 'What is the value of R in PV = nRT?', a: 'R = 8.314 J/(mol·K) in SI units, or 0.08206 L·atm/(mol·K) when pressure is in atmospheres and volume in liters. Since 2019 the SI value, 8.314 462 618... J/(mol·K), is exact. In US units it is 10.73 psia·ft³/(lb-mol·°R).' },
     ],
     references: ['NASA Glenn Research Center, Equation of State', 'NASA Glenn Research Center, Gas properties (specific heats, gas constant for air)', 'ASHRAE Handbook—Fundamentals, Psychrometrics', 'US Standard Atmosphere 1976', 'CoolProp thermophysical property library', 'NIST, CODATA recommended values of the fundamental physical constants (molar gas constant R)', 'CoolProp 8.1 (molar masses and compressibility factors computed on this page)'],
-    related: [{ href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }],
+    related: [{ href: '/resources/density-formula', label: 'Density Formula and Units' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }],
   },
   '/resources/refrigerant-pt-chart': {
     seoTitle: 'Refrigerant PT Chart: R-410A, R-454B and R-32 Pressures',
@@ -276,7 +276,7 @@ export const RES1: Record<string, Article> = {
     seoTitle: 'Properties of Air Table: Density, Cp, Viscosity, Conductivity',
     title: 'Properties of Dry Air for HVAC: Density, Specific Volume, Specific Heat, Viscosity and Thermal Conductivity From −20°F to 120°F',
     description: 'Table of dry air properties at 1 atm from −20°F to 120°F: density, specific volume, specific heat, viscosity and conductivity, with standard air and HVAC uses.',
-    badge: 'Reference Chart', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Reference Chart', published: D, modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'Almost every HVAC calculation depends on the properties of air: how much it weighs, how much heat it holds, how easily it flows and how well it conducts heat. This reference gives a computed table of dry-air properties at standard sea-level pressure from −20°F to 120°F, explains each property and where it is used, defines standard air, and shows how temperature, altitude and humidity change the values.',
     keyPoints: ['Dry air density at 70°F and sea level is about 0.075 lb/ft³; specific volume about 13.35 ft³/lb.', 'Specific heat of dry air is about 0.240 Btu/lb·°F and nearly constant across HVAC temperatures.', 'Viscosity and thermal conductivity rise with temperature; density falls.', 'Standard air, the basis of fan ratings and the 1.08 factor, is about 0.075 lb/ft³.', 'Moist air properties come from psychrometrics; water vapor slightly lowers density.'],
     blocks: [
@@ -338,7 +338,7 @@ export const RES1: Record<string, Article> = {
       { q: 'Why is air a good insulator?', a: 'Still air conducts heat poorly, about 0.015 Btu/h·ft·°F.' },
     ],
     references: ['CoolProp 8.1 thermophysical property library (computed values)', 'ASHRAE Handbook—Fundamentals, Psychrometrics and Thermophysical Properties', 'NASA Glenn Research Center, gas properties of air', 'US Standard Atmosphere 1976'],
-    related: [{ href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }, { href: '/resources/duct-size-chart', label: 'Duct Size Chart' }, { href: '/resources/air-density', label: 'Air Density at Sea Level and Altitude' }],
+    related: [{ href: '/resources/density-formula', label: 'Density Formula and Units' }, { href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }, { href: '/resources/duct-size-chart', label: 'Duct Size Chart' }, { href: '/resources/air-density', label: 'Air Density at Sea Level and Altitude' }],
   },
   '/resources/ashrae-62.2-ventilation-table': {
     seoTitle: 'ASHRAE 62.2 Ventilation Table: CFM by Floor Area and Bedrooms',

@@ -294,7 +294,7 @@ export const EXP3: Record<string, Article> = {
     seoTitle: 'Ozone Machines: What They Are, Risks & What the EPA Says',
     title: 'Ozone Generators (Ozone Machines): How They Work, Risks and Safer Alternatives',
     description: 'What an ozone machine is, how ozone generators work, why the EPA and CARB advise against them in occupied rooms, health effects and safer options.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: D, readMin: 11, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'An ozone generator — often sold as an “ozone machine” — produces ozone gas on purpose, using high-voltage corona discharge or ultraviolet lamps. Some are marketed as air purifiers or odor eliminators for homes, cars and offices. The US EPA and the California Air Resources Board advise against using them in occupied spaces: ozone is a lung irritant, and at concentrations that do not harm people it does little to clean indoor air. This guide explains how ozone machines work, what ozone does to people and materials, when professionals use high-concentration “shock” treatments in empty buildings, and what works better for odors, smoke and mold.',
     blocks: [
       { type: 'callout', tone: 'safety', title: 'Do not run in occupied spaces', text: 'People and pets should not be present while an ozone generator runs. Ozone irritates airways and can worsen asthma; children, older adults, people who exercise or work outdoors and people with lung disease are most sensitive.' },
@@ -392,6 +392,6 @@ export const EXP3: Record<string, Article> = {
       { q: 'Is “activated oxygen” the same as ozone?', a: 'Yes. Terms such as activated oxygen, trivalent oxygen and energized oxygen refer to ozone.' },
     ],
     references: ['US EPA, Ozone Generators that are Sold as Air Cleaners', 'US EPA, Guide to Air Cleaners in the Home (2018)', 'US EPA, Health Effects of Ozone Pollution and NAAQS for ozone', 'California Air Resources Board, Hazardous Ozone-Generating Air Purifiers and air cleaner regulation (17 CCR 94800)', 'OSHA 29 CFR 1910.1000 Table Z-1 and NIOSH Pocket Guide: Ozone', '21 CFR 801.415 (FDA ozone limit for medical devices)'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/indoor-air-quality/air-purifiers/personal-air-purifier', label: 'Personal Air Purifiers' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/smog', label: 'Smog and Ground-Level Ozone' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/indoor-air-quality/air-purifiers/personal-air-purifier', label: 'Personal Air Purifiers' }],
   },
 };

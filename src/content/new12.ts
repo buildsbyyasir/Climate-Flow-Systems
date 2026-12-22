@@ -128,7 +128,7 @@ export const NEW12: Record<string, Article> = {
     seoTitle: 'What Is an AC Condenser? How It Works, Parts and Problems',
     title: 'The Air Conditioner Condenser: How the Outdoor Unit Rejects Heat, Its Parts, Subcooling, Efficiency, Placement and Common Problems',
     description: 'How an AC condenser works: desuperheating, condensing and subcooling, compressor and fan, coil types, placement and clearance, efficiency and common faults.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'In a split air conditioner, the outdoor unit is usually called the condenser or condensing unit. It contains the compressor, the condenser coil and a large fan. Its job is to take the heat the indoor coil absorbed from the house — plus the energy added by the compressor — and release it to the outdoor air. How well it does that affects capacity, efficiency and compressor life. This guide explains what happens to the refrigerant inside the condenser, the main components, coil types, how condensing temperature and subcooling are used in diagnosis, placement and clearances, and the most common problems.',
     keyPoints: [
       'The condenser rejects heat absorbed indoors plus compressor energy to the outdoor air.',
@@ -235,7 +235,7 @@ export const NEW12: Record<string, Article> = {
       { q: 'Should I clean my AC condenser?', a: 'Yes; gently rinse the coil with power off and keep debris away.' },
     ],
     references: ['ASHRAE Handbook — Refrigeration and HVAC Systems and Equipment', 'US DOE Energy Saver, central air conditioning maintenance', 'AHRI Standard 210/240', 'Manufacturer installation and service manuals'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
   },
 
   '/climate-moisture/humidity/home-climate-control': {
@@ -457,7 +457,7 @@ export const NEW12: Record<string, Article> = {
       { q: 'Are home PM2.5 monitors accurate?', a: 'They are good for trends but can be biased by humidity and particle type.' },
     ],
     references: ['US EPA, Particulate Matter (PM) Basics', 'US EPA, Final Reconsideration of the PM NAAQS and AQI fact sheet (2024)', 'AirNow, Air Quality Index guidance', 'World Health Organization, Global Air Quality Guidelines (2021)', 'US EPA, Indoor Particulate Matter'],
-    related: [{ href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/types-of-air-pollutants', label: 'Types of Air Pollutants' }, { href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
   },
 
   '/indoor-air-quality/dust/air-purifier-for-dust': {

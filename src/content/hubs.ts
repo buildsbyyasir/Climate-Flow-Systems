@@ -218,6 +218,11 @@ export const SUB_HUBS: Record<string, HubCopy> = {
     description: 'Size bathroom exhaust fans and kitchen range hoods by CFM, fix a bath fan that is not working, choose exhaust fans and understand plumbing vent stacks.',
     intro: 'Local exhaust removes moisture and odors at the source. ASHRAE 62.2 asks for at least 50 CFM on demand from a bathroom fan and 100 CFM from a vented kitchen range hood, but delivered airflow depends on duct length, fittings and the termination cap, not the fan’s rating at zero pressure. These guides size bath fans and range hoods, fix weak or noisy fans, and explain plumbing vent stacks.',
   },
+  'hvac-equipment/refrigeration': {
+    title: 'Commercial Refrigeration: Walk-In Coolers and Freezers',
+    description: 'How walk-in coolers and freezers work, DOE insulation and efficiency rules, food-safety temperatures, refrigeration loads, defrost and inside-release safety.',
+    intro: 'Commercial refrigeration keeps food and products cold in restaurants, grocery stores and warehouses. A walk-in cooler holds product above freezing, typically at or below the 41°F cold-holding limit in the FDA Food Code, while a walk-in freezer runs near 0°F or colder. Federal rules set minimum insulation and efficiency for walk-ins under 3,000 square feet, and workplace safety rules require that people can always get out from inside. These guides cover how walk-in boxes and their refrigeration systems work, how loads are estimated, and how to keep them efficient and safe.',
+  },
   'ventilation/fans': {
     title: 'Fans: Oscillating, Tower, Window and Industrial Fans',
     description: 'How fans cool people, oscillating and tower fans, window fans for night cooling, industrial and drum fans, fan curves, FEI and safe use.',
