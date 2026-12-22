@@ -692,3 +692,22 @@ Keyword ownership moved to the new pages: "waste oil heater" (from the garage he
 | /resources/air-density | One-number answers | Formula, sea level values, computed tables by temperature and altitude, moist air density, density-corrected 1.08 factor with Denver example, gas derating, density altitude |
 
 Keyword ownership moved to the new pages: "warehouse ac" (from the garage air conditioner page). The industrial air purifier page also answers "air cleaning solution for airborne oil mist", which stays with the dust collection page.
+
+## Tier 2 section additions to existing pages — 2026-12-22
+
+Twelve Tier 2 topics whose keywords already belonged to published pages were added as sections instead of new pages, so two pages do not compete for one search:
+
+| Existing page | New or renamed section | Keywords now covered |
+|---|---|---|
+| /resources/heat-vs-temperature | Thermal energy definition; energy transfer definition with examples; types of energy | thermal energy definition, energy transfer definition, energy transferring examples |
+| /heating-cooling/space-heaters/space-heater-buying-guide | Small portable heaters (tower, desk, under-desk, low wattage); most efficient electric heater | small portable heater, tower heater, desk heater, most efficient electric heater |
+| /heating-cooling/space-heaters/heater-for-large-room | Low-cost, energy-efficient heaters for large rooms (computed cost comparison) | low cost energy efficient heaters for large rooms |
+| /resources/ideal-gas-law | Gas constant R heading; gas laws with Boyle’s law graph and computed examples | gaseous constant, value of R, Boyle’s law formula, PV/T, gas laws chemistry |
+| /resources/positive-displacement-pumps | Progressive cavity pumps; AODD pumps | progressive cavity pump, AOD/AODD pump |
+| /climate-moisture/humidity/wet-bulb-temperature | WBGT heading, computed examples, calculator note | wet bulb index, WBGT calculator, WGBT |
+| /resources/heat-exchanger-types | Plate type (planar) heat exchangers and gaskets | plate type heat exchanger, plate heat exchanger gasket |
+| /climate-moisture/humidifiers/humidifier-buying-guide | DIY home humidifier and homemade humidifier ideas (computed water amount) | diy home humidifier, homemade humidifier |
+| /hvac-equipment/coils-refrigerant/refrigeration-cycle | The cycle of a refrigerator | cycle of refrigerator |
+| /climate-moisture/humidity/ideal-indoor-humidity | Best humidity level for sleeping | best humidity level for sleeping |
+| /heating-cooling/space-heaters/portable-gas-heater | Existing power outage section now owns the outage keywords | heater for power outage, indoor heater power outage |
+| /hvac-troubleshooting/ac-problems/superheat-and-subcooling | Diagnosis chart heading for high/low combinations; overcharge FAQ | high superheat low subcooling and related combinations |

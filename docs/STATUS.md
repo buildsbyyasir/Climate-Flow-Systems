@@ -1,5 +1,11 @@
 # Work log
 
+## 2026-12-22 — Tier 2 sections added to 12 existing pages
+
+- Sections added or renamed on 11 page files (heat vs temperature, space heater buying guide, heater for large rooms, ideal gas law, positive displacement pumps, wet-bulb temperature, heat exchanger types, humidifier buying guide, refrigeration cycle, ideal indoor humidity, superheat and subcooling). Power-outage keywords assigned to the portable gas heater page, which already answers them.
+- Keyword coverage after all Tier 2 work: keywords with no page coverage fell from 661 (before Tier 1) to 558.
+- Checks: 68 tests pass, typecheck 0 errors, lint clean, 409 pages return 200, 0 broken links.
+
 ## 2026-12-22 — Batch 40: final 8 Tier 2 keyword-gap pages
 
 - New pages: commercial boilers, radiant tube heaters, personal air purifiers, warehouse cooling, industrial air purifiers, sound pressure level, tank volume, air density. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
