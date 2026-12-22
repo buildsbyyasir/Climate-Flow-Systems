@@ -117,7 +117,7 @@ export const NEW15: Record<string, Article> = {
     seoTitle: 'Corsi-Rosenthal Box: DIY Air Purifier Build, CADR and Safety',
     title: 'The Corsi-Rosenthal Box: How the DIY MERV 13 Air Cleaner Works, What Research Shows About Its CADR, How to Build One and Use It Safely',
     description: 'How the Corsi-Rosenthal box DIY air cleaner works, published CADR research, a step-by-step build, fan and filter choices, noise, safety and when to use one.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The Corsi-Rosenthal box is a do-it-yourself air cleaner made from a standard box fan and four or five MERV 13 furnace filters taped into a cube. It became widely known during the COVID-19 pandemic and wildfire smoke seasons because it delivers a lot of clean air for very little money. Research groups, including EPA and university laboratories, have measured its performance. This guide explains why the design works, what studies report about its clean air delivery rate, how to build one, which components matter, and how to use it safely and effectively.',
     keyPoints: [
       'A CR box combines a box fan with four or five MERV 13 filters; the large filter area keeps resistance low and airflow high.',
@@ -213,7 +213,7 @@ export const NEW15: Record<string, Article> = {
       { q: 'How often should I change the filters?', a: 'When visibly loaded or airflow drops; heavy smoke can load them quickly.' },
     ],
     references: ['Dal Porto et al. (2022), Characterizing the performance of a do-it-yourself box fan air filter, Aerosol Science and Technology', 'US EPA Office of Research and Development, CR Box bioaerosol testing results', 'Pistochini et al., Long-term performance of DIY box fan air filters, Environmental Science: Processes & Impacts', 'Multi-builder CR box variability study (NSF PAR)', 'US EPA, Wildfire smoke and indoor air'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/air-purifiers/cadr-room-size', label: 'CADR and Room Size' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/pollutants/pm2-5', label: 'PM2.5 Explained' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/air-purifiers/cadr-room-size', label: 'CADR and Room Size' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/pollutants/pm2-5', label: 'PM2.5 Explained' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }],
   },
 
   '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line': {

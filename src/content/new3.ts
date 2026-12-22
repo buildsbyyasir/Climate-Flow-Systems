@@ -267,7 +267,7 @@ export const NEW3: Record<string, Article> = {
     seoTitle: 'Dust Collection Systems: CFM, Duct Sizing and Design',
     title: 'Dust Collection Systems for Woodworking Shops: CFM, Duct Velocity, Static Pressure, Filtration and Safety',
     description: 'Designing a woodshop dust collection system: CFM per tool, 3,500–4,000 fpm duct velocity, duct sizing, static pressure, cyclones, fine-dust filters and fire safety.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'A dust collection system has two jobs: capture chips and fine dust at the tool, and carry it through ducts to a collector without letting it settle or escape through the filter. Doing that well is an airflow engineering problem — the same concepts of CFM, velocity and static pressure used in HVAC. This guide explains how much air each tool needs, how fast air must move in the ducts, how to size branches and mains, how to estimate static pressure, how to choose between single-stage and cyclone collectors, and the fire and health issues every shop should plan for.',
     keyPoints: [
       'Common design guidance is about 4,000 fpm in branch ducts and 3,500 fpm in mains for woodworking dust; slower air lets dust settle in the ducts.',
@@ -382,7 +382,7 @@ export const NEW3: Record<string, Article> = {
       { q: 'Is wood dust dangerous?', a: 'Yes. IARC classifies it as carcinogenic to humans, and it is combustible. Capture fine dust and wear respiratory protection.' },
     ],
     references: ['Rockler, How dust collection systems work', 'Spiral Manufacturing and Air Handling Systems duct design guidance', 'NFPA 664, Standard for the Prevention of Fires and Explosions in Wood Processing and Woodworking Facilities', 'OSHA Woodworking eTool, fire and explosion hazards', 'IARC Monographs, Volume 62 (wood dust); NIOSH Pocket Guide, wood dust'],
-    related: [{ href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/indoor-air-quality/air-purifiers/industrial-air-purifier', label: 'Industrial Air Purifiers' }],
+    related: [{ href: '/ventilation/fans/industrial-fans', label: 'Industrial Fans' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/indoor-air-quality/air-purifiers/industrial-air-purifier', label: 'Industrial Air Purifiers' }],
   },
 
   '/hvac-troubleshooting/maintenance/ac-maintenance': {

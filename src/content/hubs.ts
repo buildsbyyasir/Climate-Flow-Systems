@@ -109,6 +109,11 @@ export const SUB_HUBS: Record<string, HubCopy> = {
     intro: 'Furnaces run a fixed safety sequence: call for heat, inducer, pressure switch, ignition, flame proof, blower. Finding where the sequence stops, usually from the control board’s LED code, narrows most no-heat problems to one part. These guides follow that sequence for gas furnaces, explain aux and emergency heat and reversing-valve faults on heat pumps, and cover boiler pressure and circulation problems and the signs of a cracked heat exchanger.',
   },
   // IAQ
+  'indoor-air-quality/outdoor-air': {
+    title: 'Outdoor Air Quality: AQI, Smoke, Ozone and Smog',
+    description: 'How the Air Quality Index works, the 2024 PM2.5 breakpoints, why air quality gets bad, wildfire smoke and ozone, and protecting indoor air.',
+    intro: 'Outdoor pollution sets the starting point for indoor air. EPA’s Air Quality Index converts ozone, fine and coarse particles, carbon monoxide, sulfur dioxide and nitrogen dioxide to one 0–500 scale, and since May 2024 PM2.5 counts as Good only up to 9.0 µg/m³. These guides explain how the index is calculated, what causes bad air days such as wildfire smoke, summer ozone and winter inversions, and how to keep indoor air clean when outdoor air is not.',
+  },
   'indoor-air-quality/pollutants': {
     title: 'Indoor Air Pollutants: PM2.5, VOCs, Mold & Testing',
     description: 'What indoor air quality means, PM2.5, VOCs and formaldehyde, mold in the house, how to test indoor air and which monitor readings matter.',
@@ -212,6 +217,11 @@ export const SUB_HUBS: Record<string, HubCopy> = {
     title: 'Exhaust Fans: Bathroom Fans, Range Hoods & Vent Stacks',
     description: 'Size bathroom exhaust fans and kitchen range hoods by CFM, fix a bath fan that is not working, choose exhaust fans and understand plumbing vent stacks.',
     intro: 'Local exhaust removes moisture and odors at the source. ASHRAE 62.2 asks for at least 50 CFM on demand from a bathroom fan and 100 CFM from a vented kitchen range hood, but delivered airflow depends on duct length, fittings and the termination cap, not the fan’s rating at zero pressure. These guides size bath fans and range hoods, fix weak or noisy fans, and explain plumbing vent stacks.',
+  },
+  'ventilation/fans': {
+    title: 'Fans: Oscillating, Tower, Window and Industrial Fans',
+    description: 'How fans cool people, oscillating and tower fans, window fans for night cooling, industrial and drum fans, fan curves, FEI and safe use.',
+    intro: 'Fans cool people, not rooms: moving air speeds up heat loss from the skin, and research behind ASHRAE Standard 55 shows about 1 m/s of air movement can offset several degrees of air temperature. DOE says a ceiling fan lets you raise the thermostat about 4°F with no loss of comfort. Window fans do something different, exchanging indoor air for cooler night air. These guides cover portable, window and industrial fans, how to read airflow and power ratings, fan curves and efficiency, guarding rules and when heat is too high for fans to help.',
   },
   'ventilation/erv-hrv': {
     title: 'ERV & HRV: Energy and Heat Recovery Ventilators',

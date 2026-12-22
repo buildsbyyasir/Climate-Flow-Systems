@@ -108,7 +108,7 @@ export const EXP1: Record<string, Article> = {
     seoTitle: 'AC Not Working? AC Repair Diagnostic Checklist',
     title: 'AC Not Working? A Step-by-Step AC Repair Diagnostic Guide',
     description: 'Diagnose an air conditioner that won’t turn on, runs but won’t cool, freezes up or leaks water. Safe homeowner checks, technician tests, causes and repair options.',
-    badge: 'Troubleshooting Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Troubleshooting Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'When an air conditioner stops cooling, the fault almost always falls into one of four groups: nothing runs, the system runs but does not cool, the indoor coil freezes, or water leaks near the indoor unit. Working through the checks in the right order saves money — many calls turn out to be a tripped breaker, a clogged filter or a thermostat setting — and when the problem does need a technician, knowing what you observed shortens the repair. This guide covers the safe homeowner checks first, then explains the electrical, airflow and refrigerant faults a technician diagnoses, and what each repair involves.',
     blocks: [
       { type: 'callout', tone: 'safety', title: 'Before you open anything', text: 'Turn the system off at the thermostat, then switch off power at the outdoor disconnect and the indoor unit’s service switch. The run capacitor in the outdoor unit can hold a dangerous charge even with power off. Refrigerant work requires EPA Section 608 certification, and electrical repairs should be done by a qualified technician.' },
@@ -191,7 +191,7 @@ export const EXP1: Record<string, Article> = {
       { q: 'How long should an AC run per cycle?', a: 'On hot days a correctly sized system may run for long periods or continuously. Very short cycles of a few minutes suggest oversizing or a fault.' },
     ],
     references: ['ACCA Standard 4 (Maintenance of Residential HVAC Systems)', 'ACCA Manual S, airflow per ton guidance', 'US EPA, Section 608 regulations and R-22 phaseout (40 CFR Part 82)', 'Equipment manufacturers’ service and charging instructions', 'NFPA 70, National Electrical Code — disconnecting means for air-conditioning equipment'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }],
+    related: [{ href: '/heating-cooling/sizing-costs/ac-rental', label: 'Portable AC and Spot Cooler Rental' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }],
   },
 
   '/heating-cooling/hvac-basics/what-is-hvac': {

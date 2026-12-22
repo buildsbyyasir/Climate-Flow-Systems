@@ -8,7 +8,7 @@ export const NEW6: Record<string, Article> = {
     seoTitle: 'Commercial HVAC Systems: RTUs, VRF, Chillers and Codes',
     title: 'Commercial HVAC Explained: Rooftop Units, Split Systems, VRF, Chillers, Ventilation Rules and the Refrigerant Transition',
     description: 'How commercial HVAC differs from residential: rooftop units, VRF and chillers, ASHRAE 62.1 ventilation, energy codes, the A2L refrigerant shift and maintenance.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Commercial buildings — offices, shops, restaurants, schools, warehouses and clinics — use the same physics as homes but different equipment, codes and priorities. Loads are driven more by people, lighting and equipment than by the building shell; ventilation is required by code for every occupied space; and systems are larger, often zoned, controlled by building automation and maintained on contract. This guide explains the main commercial system types, how ventilation and energy codes shape them, the refrigerant transition now under way, and what owners and managers should know about efficiency, maintenance and replacement.',
     keyPoints: [
       'Common commercial systems are packaged rooftop units (RTUs), split systems, VRF, and chilled-water plants with air handlers.',
@@ -110,14 +110,14 @@ export const NEW6: Record<string, Article> = {
       { q: 'How often should commercial HVAC be serviced?', a: 'Usually quarterly or seasonally under a planned maintenance agreement.' },
     ],
     references: ['ASHRAE Standard 62.1, Ventilation and Acceptable Indoor Air Quality', 'ASHRAE Standard 90.1, Energy Standard for Sites and Buildings', 'US EPA, Technology Transitions regulatory actions (2023–2026)', 'ASHRAE Handbook — HVAC Systems and Equipment', 'International Mechanical Code'],
-    related: [{ href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/furnaces/waste-oil-heater', label: 'Waste Oil Heaters' }, { href: '/heating-cooling/boilers-radiant/commercial-boiler', label: 'Commercial Boilers' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
+    related: [{ href: '/hvac-equipment/controls/building-automation-system', label: 'Building Automation Systems' }, { href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/furnaces/waste-oil-heater', label: 'Waste Oil Heaters' }, { href: '/heating-cooling/boilers-radiant/commercial-boiler', label: 'Commercial Boilers' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
   },
 
   '/ventilation/attic-whole-house/whole-house-fan': {
     seoTitle: 'Whole-House Fans: How They Work, Sizing, Venting & Safety',
     title: 'Whole-House Fans: How They Cool a Home, Sizing in CFM, Attic Vent Area, Installation, Safety and Savings',
     description: 'How whole-house fans cool homes with night air: sizing at 2–3 cfm per square foot, attic vent area, window openings, installation and backdraft safety.',
-    badge: 'Installation Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Installation Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A whole-house fan pulls cool outdoor air in through open windows and pushes warm indoor air up into the attic and out through the attic vents. In climates with cool evenings and nights — much of the western US and many other regions in spring and fall — it can cool a house and its furnishings quickly for a fraction of the electricity an air conditioner uses. This guide explains how whole-house fans work, how to size the fan, the attic vent area and window openings, installation and air-sealing details, combustion-safety concerns, and when a whole-house fan is and is not a good idea.',
     keyPoints: [
       'A whole-house fan works only when outdoor air is cooler (and not much more humid) than indoor air — typically evenings and nights.',
@@ -226,7 +226,7 @@ export const NEW6: Record<string, Article> = {
       { q: 'Do whole-house fans lose heat in winter?', a: 'They can unless the opening has an insulated, sealed damper or cover.' },
     ],
     references: ['US DOE / Building America, Whole-House Fans (Building America Solution Center, PNNL)', 'US DOE Energy Efficiency and Renewable Energy, whole-house ventilation fact sheet', 'NREL, whole-house fan field and modeling studies', 'Manufacturer installation manuals', 'Local building and mechanical codes'],
-    related: [{ href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }],
+    related: [{ href: '/ventilation/fans/window-fan', label: 'Window Fans' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }],
   },
 
   '/ventilation/erv-hrv/energy-recovery-ventilator': {

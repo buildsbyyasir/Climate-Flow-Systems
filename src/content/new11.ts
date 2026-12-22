@@ -110,7 +110,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'What Is a VAV Box? Types, Controls, Reheat and Sizing',
     title: 'VAV Boxes Explained: How Variable Air Volume Terminals Work, Types, Reheat, Minimum Airflow, Controls and Common Problems',
     description: 'What a VAV box is and how it works: pressure-independent control, reheat and fan-powered types, minimum airflow, cfm sizing formulas, controls and common faults.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Variable air volume (VAV) systems are the most common way to heat and cool multi-zone commercial buildings. A central air handler supplies cool air, typically around 55°F, to a network of ducts, and each zone has a VAV box — a terminal unit with a damper and an airflow sensor — that varies how much of that air enters the zone to hold the room temperature. Many boxes also include reheat coils or fans. This guide explains how VAV boxes work, the main types, how airflow is calculated and controlled, why minimum airflow settings matter for ventilation and energy, and the faults technicians find most often.',
     keyPoints: [
       'A VAV box varies the volume of constant-temperature supply air to each zone to match its cooling load.',
@@ -199,7 +199,7 @@ export const NEW11: Record<string, Article> = {
       { q: 'What is a fan-powered VAV box?', a: 'A VAV box with a fan that mixes plenum air with primary air, in series (constant fan) or parallel (fan in heating).' },
     ],
     references: ['ASHRAE Handbook — HVAC Systems and Equipment, air distribution and terminal units', 'ASHRAE Guideline 36, High-Performance Sequences of Operation for HVAC Systems', 'ASHRAE Standards 62.1 and 90.1', 'AHRI Standard 880, performance rating of air terminals', 'Manufacturer VAV terminal catalogs'],
-    related: [{ href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
+    related: [{ href: '/hvac-equipment/controls/building-automation-system', label: 'Building Automation Systems' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
   },
 
   '/airflow-ducts/duct-care/mold-in-air-ducts': {
@@ -316,7 +316,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'Whole-House Ventilation: Exhaust, Supply, Balanced and ERV',
     title: 'Whole-House Mechanical Ventilation: Why Tight Homes Need It, How Much Air, and Exhaust, Supply, Balanced and ERV/HRV Strategies Compared',
     description: 'Whole-house ventilation explained: why tight homes need it, ASHRAE 62.2 rates, exhaust, supply, balanced and ERV/HRV strategies, controls and climate fit.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Modern homes are built tightly to save energy, and tight homes need a planned supply of fresh air. Whole-house mechanical ventilation replaces stale indoor air — carrying moisture, odors, CO2 and chemicals from furnishings — with outdoor air at a controlled rate, rather than relying on random leaks. Codes now require it in many new homes. This guide explains why it is needed, how much ventilation ASHRAE 62.2 calls for, the four main strategies (exhaust-only, supply-only, balanced, and balanced with energy recovery), how each behaves in different climates, controls, and costs.',
     keyPoints: [
       'Tight homes need mechanical ventilation to control moisture, CO2, odors and indoor chemicals.',
@@ -411,7 +411,7 @@ export const NEW11: Record<string, Article> = {
       { q: 'Should ventilation run all the time?', a: 'Continuous low-rate operation is common; intermittent higher-rate operation is allowed if the average meets the requirement.' },
     ],
     references: ['ASHRAE Standard 62.2, Ventilation and Acceptable Indoor Air Quality in Residential Buildings', 'International Residential Code, mechanical ventilation requirements', 'US DOE Energy Saver, Whole-house ventilation', 'Building America Solution Center, ventilation guides', 'Home Ventilating Institute certified ratings'],
-    related: [{ href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
+    related: [{ href: '/ventilation/fans/window-fan', label: 'Window Fans' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
   },
 
   '/airflow-ducts/air-distribution/inline-duct-fans': {

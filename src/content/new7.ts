@@ -438,7 +438,7 @@ export const NEW7: Record<string, Article> = {
     seoTitle: 'Air Purifiers for Smoke: Wildfire, Cigarette & Cooking',
     title: 'Air Purifiers for Smoke: Sizing for Wildfire, Tobacco and Cooking Smoke, HEPA vs Carbon, DIY Box-Fan Filters and HVAC Settings',
     description: 'Choosing an air purifier for smoke: smoke CADR sizing, HEPA for particles, carbon for odor, EPA’s DIY box-fan filter, HVAC MERV 13, and purifier limits.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Smoke — from wildfires, tobacco, cooking or wood stoves — is mostly very fine particles plus gases. Fine particles are the main health concern, and they are exactly what a good HEPA purifier removes. The gases and odors need activated carbon, and some components cannot be filtered effectively at all. This guide explains how to size a purifier for smoke using the smoke CADR, why HEPA and carbon do different jobs, how to set up a clean room during wildfire events, how EPA-tested DIY box-fan filters compare, how to use your HVAC system, and the limits of any purifier when someone smokes indoors.',
     keyPoints: [
       'Choose a purifier by its smoke CADR: EPA suggests a smoke CADR of at least two-thirds of the room’s floor area in square feet.',
@@ -535,6 +535,6 @@ export const NEW7: Record<string, Article> = {
       { q: 'Are ozone generators good for smoke odor?', a: 'No; ozone irritates the lungs and can react to form other pollutants.' },
     ],
     references: ['US EPA, Indoor Air Filtration and Wildfires', 'US EPA, Research on DIY Air Cleaners to Reduce Wildfire Smoke Indoors', 'US EPA, Guide to Air Cleaners in the Home', 'California Air Resources Board, certified air cleaning devices', 'AHAM Verifide CADR directory'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/indoor-air-quality/air-filters/activated-carbon-filter', label: 'Activated Carbon Filters' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-purifiers/whole-house-air-purifier', label: 'Whole-House Air Purifiers' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-odors', label: 'Air Purifiers for Odors' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/indoor-air-quality/air-filters/activated-carbon-filter', label: 'Activated Carbon Filters' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-purifiers/whole-house-air-purifier', label: 'Whole-House Air Purifiers' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-odors', label: 'Air Purifiers for Odors' }],
   },
 };

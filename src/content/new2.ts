@@ -267,7 +267,7 @@ export const NEW2: Record<string, Article> = {
     seoTitle: 'Portable Air Conditioners: Sizing, SACC, Single vs Dual Hose',
     title: 'Portable Air Conditioners: How They Work, Single vs Dual Hose, SACC Ratings, Sizing and When to Choose Something Else',
     description: 'How portable air conditioners work: single vs dual hose, what SACC ratings mean, sizing, window kits, condensate, running costs and better alternatives.',
-    badge: 'Buying Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Buying Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A portable air conditioner is a complete air conditioner on wheels: compressor, two coils, fans and controls in one cabinet, with a hose that carries heat out through a window. It is the easiest cooling to set up where a window unit is not allowed or practical. It is also the least efficient common way to cool a room, especially in single-hose designs. This guide explains why, what the capacity numbers on the box really mean, how to size and install one, and when a window unit or mini-split is a better buy.',
     keyPoints: [
       'A portable AC must exhaust its heat outdoors through a hose; units without a hose are evaporative coolers or fans, not air conditioners.',
@@ -400,7 +400,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'How much electricity does a portable AC use?', a: 'Roughly SACC divided by CEER; an 8,000 Btu/h unit with CEER 8 draws about 1,000 W.' },
     ],
     references: ['10 CFR Part 430, Subpart B, Appendix CC — uniform test method for portable air conditioners', 'US DOE, portable air conditioner test procedure final rules (2016, 2023)', 'ANSI/AHAM PAC-1, portable air conditioner performance standard', 'Midea, Energy Rating Information on SACC', 'ASHRAE Handbook — Fundamentals, infiltration'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
+    related: [{ href: '/heating-cooling/sizing-costs/ac-rental', label: 'Portable AC and Spot Cooler Rental' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
   },
 
   '/heating-cooling/sizing-costs/heat-pump-cost': {

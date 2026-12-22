@@ -8,7 +8,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Diffusers, Registers and Grilles: Types, Sizing and Noise',
     title: 'Diffusers, Registers and Grilles: Types, How They Distribute Air, Throw and Face Velocity, Sizing for Quiet Operation and Return Grilles',
     description: 'Diffusers, registers and grilles explained: ceiling, linear slot and floor types, throw, face velocity, free area, noise (NC), return and transfer grilles, sizing.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The devices at the ends of the ductwork decide how air actually enters and leaves each room. A well-chosen diffuser spreads conditioned air across the ceiling without drafts or noise; a poorly chosen one can blow cold air on people, leave dead spots or whistle. Return grilles have their own rules: too small and they roar and starve the system of air. This guide explains the difference between diffusers, registers and grilles, the main types, the engineering terms used to select them — throw, face velocity, free area, pressure drop and noise criteria — and how to size supply and return devices for quiet, comfortable airflow.',
     keyPoints: [
       'Diffusers spread supply air in several directions; registers are grilles with a damper; grilles have no damper and often serve returns.',
@@ -102,7 +102,7 @@ export const NEW14: Record<string, Article> = {
       { q: 'Do rooms need a return?', a: 'They need a return path; dedicated returns, jumper ducts, transfer grilles or door undercuts provide it.' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, Space Air Diffusion', 'ACCA Manual T, Air Distribution Basics', 'ACCA Manual D, Residential Duct Systems', 'Manufacturer diffuser and grille performance data'],
-    related: [{ href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
+    related: [{ href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
   },
 
   '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner': {

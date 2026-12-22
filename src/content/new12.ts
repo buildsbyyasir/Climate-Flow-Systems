@@ -356,7 +356,7 @@ export const NEW12: Record<string, Article> = {
     seoTitle: 'What Is PM2.5? Particulate Matter Sources, AQI and Health',
     title: 'PM2.5 and Particulate Matter Explained: What It Is, Sources Indoors and Out, Health Effects, the AQI and How to Reduce Exposure at Home',
     description: 'What PM2.5 is: particle sizes, indoor and outdoor sources, health effects, EPA’s 9.0 µg/m³ standard, 2024 AQI breakpoints, monitors and cutting exposure indoors.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Particulate matter (PM) is the mixture of tiny solid particles and liquid droplets in the air. PM2.5 refers to particles 2.5 micrometers in diameter or smaller — about thirty times smaller than the width of a human hair. These fine particles come from combustion, smoke, cooking and chemical reactions in the atmosphere, and they can travel deep into the lungs. This guide explains what PM2.5 is, where it comes from indoors and outdoors, what is known about health effects, how the US standards and Air Quality Index (AQI) work after the 2024 update, how monitors measure it, and practical ways to reduce exposure at home.',
     keyPoints: [
       'PM2.5 are particles 2.5 µm or smaller; PM10 includes particles up to 10 µm.',
@@ -457,7 +457,7 @@ export const NEW12: Record<string, Article> = {
       { q: 'Are home PM2.5 monitors accurate?', a: 'They are good for trends but can be biased by humidity and particle type.' },
     ],
     references: ['US EPA, Particulate Matter (PM) Basics', 'US EPA, Final Reconsideration of the PM NAAQS and AQI fact sheet (2024)', 'AirNow, Air Quality Index guidance', 'World Health Organization, Global Air Quality Guidelines (2021)', 'US EPA, Indoor Particulate Matter'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-smoke', label: 'Air Purifiers for Smoke' }, { href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
   },
 
   '/indoor-air-quality/dust/air-purifier-for-dust': {

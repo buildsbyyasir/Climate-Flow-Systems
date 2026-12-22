@@ -216,7 +216,7 @@ export const RES1: Record<string, Article> = {
     seoTitle: 'Refrigerant PT Chart: R-410A, R-454B and R-32 Pressures',
     title: 'Refrigerant Pressure-Temperature (PT) Chart for R-410A, R-454B and R-32: Saturation Pressures, Bubble and Dew Points, and How to Use Them',
     description: 'Computed PT chart for R-410A, R-454B (bubble and dew) and R-32 from −20°F to 130°F, with how to read it, glide, superheat and subcooling, and safety notes.',
-    badge: 'Reference Chart', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Reference Chart', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'A pressure-temperature (PT) chart lists the saturation pressure of a refrigerant at each temperature. Technicians use it to convert gauge pressures into saturation temperatures, then compare them with line temperatures to find superheat and subcooling. This chart covers R-410A, the R-454B blend replacing it in many new systems, and R-32. Values were computed on this page with the CoolProp property library and checked against published manufacturer charts. The guide explains bubble and dew points, why blends have glide, and how to use the chart safely.',
     keyPoints: ['Saturation pressure depends only on temperature for a pure refrigerant or near-azeotrope in a two-phase state.', 'R-454B is a zeotropic blend with glide: use dew point for superheat and bubble point for subcooling.', 'R-410A’s glide is tiny (well under 1 psi), so one column serves most field work.', 'Gauge readings (psig) must be converted to saturation temperatures before calculating superheat or subcooling.', 'Published charts from different sources can differ by a few psi; always follow the equipment manufacturer’s data.'],
     blocks: [
@@ -270,7 +270,7 @@ export const RES1: Record<string, Article> = {
       { q: 'Why do PT charts from different sources differ?', a: 'They use different property data; differences of a few psi are common.' },
     ],
     references: ['CoolProp 8.1 thermophysical property library (computed values)', 'Chemours Opteon XL41 (R-454B) technical data', 'Honeywell Solstice N41 (R-454B) pressure-temperature data', 'ASHRAE Standard 34, Designation and Safety Classification of Refrigerants', 'US EPA Section 608 Technician Certification'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/superheat-and-subcooling', label: 'Superheat and Subcooling' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'Refrigerant Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valve' }, { href: '/hvac-troubleshooting/maintenance/hvac-diagnostic-tools', label: 'HVAC Diagnostic Tools' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/r134a-refrigerant', label: 'R-134a Refrigerant' }, { href: '/hvac-troubleshooting/ac-problems/superheat-and-subcooling', label: 'Superheat and Subcooling' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'Refrigerant Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valve' }, { href: '/hvac-troubleshooting/maintenance/hvac-diagnostic-tools', label: 'HVAC Diagnostic Tools' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }],
   },
   '/resources/properties-of-air': {
     seoTitle: 'Properties of Air Table: Density, Cp, Viscosity, Conductivity',

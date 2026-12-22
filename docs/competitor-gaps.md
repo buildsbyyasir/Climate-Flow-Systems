@@ -711,3 +711,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /climate-moisture/humidity/ideal-indoor-humidity | Best humidity level for sleeping | best humidity level for sleeping |
 | /heating-cooling/space-heaters/portable-gas-heater | Existing power outage section now owns the outage keywords | heater for power outage, indoor heater power outage |
 | /hvac-troubleshooting/ac-problems/superheat-and-subcooling | Diagnosis chart heading for high/low combinations; overcharge FAQ | high superheat low subcooling and related combinations |
+
+## Batch 41 — December 2026 keyword plan, batch 1
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /airflow-ducts/air-distribution/vent-covers | Retail pages promise savings from magnetic covers; added LBNL evidence, static-pressure and blower-motor effects, free-area sizing table, safe uses | vent covers, magnetic vent covers, floor vent covers, heat register covers |
+| /ventilation/fans/oscillating-fan | Roundups list products only; added cooling-effect research, running-cost math, placement by distance, heat-wave limit | oscillating fan, pedestal fan, standing fan |
+| /ventilation/fans/tower-fan | Added crossflow physics, airflow-per-watt comparison, decibel interpretation, rotor cleaning steps | tower fan, bladeless tower fan, quiet tower fan |
+| /ventilation/fans/window-fan | Added night-flushing method, ACH sizing table, sensible-heat cooling estimate, stack-effect placement, backdraft and smoke cautions | window fan, window exhaust fan, vertical window fan |
+| /ventilation/fans/industrial-fans | Added fan/system curves, fan laws chart, FEI and code status, heat-removal sizing, OSHA guarding and maintenance table | industrial fan, commercial fans, shop fans |
+| /hvac-equipment/coils-refrigerant/r134a-refrigerant | Added computed PT chart, comparison with R-12 and R-1234yf, current EPA sector limits and small-can rules, diagnostics | r134a refrigerant, r-134a, 134a |
+| /hvac-equipment/controls/building-automation-system | Added architecture levels, points table, protocol comparison, Guideline 36 sequences, PNNL savings data, cybersecurity | building automation system, BMS, BACnet |
+| /heating-cooling/sizing-costs/ac-rental | Added heat-load sizing with IT examples, power/venting/condensate checks, labeled 2026 cost ranges, rent-vs-buy | portable air conditioner rental, spot cooler rental, ac rental |
+| /heating-cooling/air-conditioners/portable-swamp-cooler | Added computed outlet temperature and RH by humidity, water use per 1,000 CFM, DOE opening rule, two-stage cooling | swamp cooler portable, portable evaporative cooler |
+| /indoor-air-quality/outdoor-air/air-quality-index | Added full 2024 breakpoint table, before/after PM2.5 table, worked AQI calculations, NowCast and forecasts, indoor protection | why is air quality bad today, air now, AQI |

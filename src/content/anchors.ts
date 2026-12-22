@@ -377,4 +377,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/resources/sound-pressure-level': ['sound pressure level', 'sones', 'decibels'],
   '/resources/tank-volume': ['tank volume', 'volume of a tank', 'dipstick chart'],
   '/resources/air-density': ['air density at sea level', 'standard air density', 'moist air density', 'standard air'],
+  // Batch 41
+  '/airflow-ducts/air-distribution/vent-covers': ['vent covers', 'vent cover', 'magnetic vent covers', 'closing registers'],
+  '/ventilation/fans/oscillating-fan': ['oscillating fan', 'oscillating fans', 'pedestal fan', 'pedestal fans'],
+  '/ventilation/fans/tower-fan': ['tower fan', 'tower fans', 'crossflow fan'],
+  '/ventilation/fans/window-fan': ['window fan', 'window fans', 'night flushing'],
+  '/ventilation/fans/industrial-fans': ['industrial fan', 'industrial fans', 'drum fan', 'fan energy index'],
+  '/hvac-equipment/coils-refrigerant/r134a-refrigerant': ['R-134a', 'HFC-134a', 'R134a'],
+  '/hvac-equipment/controls/building-automation-system': ['building automation system', 'building automation', 'building management system', 'BACnet'],
+  '/heating-cooling/sizing-costs/ac-rental': ['spot cooler', 'spot coolers', 'AC rental', 'portable AC rental'],
+  '/heating-cooling/air-conditioners/portable-swamp-cooler': ['portable swamp cooler', 'portable evaporative cooler', 'evaporative air cooler'],
+  '/indoor-air-quality/outdoor-air/air-quality-index': ['Air Quality Index', 'AQI'],
 };

@@ -209,14 +209,14 @@ export const NEW19: Record<string, Article> = {
       { q: 'What is R-600a refrigerant used for?', a: 'Mainly household refrigerators and freezers, which hold a small factory-sealed charge of 150 grams or less per circuit under UL 60335-2-24.' },
     ],
     references: ['US EPA, Technology Transitions rules and fact sheets (2023–2026)', 'Federal Register, 88 FR 2023-28500 interim final rule', 'US EPA, Technology Transitions Reconsideration Final Rule (May 2026)', 'ASHRAE Standard 34, Designation and Safety Classification of Refrigerants', 'UL 60335-2-40'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/r600a-refrigerant', label: 'R-600a Refrigerant' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/r134a-refrigerant', label: 'R-134a Refrigerant' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/r600a-refrigerant', label: 'R-600a Refrigerant' }],
   },
 
   '/airflow-ducts/static-pressure/air-balancing': {
     seoTitle: 'HVAC Air Balancing: How It Works, Steps, Tools and Costs',
     title: 'HVAC Air Balancing: Measuring and Adjusting Room Airflow, Dampers, Tools, Step-by-Step Process, TAB Certification and When You Need It',
     description: 'How HVAC air balancing works: design airflow by room, measuring with flow hoods, adjusting dampers, static pressure, return paths, TAB standards and when to do it.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Air balancing is the process of measuring how much air each room actually receives from the HVAC system and adjusting it to match what each room needs. Unbalanced systems cause the familiar complaints: hot upstairs bedrooms, cold rooms over garages, drafty registers and whistling returns. In commercial buildings, test-and-balance (TAB) is a formal part of commissioning. In homes, balancing is often skipped but can be one of the most cost-effective comfort fixes. This guide explains design airflow, the tools and steps used to balance a system, the role of static pressure and return paths, and when balancing helps or when the ducts need redesign.',
     keyPoints: [
       'Each room needs airflow in proportion to its heating and cooling load, from a Manual J/Manual D design.',
@@ -329,14 +329,14 @@ export const NEW19: Record<string, Article> = {
       { q: 'How much does air balancing cost?', a: 'Usually a few hours of skilled labor; costs vary by region and system size.' },
     ],
     references: ['ACCA Manual D, Residential Duct Systems', 'ACCA Standard 5, HVAC Quality Installation Specification', 'NEBB Procedural Standards for TAB', 'AABC National Standards for Total System Balance', 'ASHRAE Handbook — HVAC Applications, Testing, Adjusting and Balancing'],
-    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
+    related: [{ href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
   },
 
   '/heating-cooling/air-conditioners/evaporative-cooler': {
     seoTitle: 'Evaporative Swamp Coolers: How They Work, Costs and Climate',
     title: 'Evaporative Coolers (Swamp Coolers): How Direct and Indirect Evaporative Cooling Works, Climate Limits, Energy and Water Use, Sizing and Maintenance',
     description: 'How evaporative (swamp) coolers work, where they suit, cooling effectiveness math, energy vs central AC per DOE, water use, sizing, maintenance and limits.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Evaporative coolers, often called swamp coolers, cool air by evaporating water into it. In hot, dry climates they can provide comfortable cooling for a fraction of the electricity an air conditioner uses, and they bring in a steady stream of fresh outdoor air. In humid climates they work poorly and add unwanted moisture. This guide explains how direct and indirect evaporative cooling work, how to estimate the supply air temperature, energy and water use compared with central air conditioning, where they fit, how to size them and how to maintain them.',
     keyPoints: [
       'DOE says evaporative coolers cost about half as much to install as central AC and use about one-quarter as much energy.',
@@ -442,7 +442,7 @@ export const NEW19: Record<string, Article> = {
       { q: 'What is an indirect evaporative cooler?', a: 'One that cools air through a heat exchanger without adding moisture.' },
     ],
     references: ['US DOE Energy Saver, Evaporative Coolers', 'PNNL Building America Solution Center, Evaporative cooling systems', 'HUD, Install swamp coolers (H11)', 'NREL, Evaporative cooling technology fact sheet', 'ASHRAE Handbook — HVAC Systems and Equipment, Evaporative Air Cooling'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
+    related: [{ href: '/heating-cooling/air-conditioners/portable-swamp-cooler', label: 'Portable Swamp Coolers' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
   },
 
   '/ventilation/fundamentals/makeup-air': {

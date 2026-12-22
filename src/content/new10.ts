@@ -323,7 +323,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'What Is Indoor Air Quality? Pollutants, Causes and Fixes',
     title: 'What Is Indoor Air Quality? The Main Pollutants, What Affects Them, How to Assess Your Home and the Three Strategies That Improve It',
     description: 'Indoor air quality explained: main pollutants, why indoor air can be worse than outdoor, ventilation and humidity, simple home checks and three ways to improve it.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Indoor air quality (IAQ) describes how clean and healthy the air inside buildings is, and how comfortable it feels. Because people spend most of their time indoors — at home, at work, at school — the air inside often matters more to their health than the air outside. Indoor air can contain particles from cooking and smoke, gases from combustion and household products, radon from the ground, moisture-driven mold, allergens from pets and dust mites, and high carbon dioxide from people in poorly ventilated rooms. This guide explains the main pollutants, what drives indoor levels, how to assess your home, and the three strategies — source control, ventilation and air cleaning — that improve it.',
     keyPoints: [
       'Indoor air quality covers pollutants, humidity, temperature and ventilation inside buildings.',
@@ -422,7 +422,7 @@ export const NEW10: Record<string, Article> = {
       { q: 'Do air purifiers improve indoor air quality?', a: 'HEPA purifiers reduce particles; they do not fix gases, radon or moisture problems on their own.' },
     ],
     references: ['US EPA, Introduction to Indoor Air Quality and The Inside Story: A Guide to Indoor Air Quality', 'US EPA, Volatile Organic Compounds’ Impact on Indoor Air Quality', 'US EPA, A Citizen’s Guide to Radon', 'ASHRAE Standards 62.1 and 62.2', 'World Health Organization, indoor air quality guidelines'],
-    related: [{ href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/pollutants/vocs', label: 'VOCs and Formaldehyde' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
+    related: [{ href: '/indoor-air-quality/outdoor-air/air-quality-index', label: 'Air Quality Index (AQI)' }, { href: '/indoor-air-quality/pollutants/indoor-air-quality-testing', label: 'Indoor Air Quality Testing' }, { href: '/indoor-air-quality/pollutants/vocs', label: 'VOCs and Formaldehyde' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
   },
 
   '/airflow-ducts/duct-care/duct-insulation': {
