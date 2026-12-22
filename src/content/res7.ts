@@ -121,7 +121,7 @@ export const RES7: Record<string, Article> = {
     seoTitle: 'Standard Temperature and Pressure (STP): Values and Uses',
     title: 'Standard Temperature and Pressure (STP): IUPAC, NIST, ISO and Industry Definitions, Molar Volume, Standard Air and SCFM',
     description: 'STP definitions compared: IUPAC 0°C and 100 kPa, NIST 20°C and 1 atm, ISO 15°C, standard air 0.075 lb/ft³, molar volumes, air density and SCFM vs ACFM.',
-    badge: 'Reference Chart', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Reference Chart', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: '“Standard temperature and pressure” sounds like a single fixed pair of numbers, but different organizations use different reference conditions, and mixing them up changes gas volumes, air densities and flow rates by several percent. This reference lists the main definitions in use, IUPAC’s current STP, the older 1 atm standard, NIST’s normal conditions, the ISO natural gas reference, U.S. EPA conditions and the fan industry’s standard air, then gives molar volumes and air densities at each, explains how altitude changes air density, and shows how to convert between standard and actual flow rates.',
     keyPoints: ['Since 1982, IUPAC defines STP as 273.15 K (0°C) and exactly 100 kPa (1 bar); before 1982 it used 101.325 kPa (1 atm).', 'NIST commonly uses 20°C (68°F) and 101.325 kPa, also called normal temperature and pressure (NTP).', 'ISO 13443 reference conditions for natural gas are 15°C and 101.325 kPa; the U.S. EPA uses 68°F and 29.92 inHg.', 'Fan manufacturers define standard air as dry air at 70°F and 29.92 inHg with a density of 0.075 lb/ft³.', 'Molar volume of an ideal gas is 22.414 L/mol at 0°C and 1 atm, 22.711 L/mol at 0°C and 1 bar, and 24.055 L/mol at 20°C and 1 atm.'],
     blocks: [
@@ -175,7 +175,7 @@ export const RES7: Record<string, Article> = {
       { q: 'What is standard pressure in psi?', a: '14.696 psia for 1 atm, or 14.504 psia for the IUPAC value of 1 bar.' },
     ],
     references: ['IUPAC, Compendium of Chemical Terminology: standard conditions for gases (1982 revision)', 'NIST reference conditions for temperature and pressure', 'ISO 13443, Natural gas — Standard reference conditions', 'U.S. EPA definition of standard conditions (68°F, 29.92 inHg)', 'AMCA / fan industry definition of standard air', 'CoolProp property library (air density computed on this page)'],
-    related: [{ href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/resources/temperature-conversion', label: 'Temperature Conversion' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],
+    related: [{ href: '/resources/atmospheric-pressure', label: 'Atmospheric Pressure' }, { href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/resources/temperature-conversion', label: 'Temperature Conversion' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],
   },
   '/resources/heat-exchanger-types': {
     seoTitle: 'Heat Exchanger Types: Shell-and-Tube, Plate, Coil and More',

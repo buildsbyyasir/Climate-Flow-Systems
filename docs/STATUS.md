@@ -61,3 +61,10 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - `src/lib/legacy-short.json` is empty; the test suite now fails any guide below the standard.
 - Competitor gap checks for every expanded guide are logged in `docs/competitor-gaps.md`.
 - Next: the 150 planned pages in `src/data/pages-*.json` (each needs research, ≥1,800 words, diagram, takeaways and a FLUX photo).
+
+## 2026-12-22 — Keyword-gap List A (15 pages, batches 30–31)
+- New pages: basement waterproofing, mini-split size chart, crawl space vapor barrier, heat tape, drain pans, radiant manifolds, atmospheric pressure, R-value chart, medical-grade air purifiers, HEPA vacuums, gas sediment traps, flooded basement cleanup, crawl space dehumidifiers, do plants purify air, pressure-enthalpy diagram.
+- Each page: 1,860+ words by the site counter, at least one diagram (process, bars or the new computed P-h SVG), key takeaways, colored callouts, FAQs, references and a FLUX photo with responsive sizes.
+- Computed data (CoolProp, IFGC Eq. 4-1, psychrometrics) is labeled as computed on every table and chart.
+- Inventory volumes and KD taken from the cleaned keyword file; overlapping keywords removed from older pages; encapsulation page refocused.
+- Not done (not authorized): domain cutover, DNS changes, ALLOW_INDEXING.

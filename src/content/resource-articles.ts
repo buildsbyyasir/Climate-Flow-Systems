@@ -11,6 +11,8 @@ import { RES9 } from './res9';
 import { RES10 } from './res10';
 import { RES11 } from './res11';
 import { RES12 } from './res12';
+import { RES13 } from './res13';
+import { RES14 } from './res14';
 
 /** Engineering Library pages written to the full article standard. They render at /resources/<slug> and replace any short RESOURCES entry with the same URL. */
-export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6, ...RES7, ...RES8, ...RES9, ...RES10, ...RES11, ...RES12 };
+export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6, ...RES7, ...RES8, ...RES9, ...RES10, ...RES11, ...RES12, ...RES13, ...RES14 };

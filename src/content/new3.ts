@@ -8,7 +8,7 @@ export const NEW3: Record<string, Article> = {
     seoTitle: 'Air Purifier Buying Guide: CADR, Filters, Smart Features',
     title: 'Air Purifier Buying Guide: How to Compare CADR, Filters, Sensors, Noise and Running Costs',
     description: 'How to buy an air purifier: CADR and room size, HEPA and carbon filters, smart sensors, noise, energy use, filter costs, certifications and claims to ignore.',
-    badge: 'Buying Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Buying Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Air purifier shelves are crowded with claims — “medical grade”, “H13 HEPA”, “covers 1,500 square feet”, “smart”. Most of them can be checked against a few numbers: clean air delivery rate, filter specification, noise at a usable speed, power draw and the price of replacement filters. This guide explains each specification, what it means in practice, and how to compare models for bedrooms, living areas, offices and smoke events without relying on marketing language.',
     keyPoints: [
       'CADR decides how much a purifier cleans; size for at least about 5 air changes per hour at the speed you will actually use.',
@@ -136,7 +136,7 @@ export const NEW3: Record<string, Article> = {
       { q: 'How much does it cost to run an air purifier?', a: 'Typically $20–$80 a year in electricity plus filter replacements.' },
     ],
     references: ['US EPA, Guide to Air Cleaners in the Home', 'AHAM AC-1 and AHAM Verifide program', 'ENERGY STAR room air cleaner program requirements', 'California Air Resources Board, air cleaner certification', 'EN 1822, High efficiency air filters (EPA, HEPA and ULPA)'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/air-purifiers/ozone-generators', label: 'Ozone Generators' }],
+    related: [{ href: '/indoor-air-quality/air-purifiers/medical-grade-air-purifier', label: 'Medical-Grade Air Purifiers' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/air-purifiers/ozone-generators', label: 'Ozone Generators' }],
   },
 
   '/climate-moisture/dehumidifiers/basement-dehumidifier': {

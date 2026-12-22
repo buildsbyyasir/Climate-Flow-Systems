@@ -113,7 +113,7 @@ export const EXP3: Record<string, Article> = {
     seoTitle: 'What Is a HEPA Filter? True HEPA, H13 & HEPA Air Purifiers',
     title: 'What Is a HEPA Filter? True HEPA, H13, HEPA-Type and How They Work',
     description: 'How HEPA filters capture particles, true HEPA vs HEPA-type vs H13, the 0.3 micron rating, HEPA air purifiers and CADR, HEPA in HVAC, and replacement.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'HEPA stands for high-efficiency particulate air. A HEPA filter is a dense mat of fine fibers that removes nearly all airborne particles passing through it, including smoke, fine dust, pollen, pet dander and many bacteria. The term is often stretched in marketing, so it helps to know what the standards actually require, why the rating is given at 0.3 microns, how HEPA compares with HVAC filters rated by MERV, and why the filter alone does not decide how well an air purifier cleans a room.',
     blocks: [
       { type: 'h2', id: 'definition', text: 'The HEPA definition' },
@@ -205,7 +205,7 @@ export const EXP3: Record<string, Article> = {
       { q: 'Can HEPA filters catch viruses?', a: 'Airborne viruses travel in respiratory particles that HEPA filters capture efficiently. Room protection depends on CADR, run time and ventilation.' },
     ],
     references: ['US DOE, DOE-STD-3020, Specification for HEPA Filters Used by DOE Contractors', 'EN 1822 and ISO 29463, High efficiency filters and filter media', 'ANSI/AHAM AC-1, portable air cleaner performance (CADR)', 'US EPA, Guide to Air Cleaners in the Home (2018)', 'California Air Resources Board, air cleaner certification program'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-filters/merv-ratings', label: 'MERV Ratings Explained' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }],
+    related: [{ href: '/indoor-air-quality/dust/hepa-vacuum', label: 'HEPA Vacuums' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/tools/air-purifier-room-size-calculator', label: 'Air Purifier Room Size Calculator' }, { href: '/indoor-air-quality/air-filters/merv-ratings', label: 'MERV Ratings Explained' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }],
   },
 
   '/heating-cooling/heat-pumps/air-source-heat-pump': {

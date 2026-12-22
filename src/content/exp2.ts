@@ -209,7 +209,7 @@ export const EXP2: Record<string, Article> = {
       { q: 'Are basement wall cracks dangerous?', a: 'Thin vertical shrinkage cracks are common. Horizontal cracks, bowing, widening cracks and stair-step cracks in block warrant a structural evaluation.' },
     ],
     references: ['International Residential Code, Section R401.3 (drainage and grading) and R405 (foundation drainage)', 'US EPA, A Brief Guide to Mold, Moisture, and Your Home', 'US DOE Building America Solution Center, basement moisture and insulation guidance', 'Building Science Corporation, basement insulation and moisture control publications', 'US EPA, radon resources for homeowners'],
-    related: [{ href: '/climate-moisture/crawl-basement/crawl-space-encapsulation', label: 'Crawl Space Encapsulation' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }],
+    related: [{ href: '/climate-moisture/crawl-basement/basement-waterproofing', label: 'Basement Waterproofing' }, { href: '/climate-moisture/crawl-basement/flooded-basement-cleanup', label: 'Flooded Basement Cleanup' }, { href: '/climate-moisture/crawl-basement/crawl-space-encapsulation', label: 'Crawl Space Encapsulation' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }],
   },
 
   '/hvac-troubleshooting/maintenance/how-to-change-air-filter': {
@@ -326,10 +326,10 @@ export const EXP2: Record<string, Article> = {
   },
 
   '/climate-moisture/crawl-basement/crawl-space-encapsulation': {
-    seoTitle: 'Crawl Space Encapsulation & Vapor Barriers: Code & Practice',
-    title: 'Crawl Space Vapor Barriers & Encapsulation: How Sealed Crawl Spaces Work',
-    description: 'Vented vs sealed crawl spaces, vapor barrier thickness, IRC R408.3 requirements, dehumidifier sizing, wall insulation and common encapsulation mistakes.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    seoTitle: 'Crawl Space Encapsulation: How Sealed Crawl Spaces Work',
+    title: 'Crawl Space Encapsulation: How Sealed Crawl Spaces Work and How to Do It Right',
+    description: 'Crawl space encapsulation explained: vented vs sealed crawl spaces, IRC R408.3 requirements, vapor retarder, wall insulation, moisture control and common mistakes.',
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'A crawl space is the shallow space between the ground and the first floor of many homes. Because it sits directly on soil, it is often the dampest part of a house, and the air in it moves up into living spaces. Traditional vented crawl spaces rely on outdoor air to dry them, which works poorly in humid climates. Encapsulation — covering the ground and walls with a sealed vapor barrier, closing the vents and controlling humidity — is now a code-recognized alternative. This guide explains how both approaches work, what the International Residential Code requires, how to size a crawl space dehumidifier, and how to avoid the mistakes that cause encapsulated crawl spaces to fail.',
     blocks: [
       { type: 'figure', diagram: 'crawlspace', caption: 'A sealed (unvented) crawl space: ground vapor retarder lapped up the walls, vents closed, walls insulated, and humidity controlled.' },
@@ -422,6 +422,6 @@ export const EXP2: Record<string, Article> = {
       { q: 'Can I encapsulate a crawl space myself?', a: 'Many homeowners install liners themselves, but drainage, combustion appliance safety, electrical work and code compliance often call for professionals.' },
     ],
     references: ['International Residential Code, Section R408 (under-floor space), 2018, 2021 and 2024 editions', 'US DOE Building America Solution Center, closed crawl space guidance', 'Advanced Energy, Closed Crawl Spaces research (North Carolina)', 'US EPA, radon and soil-gas guidance', 'AHAM DH-1 and DOE dehumidifier test procedures'],
-    related: [{ href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture & Drainage' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }],
+    related: [{ href: '/climate-moisture/crawl-basement/crawl-space-vapor-barrier', label: 'Crawl Space Vapor Barrier Installation' }, { href: '/climate-moisture/dehumidifiers/crawl-space-dehumidifier', label: 'Crawl Space Dehumidifiers' }, { href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture & Drainage' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }],
   },
 };

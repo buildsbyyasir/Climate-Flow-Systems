@@ -559,3 +559,27 @@ Competitor and reference pages seen in this batch's searches: manufacturer and r
 | Fans with lights | bathroom vent fans with lights | Bath fan page: combination fan-light and heater section with NEC 410.10(D) rules |
 | Forced-air heating | what is forced air heating | Furnace page: forced-air section and FAQ |
 | Heading wording | plug-in and battery CO alarms, disadvantages of mini-splits, attic insulation baffles, mold exposure symptoms, water seeping through basement walls | Existing sections renamed to match how people search; one CO FAQ added (is CO heavier than air) |
+
+## Batches 30–31 — keyword-gap pages (List A, 15 pages) — 2026-12-22
+
+Built from keywords in the cleaned keyword file that competitors rank for and the site did not cover. Competitor and reference pages read: Carrier, Trane, Bryant, Bob Vila, Angi and Filterbuy (mini-split sizing); DOE SWS, GBA and crawl space contractors (vapor barriers); Sylvane, AlorAir and GreenCalculus (crawl space dehumidifiers); ICC, Lennox and ExpertCE (drain pans); PexUniverse and SupplyHouse (manifolds); Hunker, Bob Vila and WarmlyYours (heat tape); Drexel, National Geographic and Cummings & Waring 2020 (plants); SmartAir, Molekule and Blueair (medical-grade purifiers); EPA RRP, Nilfisk and Kärcher (HEPA vacuums); StructureTech, code forums and state code amendments (sediment traps); EPA, FEMA, CDC and extension services (flooded basements); Home Depot, This Old House and PNNL (R-value).
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /climate-moisture/crawl-basement/basement-waterproofing | Contractor sales pages; no water-source diagnosis or pressure math | IRC R406 tiers, hydrostatic pressure table, methods matrix, sump inflow formula and worked sizing |
+| /heating-cooling/mini-splits/mini-split-size-chart | Square-foot charts only | ENERGY STAR chart mapped to real sizes, adjustments, cold-climate heating check, multi-zone rules, head placement, sizing mistakes |
+| /climate-moisture/crawl-basement/crawl-space-vapor-barrier | Mil-thickness opinions | IRC R408 rules, Class I retarder, 6/10/20-mil table, material quantity formula |
+| /heating-cooling/boilers-radiant/heat-tape | Product lists | Computed pipe heat loss, NEC 426/427 GFPE rules, CPSC safety, plastic-pipe listing, operating cost |
+| /hvac-troubleshooting/maintenance/drain-pans | Retail product pages | IPC 504.7 and IMC 307.2.3 rules, condensate volume by tonnage, pan fill times, secondary drain routing |
+| /heating-cooling/boilers-radiant/radiant-manifold | Loop length rules without flow math | Loop length table, computed head loss, balancing steps, port count and header velocity example |
+| /resources/atmospheric-pressure | Unit converters | Altitude table, gauge vs absolute, humidity ratio by altitude (computed), stack-effect pressures (computed) |
+| /resources/r-value-chart | Per-inch tables only | Code minimums, framing effect, U-factor and seasonal loss table, payback example, RSI conversion |
+| /indoor-air-quality/air-purifiers/medical-grade-air-purifier | “Medical grade” claims without regulation | 21 CFR 880.5045/880.6500, cleared vs approved, 510(k) lookup steps, EN 1822 classes, CADR for ACH targets |
+| /indoor-air-quality/dust/hepa-vacuum | Filter class without sealing | EPA 40 CFR 745.83 definition, computed bypass penalty, ASTM F1977 and IEC 60335-2-69 testing, RRP rules |
+| /hvac-equipment/pumps-piping/gas-sediment-trap | Inspector blog posts | IFGC 408.1/408.2/408.4, exemptions, orientation mistakes, drip vs trap, IFGC Eq. 4-1 sizing table (computed) |
+| /climate-moisture/crawl-basement/flooded-basement-cleanup | Restoration company ads | FEMA pumping procedure, IICRC S500 categories, EPA material table, drying, appliance and electrical rules |
+| /climate-moisture/dehumidifiers/crawl-space-dehumidifier | Product roundups | R408.3 options with cfm, 80°F vs 65°F ratings, leakage moisture load (computed), wood EMC table, NEC 210.8 |
+| /indoor-air-quality/air-purifiers/do-plants-purify-air | Plant lists repeating NASA 1989 | CADR math per room, plants-vs-ventilation-vs-purifier chart, claims checked, what actually works |
+| /resources/pressure-enthalpy-diagram | Static chart images | Computed R-410A P-h diagram and cycle, COP vs condensing/evaporating temperature, refrigerant comparison, fault patterns |
+
+Keyword cannibalization fixed at the same time: the crawl space encapsulation page was refocused on encapsulation (vapor barrier and dehumidifier keywords moved to the new dedicated pages), and older pages that shared a primary keyword now link to the dedicated page.

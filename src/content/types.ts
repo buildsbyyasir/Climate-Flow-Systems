@@ -1,4 +1,4 @@
-export type DiagramName = 'tesp-ports' | 'erv-hrv' | 'humidity-band' | 'refrigeration-cycle' | 'crawlspace';
+export type DiagramName = 'tesp-ports' | 'erv-hrv' | 'humidity-band' | 'refrigeration-cycle' | 'crawlspace' | 'ph-chart';
 
 export type Block =
   | { type: 'h2'; id: string; text: string }
