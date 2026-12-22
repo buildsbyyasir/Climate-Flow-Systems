@@ -1,5 +1,14 @@
 # Work log
 
+## 2026-12-22 — Batch 36: 13 Tier 1 keyword-gap pages
+
+- New pages (each 1,800+ words, a hero photo, at least one bar or process diagram, highlight callouts, tables, FAQs and named references): water heater not working, tankless maintenance, heat pump vs tankless water heater, furnace leaking water, energy-efficient air conditioners, AC without an outdoor unit, blower motor replacement cost, AC compressor replacement cost, air purifiers for odors, pleated vs fiberglass filters, lower heating and cooling bills, furnace size, ionization vs photoelectric smoke alarms.
+- Sources are public documents (DOE, ENERGY STAR, EPA, NIST, NFPA 72, UL 217, ACCA Manual S, IMC, USGS, manufacturer manuals) and 2026 published cost guides; computed numbers are labeled "Computed". No physical product testing is claimed. Photos are FLUX 3.1 illustrations captioned "Illustrative image."
+- Registered in the inventory (batch 36), sitemap, hubs and A–Z guide; contextual link anchors added; 18 older pages now link to the new ones.
+- Keyword ownership: "energy efficient air conditioner" moved to the new AC page (the ratings page now targets "energy efficient heating systems"); the lower-bills page targets "how to save on electric bill" because the savings calculator already owns "how to save money on utilities".
+- Checks on a local production build: 68 tests pass, typecheck 0 errors, lint clean, 371 pages return 200, 0 broken links, no empty table cells.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1). Email at contact@climateflowsystems.com still cannot receive mail (null MX).
+
 ## 2026-12-22 — A-to-Z site audit and fixes
 
 Checked on a local production build: 332 sitemap URLs, all 200; 0 broken internal links or images; every page has one H1, a unique title (≤ 65 characters) and description (70–165), a canonical, og:image and twitter:image; every guide, resource and calculator has a hero image, a diagram and 1,800+ words.

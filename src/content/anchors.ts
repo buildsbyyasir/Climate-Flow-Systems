@@ -321,4 +321,18 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/sizing-costs/central-air-installation-cost': ['central air installation', 'install central air', 'new central air', 'central air cost'],
   '/hvac-equipment/instruments/thermocouple': ['thermocouple', 'thermocouples', 'thermopile', 'seebeck'],
   '/hvac-equipment/instruments/anemometer': ['anemometer', 'anemometers', 'duct traverse', 'vane anemometer', 'hot-wire'],
+  // Batch 36
+  '/hvac-troubleshooting/heating-problems/water-heater-not-working': ['water heater not working', 'no hot water', 'water heater troubleshooting', 'water heater repair'],
+  '/hvac-troubleshooting/maintenance/tankless-water-heater-maintenance': ['flush a tankless water heater', 'descaling a tankless', 'tankless water heater maintenance', 'descale the heat exchanger'],
+  '/heating-cooling/heat-pumps/heat-pump-vs-tankless-water-heater': ['heat pump vs tankless', 'heat pump or tankless', 'tankless vs heat pump'],
+  '/hvac-troubleshooting/heating-problems/furnace-leaking-water': ['furnace leaking water', 'furnace leaks water', 'water under the furnace', 'condensate trap'],
+  '/heating-cooling/air-conditioners/energy-efficient-air-conditioners': ['energy-efficient air conditioner', 'energy efficient air conditioner', 'most efficient air conditioner', 'high-efficiency air conditioner'],
+  '/heating-cooling/air-conditioners/ac-without-outdoor-unit': ['without an outdoor unit', 'without outdoor unit', 'monoblock air conditioner'],
+  '/heating-cooling/sizing-costs/blower-motor-replacement-cost': ['blower motor replacement cost', 'replace the blower motor', 'blower motor replacement'],
+  '/heating-cooling/sizing-costs/ac-compressor-replacement-cost': ['compressor replacement cost', 'replace the compressor', 'compressor replacement', 'condenser replacement'],
+  '/indoor-air-quality/air-purifiers/air-purifier-for-odors': ['air purifier for odors', 'odor removal', 'remove odors', 'cooking odors'],
+  '/indoor-air-quality/air-filters/pleated-vs-fiberglass-filters': ['fiberglass filter', 'fiberglass filters', 'pleated filter', 'pleated filters'],
+  '/heating-cooling/hvac-basics/lower-heating-cooling-bills': ['lower heating and cooling bills', 'lower your energy bills', 'reduce heating costs', 'cut cooling costs'],
+  '/heating-cooling/sizing-costs/furnace-size': ['furnace size', 'size a furnace', 'furnace sizing', 'what size furnace'],
+  '/indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms': ['photoelectric smoke alarm', 'photoelectric smoke alarms', 'ionization smoke alarm', 'ionization smoke alarms', 'photoelectric alarm'],
 };

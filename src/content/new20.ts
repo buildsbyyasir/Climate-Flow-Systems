@@ -262,7 +262,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'Are furnace tune-ups worth it?', a: 'Energy savings may be small on newer furnaces, but safety and reliability checks are valuable.' },
     ],
     references: ['ENERGY STAR, Maintenance Checklist', 'ENERGY STAR, Guide to Energy-Efficient Heating and Cooling', 'Natural Resources Canada, Maintaining your home heating and cooling system', 'Green Building Advisor, Time to tune up your heating system', 'Manufacturer furnace maintenance guides'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-error-codes': {

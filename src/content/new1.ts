@@ -515,6 +515,6 @@ export const NEW1: Record<string, Article> = {
       { q: 'Do I need a filter at the furnace and the return grille?', a: 'No. One properly sized filter location is enough; two filters add unnecessary resistance.' },
     ],
     references: ['ANSI/ASHRAE Standard 52.2, MERV test method', 'US EPA, Guide to Air Cleaners in the Home and What is a MERV rating?', 'Filterbuy, published initial pressure drop data at 1,000 CFM', 'Manufacturer furnace and air handler installation manuals'],
-    related: [{ href: '/resources/air-filter-sizes', label: 'Air Filter Sizes Chart' }, { href: '/indoor-air-quality/air-filters/merv-ratings', label: 'MERV Ratings Explained' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }],
+    related: [{ href: '/resources/air-filter-sizes', label: 'Air Filter Sizes Chart' }, { href: '/indoor-air-quality/air-filters/merv-ratings', label: 'MERV Ratings Explained' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/air-filters/pleated-vs-fiberglass-filters', label: 'Pleated vs Fiberglass Filters' }],
   },
 };

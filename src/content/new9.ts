@@ -428,7 +428,7 @@ export const NEW9: Record<string, Article> = {
       { q: 'Are combination smoke and CO alarms OK?', a: 'Yes, if listed for both and placed where both hazards are covered.' },
     ],
     references: ['NFPA 72, National Fire Alarm and Signaling Code', 'NFPA, Smoke Alarms in US Home Fires reports and safety tips', 'US Fire Administration (FEMA), Smoke alarms', 'UL 217 (smoke alarms) and UL 2034 (CO alarms)', 'US CPSC, carbon monoxide safety'],
-    related: [{ href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide', label: 'CO vs CO2' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }],
+    related: [{ href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide', label: 'CO vs CO2' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms', label: 'Ionization vs Photoelectric Smoke Alarms' }],
   },
 
   '/indoor-air-quality/air-purifiers/air-ionizers': {

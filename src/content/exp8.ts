@@ -107,7 +107,7 @@ export const EXP8: Record<string, Article> = {
       { q: 'What is COP?', a: 'The ratio of heat output to energy input, in the same units. A heat pump with COP 3 delivers three units of heat per unit of electricity.' },
     ],
     references: ['10 CFR 430.32 and Appendix M1 to Subpart B of Part 430 (DOE test procedure)', 'US DOE, 2023 central air conditioner and heat pump standards', 'RESNET MINHERS Addendum 71f, SEER2/HSPF2 conversion factors', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'FTC EnergyGuide labeling rule, 16 CFR Part 305'],
-    related: [{ href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }],
+    related: [{ href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/heating-cooling/air-conditioners/energy-efficient-air-conditioners', label: 'Energy-Efficient Air Conditioners' }],
   },
 
   '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat': {

@@ -602,3 +602,25 @@ Chosen from List B by HVAC relevance and keyword-file volume. Dropped: "flange s
 | /hvac-equipment/instruments/anemometer | Weather-instrument definitions | HVAC types table, grille Ak method, duct traverse rules, field accuracy, face velocity and standard-air corrections, common mistakes |
 
 Overlapping keywords were removed from the space heater buying guide and the valve Cv page, and older related pages now link to the new ones.
+
+## Batch 36 — Tier 1 keyword-gap pages (13 pages) — 2026-12-22
+
+Chosen from the keyword files by volume and difficulty after a gap check against all 358 published pages. Topics already covered by an existing page were dropped rather than duplicated (for example black mold, pets, AQI, CO sources, conduction and convection, refrigerant charge).
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /hvac-troubleshooting/heating-problems/water-heater-not-working | Repair-company pages that push a service call | Symptom-to-cause table, separate electric and gas sequences, ECO reset and T&P valve rules from A. O. Smith and GE, leak-source method, smell and noise causes, repair-or-replace guide |
+| /hvac-troubleshooting/maintenance/tankless-water-heater-maintenance | Short "flush once a year" tips | USGS hardness classes, interval table by hardness, isolation valve kit, Rinnai/Navien descaling steps, inlet and air filters, post-flush troubleshooting, freeze protection |
+| /heating-cooling/heat-pumps/heat-pump-vs-tankless-water-heater | Comparisons that skip electrical service and climate | ENERGY STAR UEF criteria, computed yearly cost, installed-cost ranges, 27 kW tankless amp draw, first-hour rating vs flow, space and noise, worked 50-gallon replacement |
+| /hvac-troubleshooting/heating-problems/furnace-leaking-water | Lists of causes without the condensate path | Furnace vs coil vs humidifier test, condensate pH, trap and drain diagram, pump and freeze problems, 80% furnace vent condensation, IMC 307 disposal rules, prevention list |
+| /heating-cooling/air-conditioners/energy-efficient-air-conditioners | Brand lists with no payback math | SEER2/EER2 explained, 2023 regional minimums, ENERGY STAR criteria, computed savings and payback by tier, installation and duct effects, climate-based choice, buying checklist |
+| /heating-cooling/air-conditioners/ac-without-outdoor-unit | Product pages only | How monoblock units work, specification table from Olimpia Splendid, Innova, Aermec and Panasonic data, trade-offs, installation, running cost, warning about "ventless" coolers |
+| /heating-cooling/sizing-costs/blower-motor-replacement-cost | Single headline prices | Six 2026 published ranges side by side, PSC vs ECM price and energy, partial repairs, labor drivers, diagnosis steps, repair-or-replace framework, quote questions |
+| /heating-cooling/sizing-costs/ac-compressor-replacement-cost | Prices without the refrigerant transition | Published ranges by source, cost by size, warranty effect, whole-unit option, R-410A to A2L matching, cheaper faults to rule out first, quote checklist |
+| /indoor-air-quality/air-purifiers/air-purifier-for-odors | "Get a HEPA purifier" advice | Why HEPA alone does not remove odors, activated carbon and contact time, AHAM AC-4 gas ratings, odor-by-odor actions, technologies to avoid (ozone), placement |
+| /indoor-air-quality/air-filters/pleated-vs-fiberglass-filters | Cost-only comparisons | MERV capture table, pressure drop by MERV, how to measure filter pressure drop, loading, electrostatic media, yearly cost, when fiberglass still makes sense |
+| /heating-cooling/hvac-basics/lower-heating-cooling-bills | Generic tip lists | DOE and ENERGY STAR savings table, climate-zone sealing savings, stacked-savings formula with computed example, order of operations, renter tips |
+| /heating-cooling/sizing-costs/furnace-size | Square-foot rules of thumb | Input vs output, design heat loss, worked 2,000 ft² examples, Manual S 100–140% limits, fuel-bill check, oversizing harm, altitude derating, staging |
+| /indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms | Simplified "photoelectric is better" claims | NIST TN 1455 findings, nuisance-alarm data, NFPA 72 kitchen distances, 2024 UL 217 8th edition, label reading, dual-sensor alarms, accessibility, disposal |
+
+To avoid two pages competing for one search: the efficiency-ratings page now targets heating-efficiency keywords and links to the new AC page; the blower-motor page title drops "Costs" and links to the cost page; older related pages link to the new ones.
