@@ -480,3 +480,20 @@ Competitor and reference pages seen in this batch's searches: consumer cost guid
 | /climate-moisture/humidity/wet-bulb-temperature | Definitions without values; WBGT and human limits rarely combined | CoolProp wet-bulb table and chart, Stull formula with error range and comparison, WBGT formulas, Penn State limits, HVAC design uses |
 | /resources/thermal-conductivity-table | Tables without unit conversion or R-value link | Conversion table, metals chart with inch-pound values, CoolProp fluid values, insulation R per inch, heat-flux and pipe insulation examples |
 | /resources/centrifugal-pump | Affinity laws without worked numbers; BEP region vague | HI power equation examples, POR 70%–120% of BEP, affinity-law chart and worked speed change, DOE circulator compliance date, troubleshooting |
+
+## Batch 25 (73-page plan, pages 41–50)
+
+Competitor and reference pages seen in this batch's searches: DOE furnace and water heater rulemaking pages and Federal Register notices, trade-press coverage of the 95% furnace rule litigation (ACHR News, Contracting Business, HARDI, ACCA), ENERGY STAR water heater criteria and installation guides, EPA Section 608 pages, DOE thermostat guidance, PNNL DOAS reports, manufacturer service manuals (Amana, Trane, Carrier, Whirlpool, Lennox), Hydraulic Institute and Engineering ToolBox references. The second column lists what was missing from those results; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/furnaces/high-efficiency-furnace | Condensing explained without numbers; rule status out of date | Flue-gas dew point vs excess air chart, water per therm, fuel savings chart, venting checklist, current 95% rule status after the June 2026 Supreme Court remand |
+| /hvac-troubleshooting/heating-problems/furnace-inducer-motor | Generic “bad pressure switch” advice | Manufacturer sequences with timing chart, symptom table, condensate-trap cause, inducer types, replacement steps, never-jumper warning |
+| /heating-cooling/heat-pumps/heat-pump-water-heater | UEF quoted without energy math; cooling effect ignored | ENERGY STAR v5 table, annual kWh by UEF chart, heat removed from the room, space rules, modes, DOE 2029 standard, gas comparison |
+| /ventilation/fundamentals/dedicated-outdoor-air-system | DOAS benefits stated without load numbers | Outdoor-air load (sensible/latent) with and without ERV, PNNL 48% field result, 850 CFM office sizing example, pitfalls |
+| /hvac-equipment/instruments/refrigerant-recovery-machine | EPA table rarely reproduced; fill limits vague | EPA evacuation table, certification rules, methods table, cylinder fill chart by refrigerant, liquid-vs-vapor density explanation |
+| /hvac-equipment/coils-refrigerant/ac-compressor-types | Type lists without operating data | Type comparison, pressure-ratio and discharge-temperature charts, capacity control, failure causes, inverter basics |
+| /hvac-equipment/controls/thermostat-settings | “Is 72 good?” answered without numbers | Relative energy by setpoint chart, setback savings by climate table, heat pump setback advice, myths, placement |
+| /resources/reynolds-number | Formula without unit help or HVAC cases | SI and inch-pound forms, critical ranges from multiple sources, ten computed HVAC cases, viscosity table, air-duct shortcut |
+| /resources/laminar-vs-turbulent-flow | Theory without pressure-drop and heat-transfer numbers | Friction factor table and chart, water vs glycol pressure drop, film coefficient comparison, entrance length, roughness |
+| /resources/positive-displacement-pumps | Types without math or HVAC context | HI classification, PD vs centrifugal table, flow and power formulas with examples, metering dose example, slip and pulsation |
