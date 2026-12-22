@@ -86,7 +86,7 @@ export const KEY_POINTS: Record<string, string[]> = {
     'Condensing furnaces (about 90–98% AFUE) vent through plastic pipe and need a condensate drain; 80% furnaces vent through a metal flue or chimney.',
     'Two-stage and modulating furnaces run at low fire most of the time for quieter, more even heat.',
     'Most gas furnaces can run on propane with the manufacturer’s conversion kit, installed and tested by a qualified technician.',
-    'A federal 95% AFUE rule for new non-weatherized gas furnaces has a December 2028 compliance date, but as of late 2026 it faces a delay petition and legal challenges.',
+    'A federal 95% AFUE rule for new non-weatherized gas furnaces starts December 2028; as of late 2026 it stands despite a delay petition and a court case sent back for review in June 2026.',
     'Size the furnace from a heat loss calculation, and compare furnaces by output, not input.',
   ],
   '/heating-cooling/heat-pumps/air-source-heat-pump': [

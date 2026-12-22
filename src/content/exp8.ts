@@ -42,7 +42,7 @@ export const EXP8: Record<string, Article> = {
         ['Packaged AC', '13.4 SEER2', '13.4 SEER2', '13.4 SEER2, 10.6 EER2'],
         ['Packaged heat pump', '13.4 SEER2, 6.7 HSPF2', '13.4 SEER2, 6.7 HSPF2', '13.4 SEER2, 6.7 HSPF2'],
       ] },
-      { type: 'p', text: '*Southwest split ACs rated 15.2 SEER2 or higher have a lower EER2 requirement (9.8). For non-weatherized gas furnaces the federal minimum is currently 80% AFUE; a 95% AFUE standard has a December 2028 compliance date that, as of late 2026, faces a delay petition and legal challenges.' },
+      { type: 'p', text: '*Southwest split ACs rated 15.2 SEER2 or higher have a lower EER2 requirement (9.8). For non-weatherized gas furnaces the federal minimum is currently 80% AFUE; a 95% AFUE standard has a December 2028 compliance date that, as of late 2026, still stands but faces an industry delay petition, and the Supreme Court sent the court challenge back to the appeals court in June 2026.' },
       { type: 'ad' },
       { type: 'h2', id: 'afue', text: 'AFUE: what it includes and leaves out' },
       { type: 'p', text: 'AFUE measures how much of the fuel’s energy becomes heat delivered from the furnace or boiler over a typical season, including on-off cycling losses. It does not include electricity used by the blower or inducer, and it does not account for heat lost from ducts or pipes in unconditioned spaces. A 96% AFUE furnace with leaky attic ducts can deliver less heat to the rooms than its rating suggests.' },

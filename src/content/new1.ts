@@ -280,7 +280,7 @@ export const NEW1: Record<string, Article> = {
     blocks: [
       { type: 'h2', id: 'ratings', text: 'What pint ratings mean now' },
       { type: 'p', text: 'A dehumidifier’s capacity is the amount of water it removes in 24 hours at standard test conditions. Under the US Department of Energy test procedure that took effect in June 2019, portable dehumidifiers are tested at 65°F and 60 percent relative humidity, instead of the earlier 80°F and 60 percent. Cooler air at the same relative humidity holds less water, so the same machine posts a lower number. Whole-house (ducted) dehumidifiers are tested at 73°F and 60 percent.' },
-      { type: 'table', caption: 'Approximate equivalents between old (pre-2019) and current pint ratings for the same capacity, as published by manufacturers such as TCL and retailers such as Sylvane.', head: ['Old rating (80°F test)', 'Current rating (65°F test)'], rows: [
+      { type: 'table', caption: 'Approximate equivalents between old (pre-2019) and current pint ratings for the same capacity, as published by manufacturers such as TCL and retailers such as Sylvane. ENERGY STAR’s own rough table is more conservative, for example 70 old pints ≈ 40–45 new.', head: ['Old rating (80°F test)', 'Current rating (65°F test)'], rows: [
         ['30 pints/day', '≈ 20 pints/day'], ['50 pints/day', '≈ 30–35 pints/day'], ['70 pints/day', '≈ 50 pints/day'],
       ] },
       { type: 'callout', tone: 'key', title: 'Old sizing advice uses old pints', text: 'Articles, forum posts and older sizing charts that say “get a 70-pint dehumidifier” are usually using the pre-2019 ratings. In today’s ratings that corresponds to about a 50-pint unit.' },
@@ -373,7 +373,7 @@ export const NEW1: Record<string, Article> = {
     ],
     faqs: [
       { q: 'What size dehumidifier do I need for a basement?', a: 'Most basements need a 30–50 pint unit in current ratings; very wet or large basements may need a whole-house unit.' },
-      { q: 'Is a 50-pint dehumidifier the same as an old 70-pint?', a: 'Roughly, yes. The 2019 test change lowered ratings without changing how much water units remove.' },
+      { q: 'Is a 50-pint dehumidifier the same as an old 70-pint?', a: 'Roughly, by manufacturers’ relabeling: the 2019 test change lowered ratings without changing how much water units remove, and most 70-pint models became 50-pint models. ENERGY STAR’s rough conversion is more conservative (about 40–45 pints), so leave some margin when sizing.' },
       { q: 'What humidity should I set my dehumidifier to?', a: 'About 50%, verified with a separate hygrometer.' },
       { q: 'Should a dehumidifier run all the time?', a: 'In damp basements during humid seasons, yes — controlled by its humidistat.' },
       { q: 'Do dehumidifiers work in cold basements?', a: 'Compressor units lose capacity and may frost below the low 60s °F; choose a low-temperature model or a desiccant unit.' },

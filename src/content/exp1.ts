@@ -198,7 +198,7 @@ export const EXP1: Record<string, Article> = {
     seoTitle: 'What Is HVAC? Meaning, System Types & How It Works',
     title: 'What Is HVAC? Heating, Ventilation & Air Conditioning Explained',
     description: 'What HVAC stands for and means, how a home HVAC system works, its main parts, the common system types, efficiency ratings, ventilation, and maintenance basics.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'HVAC stands for heating, ventilation and air conditioning. The term covers all the equipment, ducts, piping and controls that keep a building at a comfortable temperature and humidity and supply it with fresh air. In a typical American home, the HVAC system is the largest single energy user and one of the most expensive pieces of equipment to replace, so understanding how it works pays off when you buy, maintain or troubleshoot it. You will also see HVACR, which adds refrigeration, and HVAC&R used for commercial refrigeration work.',
     blocks: [
       { type: 'h2', id: 'meaning', text: 'What each part of “HVAC” means' },
@@ -219,6 +219,7 @@ export const EXP1: Record<string, Article> = {
         { label: 'Registers', sub: 'Deliver air; it mixes and returns' },
       ] },
       { type: 'p', text: 'Cooling, and heating with a heat pump, relies on the vapor-compression refrigeration cycle: a compressor pumps refrigerant through two coils, absorbing heat indoors and releasing it outdoors (or the reverse in heating). Furnaces instead burn natural gas or propane and transfer the heat to the air through a sealed heat exchanger, venting combustion gases outside. Boilers heat water that circulates through radiators, baseboards or floor tubing.' },
+      { type: 'callout', tone: 'key', title: 'HVAC in one line', text: 'Heating adds heat, ventilation exchanges stale indoor air for outdoor air, and air conditioning removes heat and moisture. Ducts, pipes and controls tie the three together, and one load calculation sizes them all.' },
       { type: 'h2', id: 'components', text: 'The main parts of an HVAC system' },
       { type: 'table', head: ['Component', 'What it does', 'Where it usually is'], rows: [
         ['Furnace or air handler', 'Houses the blower and heat source; connects to ducts', 'Basement, closet, attic or garage'],

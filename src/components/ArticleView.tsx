@@ -23,6 +23,21 @@ export function headingIds(blocks: Block[]): Map<number, string> {
   return out;
 }
 
+/** Long introductions read better as two short paragraphs; split at the sentence nearest the middle. */
+function introParts(text: string): string[] {
+  const words = text.split(/\s+/).length;
+  if (words <= 110) return [text];
+  const sents = text.split(/(?<=[.!?])\s+(?=[A-Z“"(])/);
+  if (sents.length < 2) return [text];
+  let best = 1, bestD = Infinity, acc = 0;
+  for (let k = 1; k < sents.length; k++) {
+    acc += sents[k - 1].split(/\s+/).length;
+    const d = Math.abs(acc - words / 2);
+    if (d < bestD) { bestD = d; best = k; }
+  }
+  return [sents.slice(0, best).join(' '), sents.slice(best).join(' ')];
+}
+
 export function ArticleView({ a, path }: { a: Article; path: string }) {
   const ids = headingIds(a.blocks);
   const toc = a.blocks.flatMap((b, i) => (b.type === 'h2' ? [{ id: ids.get(i)!, text: b.text }] : []));
@@ -32,7 +47,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
       <article className="primary prose">
         <span className="pill">{a.badge}</span>
         <h1>{a.title}</h1>
-        <p className="intro">{a.intro}</p>
+        {introParts(a.intro).map((t, i) => <p key={i} className="intro">{t}</p>)}
         <div className="meta">
           <span>By the ClimateFlowSystems Editorial Team</span>
           <span>Updated <time dateTime={a.modified}>{modified}</time></span>

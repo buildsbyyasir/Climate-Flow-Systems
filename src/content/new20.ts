@@ -397,7 +397,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'Heat Pump Not Heating? Causes and Step-by-Step Fixes',
     title: 'Heat Pump Not Heating: Thermostat Settings, Defrost, Frozen Coils, Reversing Valve, Low Refrigerant, Backup Heat and When to Call',
     description: 'Why a heat pump is not heating: thermostat and O/B settings, normal defrost, ice buildup, reversing valve, low refrigerant, backup heat, airflow and cold weather.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A heat pump that blows cool air or cannot keep the house warm can be alarming in winter. Sometimes what feels like a problem is normal heat pump behavior — air that feels cooler than furnace air, or a defrost cycle. Other times the cause is a thermostat setting, a frozen outdoor coil, a stuck reversing valve, low refrigerant or failed backup heat. This guide explains normal operation, then walks through causes in order, with safe homeowner checks and clear signs that a technician is needed.',
     keyPoints: [
       'Heat pump supply air often feels cooler than furnace air even when working correctly.',
@@ -416,6 +416,7 @@ export const NEW20: Record<string, Article> = {
         { label: 'Outdoor unit', sub: 'Running? Iced?' },
         { label: 'Backup heat', sub: 'Working in cold?' },
       ] },
+      { type: 'table', caption: 'Symptoms and causes summarized from the sections below.', head: ['What you notice', 'Most likely cause', 'What to do'], rows: [['Air feels lukewarm but the house slowly warms', 'Normal: heat pump supply air is often 90–110°F', 'Measure supply air; nothing to fix if the house holds temperature'], ['Outdoor fan stops, steam rises for a few minutes', 'Normal defrost cycle', 'Wait for it to finish; backup heat may run meanwhile'], ['Indoor fan runs, outdoor unit silent', 'Outdoor breaker or disconnect off; capacitor, contactor or compressor fault', 'Check the breaker; call a technician if it is on'], ['System cools when heat is called', 'Wrong O/B setting after a thermostat change, or a stuck reversing valve', 'Check thermostat configuration; call a technician if correct'], ['Thick ice that does not clear', 'Defrost control or sensor, reversing valve, low charge, outdoor fan or roof drip', 'Switch to emergency heat and call for service; do not chip ice'], ['Weak airflow at registers', 'Dirty filter, blocked returns or a failing blower', 'Replace the filter and open returns; call if it persists'], ['Falls behind only on the coldest days', 'Below the balance point with backup heat not working', 'Check the backup heat breaker; have strips or furnace tested']] },
       { type: 'h2', id: 'thermostat', text: '1. Thermostat settings' },
       { type: 'p', text: 'Confirm Heat mode and a setpoint above room temperature. After a thermostat replacement, a wrong O/B (reversing valve) setting can make the system cool when heating is requested. Check that the thermostat is configured as a heat pump with auxiliary heat, not as a conventional furnace system. Large setbacks may cause long recovery times and backup heat use.' },
       { type: 'h2', id: 'power', text: '2. Power and outdoor unit' },

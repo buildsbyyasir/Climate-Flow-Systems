@@ -144,6 +144,7 @@ export const EXP2: Record<string, Article> = {
         { label: 'Swale or drywell', sub: 'Moves water away from the house' },
       ] },
       { type: 'ad' },
+      { type: 'callout', tone: 'key', title: 'Start outside the house', text: 'Roof runoff and poor grading cause many wet basements. The IRC requires the ground to fall at least 6 inches within the first 10 feet from the foundation (R401.3). Clean gutters, extend downspouts and fix grading before paying for interior waterproofing.' },
       { type: 'h2', id: 'hydrostatic', text: 'Hydrostatic pressure and groundwater' },
       { type: 'p', text: 'When soil around a foundation becomes saturated, water exerts pressure on walls and floors that increases with depth. Water then forces its way through the weakest points: the cold joint where the wall meets the footing, cracks, tie holes and pipe penetrations. Seasonal high water tables cause the same effect from below. Pressure cannot be held back by coatings applied to the inside of a wall for long; it has to be relieved by giving the water a path to drain.' },
       { type: 'formula', lines: ['Hydrostatic pressure p = ρ × g × h ≈ 62.4 lb/ft³ × h (ft)', 'At 6 ft of water depth: p ≈ 374 lb/ft² (about 2.6 psi)'], where: 'ρ is water density and h the height of saturated soil water above the point. This is why leaks appear first at the bottom of walls.' },

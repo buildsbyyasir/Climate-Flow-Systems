@@ -573,3 +573,4 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 /* Links inside running text are underlined, not told apart by color alone (WCAG 1.4.1). */
 p a:not(.btn):not(.more), li > a.ctx { text-decoration: underline; text-decoration-color: rgba(27, 107, 95, .45); text-underline-offset: 3px; }
 p a:not(.btn):not(.more):hover { text-decoration-color: currentColor; }
+.prose .intro + .intro { margin-top: -4px; }
