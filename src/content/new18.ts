@@ -336,7 +336,7 @@ export const NEW18: Record<string, Article> = {
     seoTitle: 'HVAC Blower Motor: PSC vs ECM, Symptoms, Testing and Energy Use',
     title: 'HVAC Blower Motors: PSC vs ECM Types, DOE Fan Efficiency Rules, Symptoms of Failure, Speed Settings, Testing and Replacement',
     description: 'How HVAC blower motors work: PSC vs ECM types, DOE furnace fan rules, efficiency, speed taps and airflow, failure symptoms, capacitor checks and replacement.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The blower motor drives the fan that moves air through your furnace or air handler, across the coil, through the filter and into every room. It runs during heating, cooling and often ventilation, so its efficiency, speed settings and reliability affect comfort, noise and energy bills. Older systems use permanent split capacitor (PSC) motors; newer ones use electronically commutated motors (ECMs), driven by DOE furnace fan efficiency standards that took effect in 2019. This guide explains both types, the regulations, how speed settings affect airflow, common failure symptoms, testing and replacement options.',
     keyPoints: [
       'PSC motors run at fixed speeds selected by wiring taps; ECMs are electronically controlled, variable-speed or constant-torque motors.',
@@ -442,7 +442,7 @@ export const NEW18: Record<string, Article> = {
       { q: 'How much airflow should the blower provide?', a: 'Typically about 350–400 cfm per ton in cooling; heating airflow keeps temperature rise within the nameplate range.' },
     ],
     references: ['US DOE, Residential furnace fans energy conservation standards (79 FR 38130)', 'US DOE, Furnace fans final determination (2024)', 'UL, New rules for motors in residential furnaces (2019)', 'Assembly Magazine, Motor manufacturers strive to meet furnace fan standards', 'Carrier, FER-compliant heating products announcement'],
-    related: [{ href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-equipment/air-handlers/fan-coil-unit', label: 'Fan Coil Units' }, { href: '/heating-cooling/sizing-costs/blower-motor-replacement-cost', label: 'Blower Motor Replacement Cost' }],
+    related: [{ href: '/ventilation/fans/axial-vs-centrifugal-fans', label: 'Axial vs Centrifugal Fans' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-equipment/air-handlers/fan-coil-unit', label: 'Fan Coil Units' }, { href: '/heating-cooling/sizing-costs/blower-motor-replacement-cost', label: 'Blower Motor Replacement Cost' }],
   },
 
   '/hvac-equipment/air-handlers/fan-coil-unit': {

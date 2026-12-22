@@ -8,7 +8,7 @@ export const NEW16: Record<string, Article> = {
     seoTitle: 'Exhaust Fans: Types, CFM Sizing, Sones, Ducting and Codes',
     title: 'Exhaust Fans for Homes: Bathroom, Kitchen, Laundry and Whole-House Types, CFM Requirements, Noise Ratings, Ducting and Makeup Air',
     description: 'A guide to home exhaust fans: bathroom, range hood, inline and whole-house types, ASHRAE 62.2 cfm rates, sone ratings, duct sizing, controls and makeup air.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Exhaust fans remove moisture, odors and pollutants at their source — the shower, the stove, the laundry room — before they spread through the house. They are also the simplest form of whole-house mechanical ventilation. Choosing and installing the right fan means matching airflow to the room, keeping noise low enough that people actually use it, ducting it properly to the outdoors and controlling it so it runs when needed. This guide covers the main exhaust fan types, ASHRAE 62.2 airflow requirements, sone ratings, duct sizing and termination, controls, and when large exhaust fans need makeup air.',
     keyPoints: [
       'ASHRAE 62.2 local exhaust: bathrooms 50 cfm on demand or 20 cfm continuous; kitchens 100 cfm on demand or 5 air changes per hour continuous.',
@@ -113,7 +113,7 @@ export const NEW16: Record<string, Article> = {
       { q: 'Why is my exhaust fan weak?', a: 'Often long, small or crushed ducts, a stuck outdoor damper or a dirty fan.' },
     ],
     references: ['ASHRAE Standard 62.2, Ventilation and Acceptable Indoor Air Quality in Residential Buildings', 'ENERGY STAR, Local mechanical exhaust requirements for kitchens', 'Connecticut DEEP, ASHRAE 62.2 auditor checklist', 'Los Angeles County, Indoor air quality and ventilation handout', 'International Residential Code, Section M1503'],
-    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/ventilation/exhaust/range-hood', label: 'Range Hood CFM Sizing' }],
+    related: [{ href: '/ventilation/exhaust/garage-ventilation', label: 'Garage Ventilation Systems' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/ventilation/exhaust/range-hood', label: 'Range Hood CFM Sizing' }],
   },
 
   '/climate-moisture/humidity/humidifier-vs-dehumidifier': {

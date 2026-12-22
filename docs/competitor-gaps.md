@@ -739,3 +739,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /indoor-air-quality/outdoor-air/smog | Added formation chemistry diagram, London vs Los Angeles smog, ozone standard history, EPA trend bars, building ventilation controls | photochemical smog, smog meaning, smog definition |
 | /indoor-air-quality/outdoor-air/types-of-air-pollutants | Added primary/secondary table, full NAAQS table, HAP count history, source categories, pollutant scale and control selection | primary pollutants, secondary pollutants, air contamination causes |
 | /resources/density-formula | Added exact conversion table, computed water/air density tables, humid air density, weight density, HVAC uses and common mistakes | density units, mass density, density mass volume triangle |
+
+## Batch 43 — December 2026 keyword plan, batch 3
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /ventilation/fans/box-fan | Product roundups only; added window intake vs exhaust method, ACH formula, running-cost math, filter caution, choosing features | 20 inch box fan, small box fan, square fan |
+| /ventilation/fans/hvls-fans | Vendor pages skip rules; added DOE CFEI limits, NFPA 13 placement and shutdown rules, FM Global findings, destratification math, OSHA guarding | industrial ceiling fan, commercial ceiling fans, shop ceiling fans |
+| /ventilation/fans/high-velocity-fans | Added jet and entrainment physics, placement for circulation, noise data, job-site power planning, GFCI rules | high velocity fan, air circulator, compact air circulator |
+| /ventilation/fans/energy-efficient-ceiling-fans | Added computed DOE vs ENERGY STAR vs Most Efficient minimums by diameter, airflow minimums, label reading, lifetime cost | energy efficient ceiling fans, energy star ceiling fans, 36 inch ceiling fan |
+| /ventilation/exhaust/garage-ventilation | Added measured pollutant reductions, program fan sizes, heat-removal formula, IRC garage rules, IMC parking garage rates | garage ventilation system, garage fans, garage ventilation fan |
+| /ventilation/fans/air-movers | Added IICRC S500 counting steps with worked example, water categories, circuit-load math, materials table | floor drying fan, carpet drying fan, jobsite fan |
+| /ventilation/fans/axial-vs-centrifugal-fans | Added sourced efficiency ranges by type, stall and overloading behavior, specific speed, system effect, HVAC application table | centrifugal fan, axial fan |
+| /ventilation/fans/do-fans-cool-a-room | Added fan heat math, evaporative outlet temperatures by humidity, ice-heat calculation, heat-wave research summary | fans that cool like air conditioners, fans that blow cold air |
+| /ventilation/fans/personal-fans | Added battery runtime math, CPSC recall data, charging safety, FAA rules, spec-reading table | mini fan portable fan |
+| /airflow-ducts/air-distribution/hvac-registers | Added measuring method, size-to-faceplate table, airflow/throw/pressure data, sizing example, damper guidance | floor register, hvac register, wall register, vent registers |

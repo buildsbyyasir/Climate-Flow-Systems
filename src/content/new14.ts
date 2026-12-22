@@ -102,7 +102,7 @@ export const NEW14: Record<string, Article> = {
       { q: 'Do rooms need a return?', a: 'They need a return path; dedicated returns, jumper ducts, transfer grilles or door undercuts provide it.' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, Space Air Diffusion', 'ACCA Manual T, Air Distribution Basics', 'ACCA Manual D, Residential Duct Systems', 'Manufacturer diffuser and grille performance data'],
-    related: [{ href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
+    related: [{ href: '/airflow-ducts/air-distribution/hvac-registers', label: 'Floor Registers and HVAC Registers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
   },
 
   '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner': {

@@ -8,7 +8,7 @@ export const NEW8: Record<string, Article> = {
     seoTitle: 'Garage Air Conditioners: Best Options, Sizing and Code Rules',
     title: 'Garage Air Conditioning: Mini-Splits, Window and Wall Units, Portables, Sizing a Hot Garage and the Code Rules for Ducts',
     description: 'How to cool a garage: mini-split vs window, wall and portable AC, sizing for heat and poor insulation, why house ducts can’t serve it, CO safety and insulation.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Garages are some of the hardest spaces in a home to cool. They often have little or no insulation, a large uninsulated door facing the sun, gaps around doors and slab edges, and heat from cars and equipment. People want to cool them for workshops, home gyms, offices and hobbies — but simply extending the home’s ducts into the garage is not allowed by most residential codes. This guide compares the practical options, explains how to size a unit for a hot garage, covers the code rules and carbon monoxide concerns, and shows the insulation and air-sealing steps that make any system work far better.',
     keyPoints: [
       'A ductless mini-split heat pump is usually the best garage solution: efficient, quiet, and it heats in winter too.',
@@ -97,7 +97,7 @@ export const NEW8: Record<string, Article> = {
       { q: 'Is a window AC OK in a garage?', a: 'Yes, if there is a suitable window and security is addressed; it is a low-cost option for occasional use.' },
     ],
     references: ['International Residential Code R302.5.2 (duct penetration) and Chapter 16 (duct systems)', 'ENERGY STAR, room air conditioner sizing', 'US DOE Energy Saver, ductless mini-split heat pumps', 'US CPSC, carbon monoxide safety', 'Local building department guidance on garage separation'],
-    related: [{ href: '/heating-cooling/mini-splits/what-is-a-mini-split', label: 'What Is a Mini-Split?' }, { href: '/heating-cooling/air-conditioners/window-wall-ac', label: 'Window & Wall AC Units' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
+    related: [{ href: '/ventilation/exhaust/garage-ventilation', label: 'Garage Ventilation Systems' }, { href: '/heating-cooling/mini-splits/what-is-a-mini-split', label: 'What Is a Mini-Split?' }, { href: '/heating-cooling/air-conditioners/window-wall-ac', label: 'Window & Wall AC Units' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
   },
 
   '/hvac-equipment/instruments/manometer': {
