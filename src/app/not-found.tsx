@@ -24,7 +24,7 @@ export default function NotFound() {
       </div>
       <h2 className="hub-h2">Most-read pages</h2>
       <div className="grid3">{POPULAR.map((u) => <PageCard key={u} url={u} />)}</div>
-      <p style={{ marginTop: 28 }}>Or browse the <Link href="/tools">calculators</Link> and the <Link href="/resources">Engineering Library</Link>.</p>
+      <p style={{ marginTop: 28 }}>Or browse <Link href="/guides">every guide A–Z</Link>, the <Link href="/tools">calculators</Link> and the <Link href="/resources">Engineering Library</Link>.</p>
     </div>
   );
 }

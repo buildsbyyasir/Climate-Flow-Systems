@@ -36,11 +36,14 @@ const UTILITY_LINKS = [
   { href: '/tools', label: 'Calculators' },
   { href: '/about', label: 'About' },
   { href: '/contact', label: 'Contact' },
+  { href: '/guides', label: 'All guides A–Z' },
+  { href: '/search', label: 'Search' },
 ];
 
 export function Header() {
   return (
-    <header>
+    <>
+    <header id="top">
       <a href="#main" className="skip">Skip to content</a>
       <div className="masthead">
         <div className="container">
@@ -78,7 +81,9 @@ export function Header() {
           </nav>
         </div>
       </div>
-      <MainNav menu={menuData()} links={UTILITY_LINKS} />
     </header>
+    {/* Outside <header> so it can stay pinned while the page scrolls. */}
+    <MainNav menu={menuData()} links={UTILITY_LINKS} />
+    </>
   );
 }

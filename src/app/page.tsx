@@ -8,6 +8,7 @@ import { CATEGORIES, NAV_LABEL, pagesIn, publishedPages } from '@/lib/site';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
 import { summary } from '@/lib/summary';
+import { PrinciplesBand } from '@/components/Trust';
 
 export const metadata = pageMeta({ title: `${SITE.name}: HVAC, Airflow & Ventilation Engineering`, description: SITE.description, path: '/' });
 
@@ -161,6 +162,8 @@ export default function Home() {
         <div className="grid4">{LIBRARY.map((u) => <PageCard key={u} url={u} compact />)}</div>
         <p style={{ marginTop: 18 }}><Link className="more" href="/resources">Full engineering library →</Link></p>
       </section>
+
+      <PrinciplesBand />
     </>
   );
 }

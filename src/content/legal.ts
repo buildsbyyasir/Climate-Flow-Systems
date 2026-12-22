@@ -3,7 +3,7 @@
  * engineering team, contact email contact@climateflowsystems.com, no public location or street address.
  */
 const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'contact@climateflowsystems.com';
-const UPDATED = 'December 20, 2026';
+const UPDATED = 'December 22, 2026';
 
 export type LegalPage = { title: string; description: string; sections: { h: string; p: string[] }[] };
 

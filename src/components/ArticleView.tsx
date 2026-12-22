@@ -8,10 +8,11 @@ import { PAGE_IMAGES } from '@/content/images';
 import { BASE, Linker } from '@/lib/autolink';
 import { variant } from '@/lib/summary';
 import { FaqList, Formula, RefList, SourceTag } from './ContentParts';
+import { PageCard } from './PageCard';
 
 /** Section ids, made unique so two sections with the same id never break anchors. */
 export function headingIds(blocks: Block[]): Map<number, string> {
-  const used = new Set<string>(['faq', 'key-takeaways', 'references', 'comments-h', 'formula', 'example', 'assumptions']);
+  const used = new Set<string>(['faq', 'key-takeaways', 'references', 'comments-h', 'formula', 'example', 'assumptions', 'keep-h', 'top', 'main']);
   const out = new Map<number, string>();
   blocks.forEach((b, i) => {
     if (b.type !== 'h2') return;
@@ -65,6 +66,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
         )}
         <RefList refs={a.references} />
         <AdSlot />
+        <KeepReading path={path} exclude={a.related.map((r) => r.href)} />
         {a.comments && <Comments path={path} />}
       </article>
       <aside>
@@ -83,17 +85,23 @@ export function RelatedBox({ links, title = 'Related tools & guides' }: { links:
 }
 
 /** Up to four other guides from the same section, favouring pages that are linked least elsewhere. */
-export function SectionBox({ path, exclude }: { path: string; exclude: string[] }) {
+function sectionPicks(path: string, exclude: string[]) {
   const me = pageByUrl(path);
-  if (!me) return null;
-  const s = subcategory(me.category, me.subcategory);
+  if (!me) return [];
   const all = pagesIn(me.category, me.subcategory)
     .filter((p) => p.published && p.url !== path && !exclude.includes(p.url))
     .sort((x, y) => (BASE.get(x.url) ?? 0) - (BASE.get(y.url) ?? 0) || y.volume - x.volume);
   // Two least-linked pages, then two more chosen by a stable rotation so every sibling gets linked from somewhere.
   const rest = all.slice(2);
   const h = [...path].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) >>> 0, 7);
-  const list = [...all.slice(0, 2), ...rest.map((_, i) => rest[(h + i) % rest.length]).slice(0, 2)];
+  return [...all.slice(0, 2), ...rest.map((_, i) => rest[(h + i) % rest.length]).slice(0, 2)];
+}
+
+export function SectionBox({ path, exclude }: { path: string; exclude: string[] }) {
+  const me = pageByUrl(path);
+  if (!me) return null;
+  const s = subcategory(me.category, me.subcategory);
+  const list = sectionPicks(path, exclude);
   if (!list.length || !s) return null;
   return (
     <div className="sidebox">
@@ -101,6 +109,23 @@ export function SectionBox({ path, exclude }: { path: string; exclude: string[] 
       <ul>{list.map((p) => <li key={p.url}><Link href={p.url}>{p.title.split(':')[0]}</Link></li>)}</ul>
       <Link href={`/${me.category}/${me.subcategory}`} className="sidebox-all">All {s.name} guides →</Link>
     </div>
+  );
+}
+
+/** End-of-article cards: three more guides the sidebar does not already show, from this section first, then this topic. */
+export function KeepReading({ path, exclude }: { path: string; exclude: string[] }) {
+  const me = pageByUrl(path);
+  if (!me) return null;
+  const shown = new Set([path, ...exclude, ...sectionPicks(path, exclude).map((p) => p.url)]);
+  const pick = (list: ReturnType<typeof pagesIn>) => list.filter((p) => p.published && !shown.has(p.url) && !p.url.startsWith('/tools/')).sort((x, y) => y.volume - x.volume);
+  const urls = [...pick(pagesIn(me.category, me.subcategory)), ...pick(pagesIn(me.category).filter((p) => p.subcategory !== me.subcategory))].map((p) => p.url);
+  const list = [...new Set(urls)].slice(0, 3);
+  if (list.length < 3) return null;
+  return (
+    <section className="keep" aria-labelledby="keep-h">
+      <h2 id="keep-h">Keep reading</h2>
+      <div className="keep-grid">{list.map((u) => <PageCard key={u} url={u} />)}</div>
+    </section>
   );
 }
 

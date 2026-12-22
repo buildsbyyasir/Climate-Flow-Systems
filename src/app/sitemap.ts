@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   entries.set('/', latest(all));
   entries.set('/tools', latest(all.filter((u) => u.startsWith('/tools/'))));
   entries.set('/resources', latest(all.filter((u) => u.startsWith('/resources/'))));
+  entries.set('/guides', latest(all));
   for (const c of CATEGORIES) {
     const inCat = pagesIn(c.slug).filter((p) => p.published).map((p) => p.url);
     if (inCat.length) entries.set(`/${c.slug}`, latest(inCat));

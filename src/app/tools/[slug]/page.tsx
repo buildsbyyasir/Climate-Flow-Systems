@@ -1,6 +1,6 @@
 import { notFound } from 'next/navigation';
 import { FaqList, Formula, RefList } from '@/components/ContentParts';
-import { Blocks, RelatedBox, SectionBox } from '@/components/ArticleView';
+import { Blocks, RelatedBox, SectionBox, headingIds } from '@/components/ArticleView';
 import { PAGE_IMAGES } from '@/content/images';
 import { variant } from '@/lib/summary';
 import { AdSlot } from '@/components/AdSlot';
@@ -39,10 +39,22 @@ export default async function ToolPage({ params }: P) {
           <ToolForm slug={t.slug} />
           {t.keyPoints && t.keyPoints.length > 0 && (
             <section className="keypoints" aria-labelledby="key-takeaways">
-              <h2 id="key-takeaways">Key takeaways</h2>
+              <h2 id="key-takeaways"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z" /></svg>Key takeaways</h2>
               <ul>{t.keyPoints.map((k) => <li key={k}>{k}</li>)}</ul>
             </section>
           )}
+          {(() => {
+            const gids = t.guide ? headingIds(t.guide) : new Map<number, string>();
+            const items = [{ id: 'formula', text: 'Formula' }, { id: 'example', text: 'Worked example' }, { id: 'assumptions', text: 'Assumptions and limits' },
+              ...(t.guide ?? []).flatMap((b, i) => (b.type === 'h2' ? [{ id: gids.get(i)!, text: b.text }] : [])),
+              ...(t.faqs?.length ? [{ id: 'faq', text: 'FAQs' }] : [])];
+            return items.length > 4 ? (
+              <nav className={`toc${items.length > 7 ? ' toc-2' : ''}`} aria-label="On this page">
+                <h2>On this page</h2>
+                <ol>{items.map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}</ol>
+              </nav>
+            ) : null;
+          })()}
           <h2 id="formula">Formula</h2>
           <Formula lines={t.formula} />
           <p>{t.explanation}</p>

@@ -42,7 +42,7 @@ export default async function Search({ searchParams }: P) {
       </form>
       {raw && <p className="search-count">{results.length === 0 ? 'No published page matches these words yet.' : `${results.length} ${results.length === 1 ? 'page' : 'pages'} found`}</p>}
       {(!raw || results.length === 0) && (
-        <p className="search-suggest">Common searches: {SUGGEST.map((s, i) => <span key={s}>{i > 0 && ', '}<Link href={`/search?q=${encodeURIComponent(s)}`}>{s}</Link></span>)}. You can also browse the <Link href="/tools">calculators</Link> and the <Link href="/resources">Engineering Library</Link>.</p>
+        <p className="search-suggest">Common searches: {SUGGEST.map((s, i) => <span key={s}>{i > 0 && ', '}<Link href={`/search?q=${encodeURIComponent(s)}`}>{s}</Link></span>)}. You can also browse the <Link href="/tools">calculators</Link>, the <Link href="/resources">Engineering Library</Link> or <Link href="/guides">every guide A–Z</Link>.</p>
       )}
       <ol className="results">
         {results.map(({ p }) => {

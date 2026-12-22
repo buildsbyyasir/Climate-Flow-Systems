@@ -4,6 +4,7 @@ import Script from 'next/script';
 import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
+import { BackToTop } from '@/components/BackToTop';
 import { JsonLd } from '@/components/JsonLd';
 import { INDEXABLE, SITE } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
@@ -33,6 +34,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Header />
         <main id="main">{children}</main>
         <Footer />
+        <BackToTop />
         {ADSENSE && (
           <Script id="adsense" async strategy="afterInteractive" crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}`} />
         )}
