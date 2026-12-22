@@ -8,7 +8,7 @@ export const NEW1: Record<string, Article> = {
     seoTitle: 'AC Replacement Cost in 2026: What a New AC Unit Costs',
     title: 'AC Replacement Cost in 2026: What a New Central Air Conditioner Costs, What Drives the Price, and How to Compare Quotes',
     description: 'What AC replacement costs in 2026: prices by size and efficiency tier, what drives a quote, repair vs replace, the end of the 25C tax credit, and comparing quotes.',
-    badge: 'Cost Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Cost Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Replacing a central air conditioner is one of the larger home repair bills, and published price ranges vary enormously — from about $3,500 to $15,000 or more. That spread is not random. It comes from system size, efficiency tier, whether the indoor coil and refrigerant lines are replaced, how hard the installation is, local labor rates and the shift to new refrigerants. This guide pulls together what current price guides report, explains each cost driver in engineering terms, and gives you a way to judge whether a quote is reasonable.',
     keyPoints: [
       '2026 price guides commonly put a like-for-like central AC replacement at roughly $3,500–$9,500, with high-efficiency variable-speed systems reaching $11,000–$15,000.',
@@ -131,7 +131,7 @@ export const NEW1: Record<string, Article> = {
       { q: 'How long should a new AC last?', a: 'Commonly 15–20 years with maintenance.' },
     ],
     references: ['AllBetter, Central AC Replacement Cost by Tonnage & SEER2 (2026)', 'TradesQuote, Central Air Installation Cost in 2026', 'Nearbyhunt, AC Replacement Cost 2026', 'Pipeline, 2026 AC Replacement Costs', 'IRS, FAQs on modification of section 25C under Public Law 119-21 (One, Big, Beautiful Bill Act)', 'ACCA Manual J and Manual S'],
-    related: [{ href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, EER2 & HSPF2' }, { href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }],
+    related: [{ href: '/heating-cooling/sizing-costs/central-air-installation-cost', label: 'Central Air Installation Cost' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, EER2 & HSPF2' }, { href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }],
   },
 
   '/indoor-air-quality/air-purifiers/air-purifier-for-allergies': {

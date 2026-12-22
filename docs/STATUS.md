@@ -68,3 +68,8 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Computed data (CoolProp, IFGC Eq. 4-1, psychrometrics) is labeled as computed on every table and chart.
 - Inventory volumes and KD taken from the cleaned keyword file; overlapping keywords removed from older pages; encapsulation page refocused.
 - Not done (not authorized): domain cutover, DNS changes, ALLOW_INDEXING.
+
+## 2026-12-22 — Keyword-gap List B (10 pages, batches 32–33)
+- New pages: does hot water freeze faster, heater for a large room, solar insolation, battery and non-electric heaters, HVAC service valves, Clausius–Clapeyron equation, power vent vs direct vent water heaters, central air installation cost, thermocouples, anemometers. Plus an RTU section and FAQ on the packaged-unit page.
+- Each page: 1,820+ words by the site counter (2,085–2,352 rendered), diagram or chart, takeaways, callouts, FAQs, references, FLUX photo with responsive sizes.
+- Inventory volumes and KD from the cleaned keyword file; overlaps removed from two older pages.

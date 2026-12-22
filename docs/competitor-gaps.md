@@ -583,3 +583,22 @@ Built from keywords in the cleaned keyword file that competitors rank for and th
 | /resources/pressure-enthalpy-diagram | Static chart images | Computed R-410A P-h diagram and cycle, COP vs condensing/evaporating temperature, refrigerant comparison, fault patterns |
 
 Keyword cannibalization fixed at the same time: the crawl space encapsulation page was refocused on encapsulation (vapor barrier and dehumidifier keywords moved to the new dedicated pages), and older pages that shared a primary keyword now link to the dedicated page.
+
+## Batches 32–33 — keyword-gap pages (List B, 10 pages) — 2026-12-22
+
+Chosen from List B by HVAC relevance and keyword-file volume. Dropped: "flange size" (the keywords are breast-pump flanges), heated mats (brand terms). RTU keywords went into a new section on the packaged-unit page instead of a separate page.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /resources/does-hot-water-freeze-faster | Pop-science answers with no data | Burridge & Linden 2016 and Kumar & Bechhoefer 2020 evidence, heat-removal table, computed freezing times, 20°F pipe threshold, 9% ice expansion |
+| /heating-cooling/space-heaters/heater-for-large-room | "Best heater" lists that ignore the 1,500 W limit | Room heat-loss method with two computed rooms, heater type table, running cost incl. heat pump, NFPA safety data, load-reduction steps |
+| /resources/solar-insolation | Dictionary definitions | Units and conversions, computed top-of-atmosphere insolation by latitude, NASA energy budget, SHGC window gain example, overhang geometry |
+| /heating-cooling/space-heaters/battery-powered-heater | Product listings that oversell battery heat | Battery runtime table, heat-the-person approach, fuel heater comparison with run times, IFGC 621 and CPSC ODS rules, outage plan |
+| /hvac-equipment/coils-refrigerant/service-valves | Short tech-school notes | Front- vs back-seating valves, position table, king/queen valves, cap and core sealing (Allied/Fujitsu), evacuation and pump-down, leak checks, locking caps |
+| /resources/clausius-clapeyron-equation | Textbook derivations without checks | Equation tested against CoolProp water data, 7%/°C rule, boiling point at altitude, dew point method, Magnus formula, refrigerant breakdown with Z values |
+| /heating-cooling/hvac-basics/power-vent-vs-direct-vent-water-heater | Manufacturer blurbs | Four venting families, side-by-side table, backdrafting explanation, replacement checklist, safety signs |
+| /heating-cooling/sizing-costs/central-air-installation-cost | Single headline numbers | Seven 2026 published ranges side by side, cost components, Manual J sizing, SEER2 rules, 25C ending, computed operating cost by SEER2, quote checklist |
+| /hvac-equipment/instruments/thermocouple | Generic sensor pages | NIST outputs, ASTM E230 tolerances, pilot thermocouple and 750 mV thermopile values, cold-junction worked example, test and replacement steps |
+| /hvac-equipment/instruments/anemometer | Weather-instrument definitions | HVAC types table, grille Ak method, duct traverse rules, field accuracy, face velocity and standard-air corrections, common mistakes |
+
+Overlapping keywords were removed from the space heater buying guide and the valve Cv page, and older related pages now link to the new ones.

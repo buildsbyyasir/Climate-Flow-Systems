@@ -8,7 +8,7 @@ export const RES2: Record<string, Article> = {
     seoTitle: 'Vapor Pressure of Water Table: psia, in. Hg, kPa by Temperature',
     title: 'Vapor Pressure of Water Table (0°F to 212°F): Saturation Pressure in psia, inches of Mercury and kPa, With Humidity Ratio, Dew Point and HVAC Uses',
     description: 'Saturation vapor pressure of water from 0°F to 212°F in psia, in. Hg and kPa, with grains of moisture at saturation, formulas, dew point and HVAC uses.',
-    badge: 'Reference Chart', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Reference Chart', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The saturation vapor pressure of water is the pressure of water vapor when it is in balance with liquid water or ice at a given temperature. It rises steeply with temperature, and it sits behind almost every moisture calculation in HVAC: relative humidity, dew point, humidity ratio, condensation on cold surfaces, dehumidifier sizing and drying. This reference gives a computed table from 0°F to 212°F, explains how to use it, shows the formulas that connect vapor pressure to humidity, and works through common HVAC examples.',
     keyPoints: ['Saturation vapor pressure depends only on temperature, and roughly doubles for every 20°F rise in the HVAC range.', 'Relative humidity = actual vapor pressure ÷ saturation vapor pressure at the air temperature.', 'The dew point is the temperature whose saturation vapor pressure equals the air’s actual vapor pressure.', 'Humidity ratio W = 0.622 × pw ÷ (p − pw); multiply by 7,000 for grains per pound of dry air.', 'Below 32°F, values over ice are lower than over supercooled water; frost-point and dew-point calculations differ.'],
     blocks: [
@@ -62,7 +62,7 @@ export const RES2: Record<string, Article> = {
       { q: 'Is vapor pressure over ice different?', a: 'Yes, it is lower than over supercooled water at the same temperature.' },
     ],
     references: ['CoolProp 8.1, IAPWS-IF97 water properties (computed values)', 'Buck, A. L. (1981, updated 1996), equations for saturation vapor pressure', 'NSF NCAR Earth Observing Laboratory, Water Vapor Pressure Formulations (Vömel)', 'ASHRAE Handbook—Fundamentals, Chapter 1: Psychrometrics'],
-    related: [{ href: '/climate-moisture/humidity/dew-point-vs-relative-humidity', label: 'Dew Point vs Relative Humidity' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
+    related: [{ href: '/resources/clausius-clapeyron-equation', label: 'Clausius-Clapeyron Equation' }, { href: '/climate-moisture/humidity/dew-point-vs-relative-humidity', label: 'Dew Point vs Relative Humidity' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/resources/properties-of-air', label: 'Properties of Air' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
   },
   '/resources/refrigerant-types': {
     seoTitle: 'Refrigerant Types Chart: R-410A, R-454B, R-32, R-22, R-290',
