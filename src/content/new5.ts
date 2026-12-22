@@ -502,7 +502,7 @@ export const NEW5: Record<string, Article> = {
       { q: 'Did room AC efficiency standards change in 2026?', a: 'Yes; DOE’s amended standards apply to room ACs manufactured on or after May 26, 2026.' },
     ],
     references: ['ENERGY STAR, room air conditioner sizing guide', 'US DOE, Energy Conservation Standards for Room Air Conditioners (final rule, 2023)', 'US DOE, test procedure for room air conditioners (Appendix F)', 'Appliance Standards Awareness Project, room air conditioners', 'Manufacturer installation manuals'],
-    related: [{ href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/ac-without-outdoor-unit', label: 'AC Without an Outdoor Unit' }],
+    related: [{ href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/ac-without-outdoor-unit', label: 'AC Without an Outdoor Unit' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
   },
 
   '/hvac-equipment/air-handlers/air-handler': {

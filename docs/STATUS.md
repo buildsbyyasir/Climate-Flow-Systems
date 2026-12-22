@@ -1,5 +1,13 @@
 # Work log
 
+## 2026-12-22 — Batch 39: 10 more Tier 2 keyword-gap pages
+
+- New pages: waste oil heaters, RV HVAC, cove heaters, crawl space heaters, water heater earthquake straps, boiler pressure reducing valves, boiler zone valves, balancing valves, glycol antifreeze, pipe flange sizes. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
+- Sources include 40 CFR 279, UL 296A, NFPA 31, manufacturer manuals and spec sheets (EnergyLogic, EconoHeat, Lanair, Advent, Furrion, King, Marley/Qmark, Indeeco, Watts, Bell & Gossett, Taco, Resideo/Honeywell), Cummins and Camping World RV power data, IRC R408.3 and M1305.1.4, IPC 305.4 and 608, NEC 210.8 and Article 424, CPC 507.2, CCR Title 25 §4100, DSA bracing guidelines, ASHRAE 55 and 111, CoolProp glycol data, ASME B16.5.
+- Older pages: 22 now link to the new ones.
+- Checks on a local production build: 68 tests pass, typecheck 0 errors, lint clean, 401 pages return 200, 0 broken links.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1). Email still cannot receive mail (null MX).
+
 ## 2026-12-22 — Batch 38: 10 more Tier 2 keyword-gap pages
 
 - New pages: portable gas heaters, basement insulation, car air purifiers, atmospheric water generators, radiant heat panels, commercial dehumidifiers, hot water recirculation pumps, hoop stress, Manning’s equation, types of pipes. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.

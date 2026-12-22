@@ -357,4 +357,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/resources/hoop-stress': ['hoop stress', 'Barlow', 'circumferential stress'],
   '/resources/mannings-equation': ['Manning’s equation', 'Manning equation', 'gravity flow', 'open-channel flow'],
   '/resources/types-of-pipes': ['types of pipe', 'pipe materials', 'PEX tubing', 'CPVC'],
+  // Batch 39
+  '/heating-cooling/furnaces/waste-oil-heater': ['waste oil heater', 'waste oil furnace', 'used oil heater', 'waste oil heaters'],
+  '/heating-cooling/air-conditioners/rv-air-conditioner': ['RV air conditioner', 'RV rooftop air conditioner', 'RV HVAC'],
+  '/heating-cooling/space-heaters/cove-heater': ['cove heater', 'cove heaters'],
+  '/climate-moisture/crawl-basement/crawl-space-heater': ['crawl space heater', 'heat a crawl space', 'crawl space heaters'],
+  '/heating-cooling/hvac-basics/water-heater-earthquake-straps': ['earthquake straps', 'seismic straps', 'water heater straps'],
+  '/hvac-equipment/pumps-piping/boiler-pressure-reducing-valve': ['boiler fill valve', 'pressure reducing valve', 'feed water pressure regulator', 'fill pressure'],
+  '/heating-cooling/boilers-radiant/zone-valves': ['zone valve', 'zone valves', 'end switch'],
+  '/hvac-equipment/pumps-piping/balancing-valves': ['balancing valve', 'balancing valves', 'circuit setter'],
+  '/heating-cooling/boilers-radiant/glycol-antifreeze': ['glycol', 'propylene glycol', 'glycol antifreeze', 'antifreeze'],
+  '/resources/pipe-flange-sizes': ['pipe flange', 'pipe flanges', 'Class 150 flange', 'flange sizes'],
 };

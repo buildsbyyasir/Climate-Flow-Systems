@@ -400,7 +400,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'How much electricity does a portable AC use?', a: 'Roughly SACC divided by CEER; an 8,000 Btu/h unit with CEER 8 draws about 1,000 W.' },
     ],
     references: ['10 CFR Part 430, Subpart B, Appendix CC — uniform test method for portable air conditioners', 'US DOE, portable air conditioner test procedure final rules (2016, 2023)', 'ANSI/AHAM PAC-1, portable air conditioner performance standard', 'Midea, Energy Rating Information on SACC', 'ASHRAE Handbook — Fundamentals, infiltration'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
+    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
   },
 
   '/heating-cooling/sizing-costs/heat-pump-cost': {

@@ -217,7 +217,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'Is a mini-split better than zoning?', a: 'For one problem room, often; for whole-house control with good ducts, zoning can work well.' },
     ],
     references: ['Center for Energy and Environment, Energy Savings from Residential Zoned Air Distribution Systems', 'ACCA Manual Zr, Residential Zoning', 'US DOE, Guide to Home Heating and Cooling (zoning section)', 'Manufacturer zoning installation guides'],
-    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }],
+    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }, { href: '/heating-cooling/boilers-radiant/zone-valves', label: 'Boiler Zone Valves' }],
   },
 
   '/heating-cooling/hvac-basics/types-of-hvac-systems': {

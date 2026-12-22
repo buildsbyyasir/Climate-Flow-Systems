@@ -660,3 +660,20 @@ Keyword ownership moved to the new pages: "room temp in celsius" (from temperatu
 | /resources/types-of-pipes | Shallow material lists | At-a-glance table, copper, PEX, CPVC/PVC, DWV, steel, gas piping, hydronic and steam, sprinkler, process piping, expansion by material, legacy materials, selection steps |
 
 Keyword ownership moved to the new pages: "commercial dehumidifier" (from the dehumidifier buying guide), "tankless water heater circulation pump" (from tankless maintenance), four Manning keywords (from the Darcy–Weisbach calculator). The garage heater page now covers "natural gas garage heater" and "LP gas garage heater" in its gas heater section.
+
+## Batch 39 — Tier 2 keyword-gap pages (10 pages) — 2026-12-22
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/furnaces/waste-oil-heater | Product pages that skip the rules and the oil supply question | 40 CFR 279.23 conditions, 1,000 ppm halogen presumption, allowed fuels table, published firing rates, computed share of a shop’s season covered by its own oil, UL 296A and NFPA 31, maintenance table |
+| /heating-cooling/air-conditioners/rv-air-conditioner | Scattered forum answers on amps and generators | 30 A vs 50 A power, published running and start-up currents, load-stacking table, generator sizing steps, computed battery draw and run time, furnace and heat pump options, troubleshooting |
+| /heating-cooling/space-heaters/cove-heater | Short product listings | How cove heaters work, model sizes, manufacturer clearance comparison, computed watts per room and per 20 A circuit (NEC 424), ASHRAE 55 radiant limit, running cost, install steps |
+| /climate-moisture/crawl-basement/crawl-space-heater | Product lists that ignore code and CO risk | When heat is needed, IRC R408.3 options with computed cfm, safe and unsafe heater types, appliance access rule, IPC freeze rule, NEC GFCI rule, layered freeze protection, computed running cost |
+| /heating-cooling/hvac-basics/water-heater-earthquake-straps | Kit instructions only | CPC 507.2, Title 25, IRC seismic provisions and Washington force rule, computed tank weights, strap zones by tank height, straps by tank size, fasteners table, install steps, inspector findings |
+| /hvac-equipment/pumps-piping/boiler-pressure-reducing-valve | Brief product pages | Published settings for Watts, B&G, Taco, Resideo valves, fill pressure formula with computed table, expansion tank and relief interaction, backflow rules, troubleshooting table, steam note |
+| /heating-cooling/boilers-radiant/zone-valves | Wiring forum posts | V8043 specifications, 2-, 3- and 4-wire types, computed transformer load and Cv pressure drop, bypass need, valves vs circulators, troubleshooting, manifold actuators, priority |
+| /hvac-equipment/pumps-piping/balancing-valves | Manufacturer manuals only | Valve types, Q = Cv√ΔP with worked values, installation for accuracy, proportional balancing steps, computed Cv sizing table, automatic and PICV comparison, common problems |
+| /heating-cooling/boilers-radiant/glycol-antifreeze | Generic freeze tables | CoolProp-computed freeze points, densities and flow penalties, why density hydrometers mislead for PG, freeze vs burst, expansion, top-up formula, testing schedule, backflow and makeup |
+| /resources/pipe-flange-sizes | Bare dimension charts | Full Class 150 chart, Class 300 sizes, Group 1.1 ratings, types and facings, computed bolt-circle factors for field measurement, other standards and cast iron warning, bolting |
+
+Keyword ownership moved to the new pages: "waste oil heater" (from the garage heater page), "boiler pressure reducing valve" (from how boilers work), "balancing valves", "balancing valve" and "circuit setter" (from hydronic heating). Some "flange size" searches are about breast pump flanges; the page targets pipe flange intent only.
