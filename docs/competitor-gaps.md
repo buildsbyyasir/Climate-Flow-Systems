@@ -531,3 +531,13 @@ Competitor and reference pages seen in this batch's searches: brand-ownership ro
 | /hvac-equipment/controls/hvac-wiring-diagram | Thermostat color charts only | Line vs low voltage, Class 2 limits, VA budget, ladder symbols, sequences, furnace-AC and heat pump wiring, voltage-drop chart, troubleshooting steps |
 | /resources/valve-flow-coefficient-cv | Definitions without HVAC sizing | Cv/Kv formulas, pressure drop tables and chart, zone valve and balancing examples, glycol SG, valve authority, series/parallel Cv, selection steps |
 | /hvac-equipment/coils-refrigerant/refrigerant-line-set | Generic size charts | Manufacturer size table, computed suction velocities, long line rules from Goodman and Daikin, liquid charge per foot chart, insulation, reuse checklist |
+
+## Batch 28 (73-page plan, pages 71–73)
+
+Competitor and reference pages seen in this batch's searches: manufacturer and retailer comparisons (Carrier, Bryant, Lennox, Trane, HVAC.com, Angi, HomeGuide, Fixr, Dead River), DOE furnace and boiler standards pages, Federal Register notices and trade coverage of the 2021 boiler standards and the withdrawn 2023 proposal, ENERGY STAR furnace and boiler criteria, IAPWS, ASME, NIST and Springer steam table references, and thermal expansion references (HyperPhysics, Engineering ToolBox, Engineers Edge, ASPE handbook excerpts, Spears/Harvel, Charlotte Pipe, Asahi/America). The second column lists what was missing from those results; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/boilers-radiant/boiler-vs-furnace | Pros/cons lists with outdated boiler standards and no distribution math | Current 2021 boiler minimums and ENERGY STAR levels with chart, withdrawn 2023 proposal, AFUE × distribution efficiency table, cooling and switching guidance, zoning, operating cost |
+| /resources/steam-tables | Printed-table scans or calculators without HVAC context | Computed I-P tables by temperature and psig, SI table, superheated values, quality formulas, condensate, flash steam, humidifier and altitude examples, IAPWS history |
+| /resources/thermal-expansion | Coefficient lists without pipe or water consequences | Sourced coefficient table with ranges, expansion per 100 ft chart, worked CPVC and copper examples, water expansion table and chart, restrained stress, accommodation methods, design checklist |
