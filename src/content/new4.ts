@@ -231,7 +231,7 @@ export const NEW4: Record<string, Article> = {
       { q: 'Can I add a humidifier to a heat pump?', a: 'Yes, but evaporative units produce less with cooler heat pump air; fan-powered or steam units are often preferred.' },
     ],
     references: ['Carrier and Bryant, whole-house humidifier types and published outputs', 'University of Minnesota Extension, indoor humidity and window condensation guidance', 'US EPA, A Brief Guide to Mold, Moisture and Your Home', 'ASHRAE Handbook — HVAC Systems and Equipment, Humidifiers chapter', 'Manufacturer installation manuals'],
-    related: [{ href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier', label: 'Ultrasonic vs Evaporative' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }],
+    related: [{ href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier', label: 'Ultrasonic vs Evaporative' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidifiers/humidifier-filter-replacement', label: 'Humidifier Filter Replacement' }],
   },
 
   '/climate-moisture/humidifiers/humidifier-buying-guide': {
@@ -363,7 +363,7 @@ export const NEW4: Record<string, Article> = {
       { q: 'What causes white dust from a humidifier?', a: 'Minerals in tap water released by ultrasonic or impeller units.' },
     ],
     references: ['US EPA, Use and Care of Home Humidifiers (Indoor Air Facts)', 'US Consumer Product Safety Commission, dirty humidifiers guidance', 'Mayo Clinic, Humidifiers: Ease skin, breathing symptoms', 'US EPA, A Brief Guide to Mold, Moisture and Your Home', 'Manufacturer owner’s manuals'],
-    related: [{ href: '/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier', label: 'Ultrasonic vs Evaporative' }, { href: '/climate-moisture/humidifiers/whole-house-humidifier', label: 'Whole-House Humidifiers' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }],
+    related: [{ href: '/climate-moisture/humidifiers/ultrasonic-vs-evaporative-humidifier', label: 'Ultrasonic vs Evaporative' }, { href: '/climate-moisture/humidifiers/whole-house-humidifier', label: 'Whole-House Humidifiers' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }, { href: '/climate-moisture/humidifiers/humidifier-filter-replacement', label: 'Humidifier Filter Replacement' }],
   },
 
   '/hvac-troubleshooting/heating-problems/furnace-not-working': {

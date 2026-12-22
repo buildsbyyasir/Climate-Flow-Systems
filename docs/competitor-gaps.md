@@ -624,3 +624,22 @@ Chosen from the keyword files by volume and difficulty after a gap check against
 | /indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms | Simplified "photoelectric is better" claims | NIST TN 1455 findings, nuisance-alarm data, NFPA 72 kitchen distances, 2024 UL 217 8th edition, label reading, dual-sensor alarms, accessibility, disposal |
 
 To avoid two pages competing for one search: the efficiency-ratings page now targets heating-efficiency keywords and links to the new AC page; the blower-motor page title drops "Costs" and links to the cost page; older related pages link to the new ones.
+
+## Batch 37 — Tier 2 keyword-gap pages (10 pages) — 2026-12-22
+
+Tier 2 topics were rechecked against existing page assignments before writing. Topics whose keywords already belong to a published page (gas laws, gas constant, WBGT, plate heat exchangers, refrigerator cycle, progressive cavity and AODD pumps, humidity for sleeping, DIY humidifiers, heaters for power outages, the most efficient space heater, small space heaters, thermal energy) will become sections of those pages instead of new pages.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /resources/states-of-matter | Classroom definitions | Particle-level comparison table, six changes of state, sublimation and deposition with CO₂ and frost examples, computed heating-curve energy, triple points, HVAC uses |
+| /resources/freezing-point-of-water | One-line answers | Supercooling, pressure effect, freezing-point depression with formula, NOAA seawater value, computed freezing times, 9% expansion and pipe risk, HVAC freeze points |
+| /resources/boiling-point-of-water | Single number with no context | Computed boiling-point table to Everest, weather effect, pressure cooker table, water heater superheating and T&P valves, boiling points of refrigerants |
+| /resources/room-temperature | Vague 68–72°F answers | Sourced definitions (WHO, IUPAC, NIST, ISO 1, ISO 291, USP CRT and the 2026 proposal), ASHRAE 55 comfort factors, measurement method |
+| /heating-cooling/sizing-costs/hvac-system-replacement-cost | Single headline prices | Six 2026 published ranges side by side, cost by home size and system type, 3-ton system, computed operating savings, repair-or-replace and buying steps |
+| /climate-moisture/dehumidifiers/dehumidifier-drain-hose | Short how-to posts | Gravity vs pump vs external pump, manufacturer lift limits (GE, Haier, Hisense), IMC 307.2.2 slope table, bucket fill times, troubleshooting table |
+| /hvac-equipment/coils-refrigerant/r600a-refrigerant | Product listings | CoolProp property comparison with R-134a, A3 flammability, EPA SNAP 57 g → 150 g history, venting exemption, Technology Transitions GWP limit, service steps, R-600 vs R-600a |
+| /heating-cooling/space-heaters/ceramic-heater | “Best ceramic heater” lists | How PTC barium titanate elements self-regulate, efficiency myth, computed running cost, sizing and circuit limits, NFPA 2020–2024 fire data, safety features |
+| /climate-moisture/humidifiers/humidifier-filter-replacement | Generic “every 1–3 months” | Manufacturer intervals (AprilAire, Carrier, AIRCARE, Levoit), computed mineral load by water hardness, EPA cleaning schedule, dehumidifier filter care |
+| /ventilation/fundamentals/why-does-hot-air-rise | Simple “heat rises” answers | Computed air densities, buoyancy force, humid vs dry air, stratification and ASHRAE 55 limit, computed stack pressures, fixes for uneven floors |
+
+Keyword ownership moved to the new pages: "room temp in celsius" (from temperature conversion), "what is ambient temperature" (from heat vs temperature), "humidifier filters" and "filter in humidifier" (from the humidifier buying guide), "dehumidifier for basement with drain hose" (from the basement dehumidifier page). The water heater troubleshooting page now covers "TPR valve" wording instead of a separate page.

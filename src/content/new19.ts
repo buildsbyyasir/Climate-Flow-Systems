@@ -209,7 +209,7 @@ export const NEW19: Record<string, Article> = {
       { q: 'What is R-600a refrigerant used for?', a: 'Mainly household refrigerators and freezers, which hold a small factory-sealed charge of 150 grams or less per circuit under UL 60335-2-24.' },
     ],
     references: ['US EPA, Technology Transitions rules and fact sheets (2023–2026)', 'Federal Register, 88 FR 2023-28500 interim final rule', 'US EPA, Technology Transitions Reconsideration Final Rule (May 2026)', 'ASHRAE Standard 34, Designation and Safety Classification of Refrigerants', 'UL 60335-2-40'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/r600a-refrigerant', label: 'R-600a Refrigerant' }],
   },
 
   '/airflow-ducts/static-pressure/air-balancing': {
@@ -329,7 +329,7 @@ export const NEW19: Record<string, Article> = {
       { q: 'How much does air balancing cost?', a: 'Usually a few hours of skilled labor; costs vary by region and system size.' },
     ],
     references: ['ACCA Manual D, Residential Duct Systems', 'ACCA Standard 5, HVAC Quality Installation Specification', 'NEBB Procedural Standards for TAB', 'AABC National Standards for Total System Balance', 'ASHRAE Handbook — HVAC Applications, Testing, Adjusting and Balancing'],
-    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }],
+    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
   },
 
   '/heating-cooling/air-conditioners/evaporative-cooler': {

@@ -1,5 +1,14 @@
 # Work log
 
+## 2026-12-22 — Batch 37: first 10 Tier 2 keyword-gap pages
+
+- Tier 2 list rechecked against existing page keyword assignments: 39 topics become new pages, 13 become sections in existing pages (to avoid two pages competing for one search).
+- New pages: states of matter, freezing point of water, boiling point of water, room temperature, new HVAC system cost, dehumidifier drain hose, R-600a refrigerant, ceramic space heaters, humidifier filter replacement, why warm air rises. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
+- Sources include IAPWS/CoolProp, NIST, NOAA, USDA FSIS, WHO, IUPAC, ISO, USP, ASHRAE 55, EPA SNAP and Technology Transitions rules, IMC 307, NFPA 2026 heating fire data, EPA humidifier guidance and manufacturer manuals (GE, Haier, Hisense, Honeywell, AprilAire, Carrier, Frigidaire, Danby, Murata).
+- Water heater troubleshooting page: relief-valve section now uses "TPR valve" wording.
+- Checks on a local production build: 68 tests pass, typecheck 0 errors, lint clean, 381 pages return 200, 0 broken links.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1). Email still cannot receive mail (null MX).
+
 ## 2026-12-22 — Batch 36: 13 Tier 1 keyword-gap pages
 
 - New pages (each 1,800+ words, a hero photo, at least one bar or process diagram, highlight callouts, tables, FAQs and named references): water heater not working, tankless maintenance, heat pump vs tankless water heater, furnace leaking water, energy-efficient air conditioners, AC without an outdoor unit, blower motor replacement cost, AC compressor replacement cost, air purifiers for odors, pleated vs fiberglass filters, lower heating and cooling bills, furnace size, ionization vs photoelectric smoke alarms.

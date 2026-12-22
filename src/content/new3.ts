@@ -260,7 +260,7 @@ export const NEW3: Record<string, Article> = {
       { q: 'Why is my basement still damp with a dehumidifier?', a: 'Water intrusion, air leaks, an undersized or cold-frosted unit, or open windows.' },
     ],
     references: ['US DOE dehumidifier test procedure and 2019 standards', 'ENERGY STAR, dehumidifier testing and capacity', 'Green Building Advisor and Journal of Light Construction, basement moisture and ventilation articles', 'US EPA, A Brief Guide to Mold, Moisture and Your Home', 'US EPA, radon testing guidance'],
-    related: [{ href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }],
+    related: [{ href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }, { href: '/tools/dew-point-calculator', label: 'Dew Point Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-drain-hose', label: 'Dehumidifier Drain Hose' }],
   },
 
   '/indoor-air-quality/dust/dust-collection-systems': {

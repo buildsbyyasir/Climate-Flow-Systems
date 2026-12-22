@@ -335,4 +335,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/hvac-basics/lower-heating-cooling-bills': ['lower heating and cooling bills', 'lower your energy bills', 'reduce heating costs', 'cut cooling costs'],
   '/heating-cooling/sizing-costs/furnace-size': ['furnace size', 'size a furnace', 'furnace sizing', 'what size furnace'],
   '/indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms': ['photoelectric smoke alarm', 'photoelectric smoke alarms', 'ionization smoke alarm', 'ionization smoke alarms', 'photoelectric alarm'],
+  // Batch 37
+  '/resources/states-of-matter': ['states of matter', 'changes of state', 'solid to gas', 'change of state'],
+  '/resources/freezing-point-of-water': ['freezing point of water', 'supercooled water', 'water freezes at 32'],
+  '/resources/boiling-point-of-water': ['boiling point of water', 'water boils at', 'boiling point drops'],
+  '/resources/room-temperature': ['normal room temperature', 'controlled room temperature', 'ambient temperature'],
+  '/heating-cooling/sizing-costs/hvac-system-replacement-cost': ['new HVAC system', 'HVAC replacement cost', 'full system replacement', 'replace the whole system'],
+  '/climate-moisture/dehumidifiers/dehumidifier-drain-hose': ['drain hose', 'continuous drainage', 'continuous drain'],
+  '/hvac-equipment/coils-refrigerant/r600a-refrigerant': ['R-600a', 'R600a', 'isobutane'],
+  '/heating-cooling/space-heaters/ceramic-heater': ['ceramic heater', 'ceramic heaters', 'PTC heater', 'ceramic space heater'],
+  '/climate-moisture/humidifiers/humidifier-filter-replacement': ['humidifier filter', 'water panel', 'wick filter', 'humidifier wick'],
+  '/ventilation/fundamentals/why-does-hot-air-rise': ['warm air rises', 'hot air rises', 'thermal stratification', 'warm air is less dense'],
 };

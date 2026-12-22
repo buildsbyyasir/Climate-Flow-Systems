@@ -260,7 +260,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'How long does a furnace last?', a: 'Commonly 15–20 years or more with maintenance.' },
     ],
     references: ['NerdWallet, Cost to Replace a Furnace (citing Angi 2026 data)', 'Angi, How Much Does a New Furnace Cost?', 'Carrier, Gas Furnace Replacement Guide (2026)', 'Green Calculus furnace replacement cost calculator, based on US DOE 2023 furnace rule cost analysis', 'IRS, FAQs on section 25C under Public Law 119-21', 'NFPA 54, National Fuel Gas Code'],
-    related: [{ href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/heating-cooling/sizing-costs/furnace-size', label: 'What Size Furnace Do I Need?' }],
+    related: [{ href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/heating-cooling/sizing-costs/furnace-size', label: 'What Size Furnace Do I Need?' }, { href: '/heating-cooling/sizing-costs/hvac-system-replacement-cost', label: 'New HVAC System Cost' }],
   },
 
   '/heating-cooling/air-conditioners/portable-air-conditioner': {
