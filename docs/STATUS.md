@@ -73,3 +73,13 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - New pages: does hot water freeze faster, heater for a large room, solar insolation, battery and non-electric heaters, HVAC service valves, Clausius–Clapeyron equation, power vent vs direct vent water heaters, central air installation cost, thermocouples, anemometers. Plus an RTU section and FAQ on the packaged-unit page.
 - Each page: 1,820+ words by the site counter (2,085–2,352 rendered), diagram or chart, takeaways, callouts, FAQs, references, FLUX photo with responsive sizes.
 - Inventory volumes and KD from the cleaned keyword file; overlaps removed from two older pages.
+
+## 2026-12-22 — Section upgrades on existing pages (batch 34, no new URLs)
+- AC tonnage: installed cost by size (Fixr and PickHVAC 2026 ranges), computed cost per ton, cost drivers, FAQ.
+- Air filter sizes: six more sizes in the chart, 4-inch depth range corrected to 3.625–3.75 in, computed filter size by system tonnage, FAQ.
+- Ideal gas law: universal gas constant R in ten unit sets (computed from the exact SI value), specific gas constants for air, refrigerants and fuel gases (CoolProp), compressibility check, FAQ.
+- Temperature conversion: kelvin to °F/°C table and "room temperature" definitions (SATP, USP, WHO, Manual J), FAQ.
+- Latent heat: heat of fusion section with units, ice storage and frost examples.
+- Mold in the house: mold foggers section (EPA guidance) and two FAQs.
+- CO vs CO2: formula heading and molecule facts, CO2 blood test note (MedlinePlus).
+- AC blowing warm air: "hot air" wording in title and a start-up FAQ. Dehumidifier for mold: mildew smell FAQ.

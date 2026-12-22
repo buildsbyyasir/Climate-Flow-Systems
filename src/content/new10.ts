@@ -211,7 +211,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'Dehumidifier for Mold Prevention: Settings, Size, Placement',
     title: 'Using a Dehumidifier to Prevent Mold: What Humidity to Target, Sizing, Placement, and Why It Won’t Fix Existing Mold on Its Own',
     description: 'How a dehumidifier prevents mold: target humidity, sizing in current pints, placement in basements and closets, continuous drainage, and handling existing mold.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'Mold needs moisture. Indoors, that usually means a leak, condensation on cool surfaces, or air that stays humid long enough for materials to absorb moisture. A dehumidifier attacks the third cause by keeping the air drier, which also reduces condensation and dampness in materials. It is one of the most effective tools for preventing mold in basements, crawl spaces, closets and humid climates. But it is not a cure for mold that is already growing, and it cannot keep up with liquid water from leaks. This guide explains what humidity to target, how to size and place a dehumidifier for mold prevention, and how it fits into a complete moisture and mold plan.',
     keyPoints: [
       'EPA recommends keeping indoor humidity below 60%, ideally 30–50%; for mold prevention, many experts target about 45–50%.',
@@ -313,6 +313,7 @@ export const NEW10: Record<string, Article> = {
       { q: 'What size dehumidifier do I need for mold in a basement?', a: 'Commonly 30–50 pints under current ratings, more for large or very damp spaces.' },
       { q: 'Should I run a dehumidifier all the time?', a: 'Run it through humid seasons with the humidistat at about 45–50% and continuous drainage.' },
       { q: 'How fast should I dry water damage to prevent mold?', a: 'Within 24–48 hours, per EPA guidance.' },
+      { q: 'Will a dehumidifier get rid of a mildew smell?', a: 'It removes the moisture that lets mildew keep growing, so the smell often fades over days to weeks. It does not remove the source: musty odor that persists once humidity stays below about 50 percent points to growth on fabric, carpet, drywall or inside the HVAC system that must be cleaned or removed.' },
     ],
     references: ['US EPA, A Brief Guide to Mold, Moisture and Your Home', 'US EPA, Mold Cleanup in Your Home', 'US DOE dehumidifier test procedure and 2019 capacity ratings', 'ENERGY STAR dehumidifier program', 'Building Science Corporation, basement and crawl space moisture guidance'],
     related: [{ href: '/climate-moisture/dehumidifiers/basement-dehumidifier', label: 'Basement Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }, { href: '/tools/dehumidifier-size-calculator', label: 'Dehumidifier Size Calculator' }],

@@ -364,7 +364,7 @@ export const EXP7: Record<string, Article> = {
     seoTitle: 'Carbon Monoxide vs Carbon Dioxide: Differences & Levels',
     title: 'Carbon Monoxide vs Carbon Dioxide: Sources, Danger Levels, Detectors and What Each Reading Means',
     description: 'Carbon monoxide vs carbon dioxide: how CO and CO2 differ, where each comes from, safe and dangerous ppm levels, and why a CO2 monitor is not a CO alarm.',
-    badge: 'Safety Guide', published: '2026-12-20', modified: D, readMin: 11, comments: true,
+    badge: 'Safety Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'Carbon monoxide (CO) and carbon dioxide (CO2) differ by one oxygen atom, but they pose very different risks. CO is a poison produced by incomplete combustion; small amounts can kill. CO2 is what we exhale; indoors it is mostly a sign of how well a room is ventilated, and it becomes dangerous only at concentrations far above anything found in a normal home. This guide explains the sources, the concentrations that matter, the detectors for each, and what to do when one reads high.',
     keyPoints: [
       'Carbon monoxide (CO) is a poisonous gas from incomplete burning of fuel; carbon dioxide (CO2) comes mainly from breathing and complete combustion.',
@@ -374,7 +374,7 @@ export const EXP7: Record<string, Article> = {
       'If a CO alarm sounds, get everyone outside and call 911.',
     ],
     blocks: [
-      { type: 'h2', id: 'chemistry', text: 'Chemistry and properties' },
+      { type: 'h2', id: 'chemistry', text: 'Chemical formulas and properties: CO vs CO2' },
       { type: 'table', head: ['Property', 'Carbon monoxide (CO)', 'Carbon dioxide (CO2)'], rows: [
         ['Molecule', 'One carbon, one oxygen', 'One carbon, two oxygens'],
         ['Color and odor', 'None', 'None (sharp taste at very high levels)'],
@@ -384,6 +384,8 @@ export const EXP7: Record<string, Article> = {
         ['How it harms', 'Binds to hemoglobin, blocking oxygen delivery', 'At very high levels, raises blood acidity and displaces oxygen'],
         ['Normal outdoor level', 'Usually below a few ppm', 'About 420 ppm'],
       ] },
+      { type: 'p', text: 'The chemical formula of carbon monoxide is CO: one carbon atom joined to one oxygen atom by a triple bond, with a molar mass of 28.01 g/mol. Carbon dioxide is CO2: a straight O=C=O molecule with a molar mass of 44.01 g/mol. Divided by the 28.97 g/mol of dry air, those molar masses give the relative densities in the table, about 0.97 and 1.52.' },
+      { type: 'callout', tone: 'note', title: 'Looking for the CO2 blood test?', text: 'A “CO2” or “carbon dioxide” blood test is a different subject. MedlinePlus explains that most carbon dioxide in the body is carried as bicarbonate and that the test is usually part of an electrolyte or metabolic panel. The result says nothing about the CO2 level in your room air; ask the clinician who ordered it about your numbers.' },
       { type: 'h2', id: 'formation', text: 'How each is formed' },
       { type: 'p', text: 'When fuel such as natural gas, propane, oil, wood or gasoline burns completely, its carbon combines with two oxygen atoms to form CO2, along with water vapor. When combustion is starved of air, poorly tuned or cooled too quickly — a clogged burner, a blocked flue, an engine running in a garage — some carbon forms CO instead. People also produce CO2: an adult at rest exhales roughly 0.3 liters per minute, which is why crowded, poorly ventilated rooms build up CO2.' },
       { type: 'process', caption: 'Combustion produces CO2 when air supply is sufficient and CO when it is not.', steps: [
