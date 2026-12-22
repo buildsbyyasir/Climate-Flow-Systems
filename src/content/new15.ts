@@ -110,7 +110,7 @@ export const NEW15: Record<string, Article> = {
       { q: 'Are desiccant dehumidifiers quieter?', a: 'Often yes, because they have no compressor.' },
     ],
     references: ['Meaco, compressor vs desiccant dehumidifiers at low temperatures', 'Homebuilding & Renovating, Desiccant vs compressor dehumidifier', 'Sylvane, Dehumidifier operating temperatures', 'ASHRAE Handbook — HVAC Systems and Equipment, Desiccant Dehumidification', 'ENERGY STAR, Dehumidifiers'],
-    related: [{ href: '/climate-moisture/dehumidifiers/how-dehumidifiers-work', label: 'How Dehumidifiers Work' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/dehumidifiers/basement-dehumidifier', label: 'Basement Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
+    related: [{ href: '/climate-moisture/dehumidifiers/how-dehumidifiers-work', label: 'How Dehumidifiers Work' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/dehumidifiers/basement-dehumidifier', label: 'Basement Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/dehumidifiers/commercial-dehumidifier', label: 'Commercial Dehumidifiers' }],
   },
 
   '/indoor-air-quality/air-purifiers/corsi-rosenthal-box': {

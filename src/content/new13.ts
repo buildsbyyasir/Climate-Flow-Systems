@@ -100,7 +100,7 @@ export const NEW13: Record<string, Article> = {
       { q: 'Why is my dehumidifier freezing up?', a: 'The room is too cool or airflow is blocked; the coil drops below freezing. Defrost controls, warmer conditions or a desiccant unit help.' },
     ],
     references: ['ENERGY STAR, Dehumidifiers', 'ENERGY STAR, Dehumidifier key efficiency criteria (Version 6.0)', 'US DOE, Consumer Dehumidifiers test procedure and standards', 'ASHRAE Handbook — Fundamentals, Psychrometrics', 'US EPA, A Brief Guide to Mold, Moisture and Your Home'],
-    related: [{ href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/dehumidifiers/basement-dehumidifier', label: 'Basement Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-for-mold', label: 'Dehumidifiers for Mold' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
+    related: [{ href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/climate-moisture/dehumidifiers/basement-dehumidifier', label: 'Basement Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-for-mold', label: 'Dehumidifiers for Mold' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/dehumidifiers/atmospheric-water-generator', label: 'Atmospheric Water Generators' }],
   },
 
   '/hvac-equipment/controls/thermostats': {

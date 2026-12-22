@@ -346,4 +346,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/space-heaters/ceramic-heater': ['ceramic heater', 'ceramic heaters', 'PTC heater', 'ceramic space heater'],
   '/climate-moisture/humidifiers/humidifier-filter-replacement': ['humidifier filter', 'water panel', 'wick filter', 'humidifier wick'],
   '/ventilation/fundamentals/why-does-hot-air-rise': ['warm air rises', 'hot air rises', 'thermal stratification', 'warm air is less dense'],
+  // Batch 38
+  '/heating-cooling/space-heaters/portable-gas-heater': ['portable propane heater', 'portable gas heater', 'propane heater'],
+  '/climate-moisture/crawl-basement/basement-insulation': ['basement insulation', 'insulate basement walls', 'basement wall insulation', 'rim joist'],
+  '/indoor-air-quality/air-purifiers/car-air-purifier': ['cabin air filter', 'car air purifier', 'recirculation mode'],
+  '/climate-moisture/dehumidifiers/atmospheric-water-generator': ['atmospheric water generator', 'air-to-water generator', 'air to water generator'],
+  '/heating-cooling/boilers-radiant/radiant-heat-panels': ['radiant panels', 'radiant ceiling panels', 'radiant heat panels', 'radiant panel'],
+  '/climate-moisture/dehumidifiers/commercial-dehumidifier': ['commercial dehumidifier', 'LGR dehumidifier', 'low-grain refrigerant', 'heavy-duty dehumidifier'],
+  '/heating-cooling/hvac-basics/hot-water-recirculation-pump': ['recirculation pump', 'hot water recirculation', 'circulation pump', 'crossover valve'],
+  '/resources/hoop-stress': ['hoop stress', 'Barlow', 'circumferential stress'],
+  '/resources/mannings-equation': ['Manning’s equation', 'Manning equation', 'gravity flow', 'open-channel flow'],
+  '/resources/types-of-pipes': ['types of pipe', 'pipe materials', 'PEX tubing', 'CPVC'],
 };

@@ -1,5 +1,14 @@
 # Work log
 
+## 2026-12-22 — Batch 38: 10 more Tier 2 keyword-gap pages
+
+- New pages: portable gas heaters, basement insulation, car air purifiers, atmospheric water generators, radiant heat panels, commercial dehumidifiers, hot water recirculation pumps, hoop stress, Manning’s equation, types of pipes. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
+- Sources include NFPA 54 and 58, ANSI Z21.11.2, IFGC, CPSC, CDC, IECC and IRC, DOE Building America, EPA (air cleaners, ozone generators, atmospheric water generation brief), CARB, ASHRAE 55 and Handbook, NREL, IICRC S500 factors, AHAM DH-1, DOE dehumidifier test procedure, ASME B31.3 and BPVC VIII, ASTM pipe standards, Copper Tube Handbook, PPI, Chow and USGS roughness data, FHWA HDS-5 and HEC-22.
+- Older pages: 15 now link to the new ones; garage heater section renamed to cover natural gas and LP heaters.
+- Mobile fix (all articles): the Key takeaways and "On this page" headings no longer pick up the large mobile article-heading size and top margin, and wrapped table-of-contents entries keep their number on the first line.
+- Checks on a local production build: 68 tests pass, typecheck 0 errors, lint clean, 391 pages return 200, 0 broken links.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1). Email still cannot receive mail (null MX).
+
 ## 2026-12-22 — Batch 37: first 10 Tier 2 keyword-gap pages
 
 - Tier 2 list rechecked against existing page keyword assignments: 39 topics become new pages, 13 become sections in existing pages (to avoid two pages competing for one search).

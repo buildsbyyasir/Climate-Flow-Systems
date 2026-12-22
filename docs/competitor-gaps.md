@@ -643,3 +643,20 @@ Tier 2 topics were rechecked against existing page assignments before writing. T
 | /ventilation/fundamentals/why-does-hot-air-rise | Simple “heat rises” answers | Computed air densities, buoyancy force, humid vs dry air, stratification and ASHRAE 55 limit, computed stack pressures, fixes for uneven floors |
 
 Keyword ownership moved to the new pages: "room temp in celsius" (from temperature conversion), "what is ambient temperature" (from heat vs temperature), "humidifier filters" and "filter in humidifier" (from the humidifier buying guide), "dehumidifier for basement with drain hose" (from the basement dehumidifier page). The water heater troubleshooting page now covers "TPR valve" wording instead of a separate page.
+
+## Batch 38 — Tier 2 keyword-gap pages (10 pages) — 2026-12-22
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/space-heaters/portable-gas-heater | Product lists that blur indoor and outdoor models | Indoor-safe vs outdoor-only types, how an ODS works and what it misses, NFPA 54 confined-space rule, computed water vapor and CO₂ per 1,000 Btu, cylinder run times, CDC CO data, power-outage use |
+| /climate-moisture/crawl-basement/basement-insulation | DIY posts with no code or moisture detail | Walls vs ceiling decision, IECC R-values by climate zone, materials that tolerate concrete, a proven wall assembly, rim joist, exterior insulation, IRC R316.4 thermal barriers, cost and payback |
+| /indoor-air-quality/air-purifiers/car-air-purifier | Gadget reviews | Cabin filter as the main control, published recirculation CO₂ studies, what a plug-in unit can and cannot do, ozone devices to avoid (EPA, CARB), wildfire smoke, a practical plan |
+| /climate-moisture/dehumidifiers/atmospheric-water-generator | Marketing yield claims | Computed water content of air by climate, energy per liter from EPA and published studies, worked output and running-cost example, drinking-water safety, AWG vs dehumidifier |
+| /heating-cooling/boilers-radiant/radiant-heat-panels | Short product pages | How panels heat by radiation, ASHRAE 55 radiant asymmetry limits, electric vs hydronic, computed running cost vs a heat pump, sizing, NREL 2024 ceiling-panel testing |
+| /climate-moisture/dehumidifiers/commercial-dehumidifier | Rental listings with no sizing | Conventional vs LGR vs desiccant, grains per pound, AHAM vs DOE ratings, IICRC S500 sizing factors, water damage categories, construction drying, indoor pools, rental checklist |
+| /heating-cooling/hvac-basics/hot-water-recirculation-pump | “Instant hot water” sales copy | Dedicated loop vs crossover, control types, computed loop heat loss, tankless circulation pumps, IECC/IRC rules, water savings, Legionella temperatures, troubleshooting table |
+| /resources/hoop-stress | Formula-only pages | Thin-wall and Barlow formulas, ASME B31.3 and Section VIII equations, computed examples for Schedule 40 steel and copper tube, Lamé thick-wall solution, spheres and heads, vacuum |
+| /resources/mannings-equation | Calculator pages with little explanation | US and SI forms, hydraulic radius, n value table, computed full-pipe examples, partly full pipe table, normal depth, Manning vs Darcy–Weisbach, culverts, aging roughness |
+| /resources/types-of-pipes | Shallow material lists | At-a-glance table, copper, PEX, CPVC/PVC, DWV, steel, gas piping, hydronic and steam, sprinkler, process piping, expansion by material, legacy materials, selection steps |
+
+Keyword ownership moved to the new pages: "commercial dehumidifier" (from the dehumidifier buying guide), "tankless water heater circulation pump" (from tankless maintenance), four Manning keywords (from the Darcy–Weisbach calculator). The garage heater page now covers "natural gas garage heater" and "LP gas garage heater" in its gas heater section.

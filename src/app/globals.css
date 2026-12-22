@@ -445,6 +445,9 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 /* References */
 .refs { border-top: 1px solid var(--line-soft); margin-top: 36px; padding-top: 18px; }
 .prose .refs h2 { font-size: 18px; margin: 0 0 10px; }
+/* The mobile .prose h2 rule must not reach the boxed headings */
+.prose .keypoints h2 { margin: 0; font-size: 17px; }
+.prose .toc h2 { margin: 0 0 8px; font-size: 13px; }
 .refs ol { margin: 0; padding-left: 24px; display: grid; gap: 6px; }
 .prose .refs li { font-size: 14px; line-height: 1.55; color: #3b4652; }
 .refs li::marker { color: #6b7785; font-weight: 600; }
@@ -479,7 +482,9 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 
 /* Touch targets on phones: lists of links get a taller hit area without changing the layout much */
 @media (max-width: 640px) {
-  .footer ul a, .sidebox li a, .toc li a, .refs li a { display: inline-block; padding: 7px 0; }
+  .footer ul a, .sidebox li a { display: inline-block; padding: 7px 0; }
+  /* block, not inline-block, so a wrapped entry keeps its list number on the first line */
+  .toc li a, .refs li a { display: block; padding: 7px 0; }
   .footer ul, .sidebox ul { gap: 2px; }
   .toc ol { gap: 0; }
   .crumbs a { display: inline-block; padding: 6px 0; }

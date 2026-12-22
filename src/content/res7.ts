@@ -412,7 +412,7 @@ export const RES7: Record<string, Article> = {
       { q: 'What is the drag force formula?', a: 'F_D = ½ρv²C_DA: half the fluid density times velocity squared, times the drag coefficient and the reference area. For very small particles at low Reynolds number, Stokes’ law F_D = 3πμdv applies instead.' },
     ],
     references: ['White, F.M., Fluid Mechanics', 'ASHRAE Handbook—Fundamentals, Fluid Flow and Duct Design chapters', 'Crane Technical Paper 410, Flow of Fluids Through Valves, Fittings and Pipe', 'CoolProp property library (air and water properties computed on this page)'],
-    related: [{ href: '/resources/viscosity', label: 'Viscosity' }, { href: '/resources/orifice-flow', label: 'Orifice Flow' }, { href: '/resources/npsh', label: 'NPSH' }, { href: '/tools/darcy-weisbach-calculator', label: 'Darcy-Weisbach Calculator' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],
+    related: [{ href: '/resources/viscosity', label: 'Viscosity' }, { href: '/resources/orifice-flow', label: 'Orifice Flow' }, { href: '/resources/npsh', label: 'NPSH' }, { href: '/tools/darcy-weisbach-calculator', label: 'Darcy-Weisbach Calculator' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }, { href: '/resources/mannings-equation', label: 'Manning’s Equation' }],
   },
   '/resources/viscosity': {
     seoTitle: 'Viscosity: Dynamic vs Kinematic, Units, Newtonian Fluids',
