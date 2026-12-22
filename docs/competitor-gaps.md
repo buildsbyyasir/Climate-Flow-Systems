@@ -429,3 +429,20 @@ Competitor pages seen in this batch's searches: space heater and infrared heater
 | /resources/temperature-conversion | Formulas without ΔT rules or absolute-temperature cases | NIST exact formulas, °C/°F/K/°R tables with HVAC meanings, ΔT table, Carnot example, setpoint table, spreadsheet formulas |
 | /resources/specific-heat-of-water | Single value without temperature dependence or engineering use | CoolProp cp table 1–99°C, phase comparison chart, volumetric ratio vs air, glycol flow factors, water heater and calorimetry examples |
 | /resources/specific-heat-capacity-table | Tables without units in Btu or sources per row | 29-row table in J/kg·K and Btu/lb·°F with source column, HVAC factor derivations, thermal mass table, Dulong–Petit check |
+
+## Batch 22 (73-page plan, pages 11–20)
+
+Competitor and reference pages seen in this batch's searches: oil-filled heater explainers (NewAir, EngineerFix, Sylvane, EcoFlow), baseboard and hydronic design articles (Caleffi, JLC, ACHR News, PM Mag), snow-melt articles (PM Mag, PHCP Pros, ACHR News), Heating Help forum threads on boiler pressure, and installer guides on evacuation. The second column lists what was missing from those results; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/space-heaters/oil-filled-radiator-heater | “Thermal stability” and “saves energy” claims with no numbers | Stored-heat calculation (≈0.17 kWh, about 7 min of output) with stated assumptions, cost table at EIA 2026 price, problem table, buying checklist |
+| /heating-cooling/space-heaters/electric-wall-heater | Sizing by square foot; 208 V output loss ignored | Heat-loss sizing table, 120/208/240 V current chart, NEC 424 125% table, DOE interior-wall guidance, bathroom and replacement steps |
+| /heating-cooling/boilers-radiant/baseboard-heaters | Output quoted at 180°F only | Published rating table chart (120–200°F), I=B=R 15% factor, length-by-temperature sizing table, low-temperature retrofit options |
+| /heating-cooling/boilers-radiant/hydronic-heating | Component lists without the physics | 500 × gpm × ΔT table, fill-pressure chart from 0.433 psi/ft, expansion explained, condensing return-temperature rule, ENERGY STAR AFUE table, water quality |
+| /heating-cooling/boilers-radiant/snow-melting-systems | No energy arithmetic; running costs vague | Melt-energy chart (0.5/1/2 in/h), ASHRAE percentage approach, 800 ft² vs tire-track sizing and hourly cost, NEC 426.28 GFPE, control strategies |
+| /hvac-troubleshooting/heating-problems/boiler-troubleshooting | Forum answers scattered; pressure causes mixed up | Cold/hot pressure method, high-pressure and low-pressure cause tables, noise table, leak table, diagnostic sequence, safety stop rules |
+| /heating-cooling/heat-pumps/heat-pump-installation | Install steps without verifiable tests | PNNL commissioning tests, nitrogen test and evacuation values from manufacturer and NYSERDA guides, airflow chart, questions for installers |
+| /hvac-equipment/controls/thermostat-replacement | Line-voltage danger and mercury disposal often skipped | Thermostat type table, C-wire options, label mapping, EPA 4 g mercury figure and TRC process, DOE setback savings chart |
+| /resources/latent-heat | Water values only, no HVAC application | CoolProp h_fg table and chart, refrigerant latent heats, ton-of-refrigeration derivation, 0.68 × CFM × Δgr examples with computed humidity ratios |
+| /resources/heat-vs-temperature | Definitions without numbers | Coffee/skillet/bath/water-heater heat chart, units table, first law, HVAC implications (thermostat vs Btu/h), misconceptions |
