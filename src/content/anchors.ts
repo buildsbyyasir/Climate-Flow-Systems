@@ -368,4 +368,13 @@ export const ANCHORS: Record<string, string[]> = {
   '/hvac-equipment/pumps-piping/balancing-valves': ['balancing valve', 'balancing valves', 'circuit setter'],
   '/heating-cooling/boilers-radiant/glycol-antifreeze': ['glycol', 'propylene glycol', 'glycol antifreeze', 'antifreeze'],
   '/resources/pipe-flange-sizes': ['pipe flange', 'pipe flanges', 'Class 150 flange', 'flange sizes'],
+  // Batch 40
+  '/heating-cooling/boilers-radiant/commercial-boiler': ['commercial boiler', 'commercial boilers', 'commercial packaged boiler'],
+  '/heating-cooling/space-heaters/radiant-tube-heater': ['radiant tube heater', 'tube heater', 'tube heaters', 'infrared tube heater'],
+  '/indoor-air-quality/air-purifiers/personal-air-purifier': ['personal air purifier', 'wearable air purifier', 'personal air purifiers'],
+  '/heating-cooling/air-conditioners/warehouse-cooling': ['warehouse cooling', 'warehouse AC', 'HVLS fan', 'HVLS fans'],
+  '/indoor-air-quality/air-purifiers/industrial-air-purifier': ['industrial air purifier', 'ambient air cleaner', 'oil mist collector', 'fume extractor'],
+  '/resources/sound-pressure-level': ['sound pressure level', 'sones', 'decibels'],
+  '/resources/tank-volume': ['tank volume', 'volume of a tank', 'dipstick chart'],
+  '/resources/air-density': ['air density at sea level', 'standard air density', 'moist air density', 'standard air'],
 };

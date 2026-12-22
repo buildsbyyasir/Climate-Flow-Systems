@@ -97,7 +97,7 @@ export const NEW8: Record<string, Article> = {
       { q: 'Is a window AC OK in a garage?', a: 'Yes, if there is a suitable window and security is addressed; it is a low-cost option for occasional use.' },
     ],
     references: ['International Residential Code R302.5.2 (duct penetration) and Chapter 16 (duct systems)', 'ENERGY STAR, room air conditioner sizing', 'US DOE Energy Saver, ductless mini-split heat pumps', 'US CPSC, carbon monoxide safety', 'Local building department guidance on garage separation'],
-    related: [{ href: '/heating-cooling/mini-splits/what-is-a-mini-split', label: 'What Is a Mini-Split?' }, { href: '/heating-cooling/air-conditioners/window-wall-ac', label: 'Window & Wall AC Units' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }],
+    related: [{ href: '/heating-cooling/mini-splits/what-is-a-mini-split', label: 'What Is a Mini-Split?' }, { href: '/heating-cooling/air-conditioners/window-wall-ac', label: 'Window & Wall AC Units' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/air-conditioners/warehouse-cooling', label: 'Warehouse Cooling' }],
   },
 
   '/hvac-equipment/instruments/manometer': {

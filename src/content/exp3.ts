@@ -392,6 +392,6 @@ export const EXP3: Record<string, Article> = {
       { q: 'Is “activated oxygen” the same as ozone?', a: 'Yes. Terms such as activated oxygen, trivalent oxygen and energized oxygen refer to ozone.' },
     ],
     references: ['US EPA, Ozone Generators that are Sold as Air Cleaners', 'US EPA, Guide to Air Cleaners in the Home (2018)', 'US EPA, Health Effects of Ozone Pollution and NAAQS for ozone', 'California Air Resources Board, Hazardous Ozone-Generating Air Purifiers and air cleaner regulation (17 CCR 94800)', 'OSHA 29 CFR 1910.1000 Table Z-1 and NIOSH Pocket Guide: Ozone', '21 CFR 801.415 (FDA ozone limit for medical devices)'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }],
+    related: [{ href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-filters/hepa-filter', label: 'HEPA Filters' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/indoor-air-quality/air-purifiers/personal-air-purifier', label: 'Personal Air Purifiers' }],
   },
 };

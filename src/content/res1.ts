@@ -329,7 +329,7 @@ export const RES1: Record<string, Article> = {
       { q: 'Why is air a good insulator?', a: 'Still air conducts heat poorly, about 0.015 Btu/h·ft·°F.' },
     ],
     references: ['CoolProp 8.1 thermophysical property library (computed values)', 'ASHRAE Handbook—Fundamentals, Psychrometrics and Thermophysical Properties', 'NASA Glenn Research Center, gas properties of air', 'US Standard Atmosphere 1976'],
-    related: [{ href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }, { href: '/resources/duct-size-chart', label: 'Duct Size Chart' }],
+    related: [{ href: '/resources/ideal-gas-law', label: 'Ideal Gas Law' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/hvac-equipment/air-handlers/fan-laws', label: 'Fan Laws' }, { href: '/climate-moisture/humidity/heat-transfer-basics', label: 'Heat Transfer Basics' }, { href: '/resources/duct-size-chart', label: 'Duct Size Chart' }, { href: '/resources/air-density', label: 'Air Density at Sea Level and Altitude' }],
   },
   '/resources/ashrae-62.2-ventilation-table': {
     seoTitle: 'ASHRAE 62.2 Ventilation Table: CFM by Floor Area and Bedrooms',

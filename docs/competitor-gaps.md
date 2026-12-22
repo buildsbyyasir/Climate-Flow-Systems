@@ -677,3 +677,18 @@ Keyword ownership moved to the new pages: "commercial dehumidifier" (from the de
 | /resources/pipe-flange-sizes | Bare dimension charts | Full Class 150 chart, Class 300 sizes, Group 1.1 ratings, types and facings, computed bolt-circle factors for field measurement, other standards and cast iron warning, bolting |
 
 Keyword ownership moved to the new pages: "waste oil heater" (from the garage heater page), "boiler pressure reducing valve" (from how boilers work), "balancing valves", "balancing valve" and "circuit setter" (from hydronic heating). Some "flange size" searches are about breast pump flanges; the page targets pipe flange intent only.
+
+## Batch 40 — final Tier 2 keyword-gap pages (8 pages) — 2026-12-22
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/boilers-radiant/commercial-boiler | Sales pages and old efficiency figures | Boiler types table, current DOE hot water CPB minimums after the 2023 technical amendment, computed flue gas dew point vs excess air, N+1 plant sizing, ASME IV, CSD-1 and NFPA 85 scope, maintenance schedule, piping |
+| /heating-cooling/space-heaters/radiant-tube-heater | Product listings | How tube heaters work, Z83.20 vs Z83.19, industry savings claim with context, sizing example, mounting, stacking-height signs, 4 cfm per 1,000 Btu/h ventilation with computed table, vs unit heaters, problems |
+| /indoor-air-quality/air-purifiers/personal-air-purifier | Marketing claims for necklaces | Peer-reviewed and consumer-council test findings, ozone and CARB rule, airflow physics, desk HEPA placement, claim decoder, respirator guidance |
+| /heating-cooling/air-conditioners/warehouse-cooling | Fan vendor content only | Options table, HVLS evidence, computed evaporative supply temperatures by climate, roof and dock measures, zoned warehouse AC, spot coolers, OSHA proposed heat rule status as of 2026 |
+| /indoor-air-quality/air-purifiers/industrial-air-purifier | Generic product pages | Types, source capture hierarchy, OSHA limits table, computed ACH sizing, oil mist collectors, negative air machines, welding fume detail, recirculation rules, media vs ESP |
+| /resources/sound-pressure-level | Formula-only pages | Formula with pressure table, computed decibel addition and distance tables, sound power to pressure, A-weighting, sones with computed phons, ENERGY STAR and ASHRAE 62.2 limits, OSHA and NIOSH limits, fixes |
+| /resources/tank-volume | Calculator pages without explanation | Conversions, formulas for all shapes, horizontal partial-fill formula with computed dipstick chart, dished heads, usable volume, worked examples, field measuring, oval oil tanks |
+| /resources/air-density | One-number answers | Formula, sea level values, computed tables by temperature and altitude, moist air density, density-corrected 1.08 factor with Denver example, gas derating, density altitude |
+
+Keyword ownership moved to the new pages: "warehouse ac" (from the garage air conditioner page). The industrial air purifier page also answers "air cleaning solution for airborne oil mist", which stays with the dust collection page.

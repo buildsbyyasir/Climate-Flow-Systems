@@ -382,7 +382,7 @@ export const NEW3: Record<string, Article> = {
       { q: 'Is wood dust dangerous?', a: 'Yes. IARC classifies it as carcinogenic to humans, and it is combustible. Capture fine dust and wear respiratory protection.' },
     ],
     references: ['Rockler, How dust collection systems work', 'Spiral Manufacturing and Air Handling Systems duct design guidance', 'NFPA 664, Standard for the Prevention of Fires and Explosions in Wood Processing and Woodworking Facilities', 'OSHA Woodworking eTool, fire and explosion hazards', 'IARC Monographs, Volume 62 (wood dust); NIOSH Pocket Guide, wood dust'],
-    related: [{ href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }],
+    related: [{ href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/indoor-air-quality/air-purifiers/industrial-air-purifier', label: 'Industrial Air Purifiers' }],
   },
 
   '/hvac-troubleshooting/maintenance/ac-maintenance': {

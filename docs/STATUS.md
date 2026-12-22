@@ -1,5 +1,13 @@
 # Work log
 
+## 2026-12-22 — Batch 40: final 8 Tier 2 keyword-gap pages
+
+- New pages: commercial boilers, radiant tube heaters, personal air purifiers, warehouse cooling, industrial air purifiers, sound pressure level, tank volume, air density. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
+- Sources include DOE commercial packaged boiler standards (88 FR 64351), ASME BPVC I and IV, ASME CSD-1, NFPA 85, ANSI Z83.19 and Z83.20, Infrared Heater Safety Council, peer-reviewed wearable purifier studies, Hong Kong Consumer Council, CARB air cleaner regulation, OSHA proposed heat rule and 2026 NEP, ASHRAE 55, OSHA 1910.1000/1026/1053/95, ACGIH Industrial Ventilation, AHRI 270, HVI 915, ENERGY STAR fan criteria, ISO 2533 standard atmosphere, CoolProp.
+- Older pages: 19 now link to the new ones. Tier 2 new-page list is now complete; remaining Tier 2 work is the 12 section additions to existing pages.
+- Checks on a local production build: 68 tests pass, typecheck 0 errors, lint clean, 409 pages return 200, 0 broken links.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1). Email still cannot receive mail (null MX).
+
 ## 2026-12-22 — Batch 39: 10 more Tier 2 keyword-gap pages
 
 - New pages: waste oil heaters, RV HVAC, cove heaters, crawl space heaters, water heater earthquake straps, boiler pressure reducing valves, boiler zone valves, balancing valves, glycol antifreeze, pipe flange sizes. Each has 1,800+ words, a hero photo (FLUX 3.1, captioned "Illustrative image."), bar or process diagrams, callouts, tables, FAQs and named references. Computed values are labeled.
