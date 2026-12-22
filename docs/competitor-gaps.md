@@ -463,3 +463,20 @@ Competitor and reference pages seen in this batch's searches: DOE and PNNL boile
 | /resources/orifice-flow | Equation without a sizing example | Discharge coefficient ranges, β 0.5 at 5 psi = 44.9 gpm, bore sizing for 40 gpm (β ≈ 0.473), ISO 5167 notes |
 | /resources/fluid-mechanics-basics | Theory without duct and pipe numbers | Reynolds numbers for five HVAC cases, stack effect 9.2 Pa example, speed of sound, Bernoulli and pressure measurement |
 | /resources/viscosity | Water only; glycol and oil grades missing | Water viscosity 0–100°C chart, propylene and ethylene glycol values, SAE J300 grade notes, Newtonian vs non-Newtonian |
+
+## Batch 24 (73-page plan, pages 31–40)
+
+Competitor and reference pages seen in this batch's searches: consumer cost guides (ConsumerAffairs, Fixr, This Old House, HomeAdvisor/Angi, HomeGuide), DOE Energy Saver and FEMP pages, EPA HCFC-22 phase-out fact sheets and SNAP tables, NWS WBGT pages, Penn State heat research, Hydraulic Institute and Wilo pump training pages, Heating Help forum threads on EDR and oil burner draft, and manufacturer pages (Carrier, Lennox, Trane). The second column lists what was missing from those results; it is not a full SERP audit.
+
+| Page | Gap seen | How we filled it |
+|---|---|---|
+| /heating-cooling/sizing-costs/boiler-replacement-cost | Cost ranges without sources compared, and no efficiency payback method | Side-by-side published ranges with sources, cost-driver table, fuel-saving formula and chart, 25C expiry note, quote checklist and hidden costs |
+| /heating-cooling/boilers-radiant/steam-and-hot-water-radiators | EDR quoted for steam only; trap failures not quantified | Hot-water output by water temperature chart (1.3 exponent), DOE steam-trap failure data, one-pipe vs two-pipe, TRVs, troubleshooting table |
+| /heating-cooling/furnaces/oil-furnace | Nozzle sizes without firing-rate math; draft settings scattered on forums | Input by nozzle and pump pressure chart (EIA 138,500 Btu/gal), NORA draft and CO₂ ranges, DOE 83% / ENERGY STAR 87% AFUE, oil use by AFUE |
+| /hvac-troubleshooting/heating-problems/heat-pump-repair | Normal defrost behavior confused with faults; aux-heat cost not explained | Normal-vs-fault table, safe homeowner checks, diagnostic sequence, failure/repair table, strip heat vs COP power chart |
+| /heating-cooling/air-conditioners/portable-ac-without-hose | “Ventless AC” claims without physics | First-law heat-added chart, evaporative cooler supply temperatures from wet bulb, single-hose infiltration chart, DOE standard status, venting options |
+| /heating-cooling/hvac-basics/chiller | Efficiency units mixed without conversion | kW/ton ↔ COP ↔ EER, chilled/condenser water flow table, ASHRAE 90.1 / FEMP values, annual kWh comparison chart |
+| /hvac-equipment/coils-refrigerant/r22-refrigerant | Price claims without sources; “drop-in” myths | Sourced price table, EPA rules on purchase and reuse, SNAP GWP chart, CoolProp pressure comparison R-22 / R-407C / R-410A, R-22a warning |
+| /climate-moisture/humidity/wet-bulb-temperature | Definitions without values; WBGT and human limits rarely combined | CoolProp wet-bulb table and chart, Stull formula with error range and comparison, WBGT formulas, Penn State limits, HVAC design uses |
+| /resources/thermal-conductivity-table | Tables without unit conversion or R-value link | Conversion table, metals chart with inch-pound values, CoolProp fluid values, insulation R per inch, heat-flux and pipe insulation examples |
+| /resources/centrifugal-pump | Affinity laws without worked numbers; BEP region vague | HI power equation examples, POR 70%–120% of BEP, affinity-law chart and worked speed change, DOE circulator compliance date, troubleshooting |
