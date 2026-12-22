@@ -424,7 +424,7 @@ export const NEW8: Record<string, Article> = {
     seoTitle: 'What Is a Mini-Split? How Ductless Systems Work, Pros & Cons',
     title: 'What Is a Mini-Split? How Ductless Heat Pumps Work, Their Parts and Types, Pros and Cons, and When They Make Sense',
     description: 'What a mini-split is: outdoor and indoor units, line sets, inverter compressors, single vs multi-zone, indoor unit types, efficiency, pros and cons, best uses.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'A mini-split is a heating and cooling system with an outdoor unit connected by refrigerant lines to one or more indoor units, without the large ductwork of a central system. Most sold in the US today are heat pumps, so they heat as well as cool. Their variable-speed inverter compressors make them among the most efficient ways to condition a room or a whole home. This guide explains what a mini-split is, how it works, its components and configurations, how it compares with central air and other options, and where it fits best.',
     keyPoints: [
       'A mini-split has an outdoor compressor unit and one or more indoor units linked by a small refrigerant line set, power and drain lines.',
@@ -468,7 +468,7 @@ export const NEW8: Record<string, Article> = {
       ] },
       { type: 'callout', tone: 'key', title: 'Inverter efficiency', text: 'Because inverter compressors slow down at light loads, mini-splits avoid the on-off cycling of fixed-speed systems. Many ductless systems carry high SEER2 and HSPF2 ratings, and they avoid the duct losses that can waste a significant share of energy in central systems with ducts in attics or crawl spaces.' },
       { type: 'ad' },
-      { type: 'h2', id: 'pros-cons', text: 'Pros and cons' },
+      { type: 'h2', id: 'pros-cons', text: 'Advantages and disadvantages of mini-split systems' },
       { type: 'table', head: ['Pros', 'Cons'], rows: [
         ['No ductwork needed; no duct losses', 'Indoor heads are visible'],
         ['High efficiency; heating and cooling', 'Higher cost per room for many small rooms'],

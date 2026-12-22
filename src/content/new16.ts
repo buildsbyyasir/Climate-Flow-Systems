@@ -113,7 +113,7 @@ export const NEW16: Record<string, Article> = {
       { q: 'Why is my exhaust fan weak?', a: 'Often long, small or crushed ducts, a stuck outdoor damper or a dirty fan.' },
     ],
     references: ['ASHRAE Standard 62.2, Ventilation and Acceptable Indoor Air Quality in Residential Buildings', 'ENERGY STAR, Local mechanical exhaust requirements for kitchens', 'Connecticut DEEP, ASHRAE 62.2 auditor checklist', 'Los Angeles County, Indoor air quality and ventilation handout', 'International Residential Code, Section M1503'],
-    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }],
+    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/whole-house-fan', label: 'Whole-House Fans' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/ventilation/exhaust/range-hood', label: 'Range Hood CFM Sizing' }],
   },
 
   '/climate-moisture/humidity/humidifier-vs-dehumidifier': {

@@ -8,7 +8,7 @@ export const EXP3: Record<string, Article> = {
     seoTitle: 'Carbon Monoxide Detectors: Where to Place CO Alarms & Types',
     title: 'Carbon Monoxide Detectors: Placement, Types, Alarm Levels & Testing',
     description: 'Where to place carbon monoxide detectors, plug-in vs battery vs hardwired CO alarms, UL 2034 alarm levels, CO sources, and what to do when one sounds.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Carbon monoxide (CO) is a colorless, odorless gas produced whenever fuel burns incompletely. Because people cannot sense it, a working CO alarm is the only practical warning in a home with fuel-burning appliances or an attached garage. This guide explains where CO comes from, how alarms decide when to sound, which type to buy, exactly where to install them, and how to test and replace them — plus what to do the moment one goes off.',
     blocks: [
       { type: 'callout', tone: 'safety', title: 'If your CO alarm sounds', text: 'Get everyone, including pets, outside into fresh air immediately. Call 911 or the fire department from outside. Do not go back in until responders say it is safe, even if the alarm stops. If anyone has a headache, dizziness, nausea or confusion, tell the dispatcher.' },
@@ -30,7 +30,7 @@ export const EXP3: Record<string, Article> = {
         ['70 ppm', '60–240 minutes'], ['150 ppm', '10–50 minutes'], ['400 ppm', '4–15 minutes'],
       ] },
       { type: 'p', text: 'UL 2034 alarms are also designed not to alarm at low levels such as 30 ppm, so a standard alarm will not tell you about chronic low-level exposure. Alarms with a digital display may show readings down to about 30 ppm, and separate low-level CO monitors are available for people who want earlier warning, such as households with infants, pregnant occupants or people with heart disease.' },
-      { type: 'h2', id: 'types', text: 'Types of CO alarms' },
+      { type: 'h2', id: 'types', text: 'Types of CO alarms: plug-in, battery and hardwired' },
       { type: 'table', head: ['Type', 'Power', 'Pros', 'Considerations'], rows: [
         ['Plug-in', 'Wall outlet, usually with battery backup', 'Easy to install; no wiring', 'Outlets are low on walls — fine for CO, which mixes with room air; needs backup battery for outages'],
         ['Battery-powered', 'AA or sealed 10-year lithium battery', 'Mount anywhere; works in outages', 'Replace batteries unless sealed; test monthly'],
@@ -92,6 +92,7 @@ export const EXP3: Record<string, Article> = {
       { type: 'h2', id: 'symptoms', text: 'Symptoms of carbon monoxide exposure' },
       { type: 'p', text: 'CO binds to hemoglobin far more strongly than oxygen, reducing the blood’s ability to carry oxygen to the brain and heart. Early symptoms are often mistaken for flu: headache, dizziness, weakness, nausea, vomiting, chest pain and confusion. Clues that point to CO include symptoms shared by several people or pets in the home, symptoms that improve after leaving the house, and symptoms that appear when heating equipment starts running. High exposures can cause loss of consciousness and death, particularly in people who are asleep.' },
       { type: 'formula', lines: ['Exposure ≈ concentration × time', 'Equivalent stress: 70 ppm for hours ≈ 400 ppm for minutes'], where: 'This is why UL 2034 alarms respond faster to higher concentrations. Workplace exposure limits for comparison: OSHA PEL 50 ppm (8-hour average); NIOSH REL 35 ppm.' },
+
     ],
     faqs: [
       { q: 'Where should carbon monoxide detectors be placed?', a: 'Outside each sleeping area, on every level of the home, and in bedrooms with fuel-burning appliances, following the alarm’s instructions and local code.' },
@@ -102,6 +103,7 @@ export const EXP3: Record<string, Article> = {
       { q: 'Why does my CO detector chirp?', a: 'A single chirp every minute or so usually means a low battery; a different repeating pattern can signal end of life or a fault. Check the manual — the full alarm pattern is distinct and means leave immediately.' },
       { q: 'Should I put a CO detector near my furnace?', a: 'Put one on the same level, but follow the manufacturer’s minimum distance — often about 15 feet — from fuel-burning appliances to avoid nuisance alarms from brief start-up emissions.' },
       { q: 'Can a smoke detector detect carbon monoxide?', a: 'Only if it is a combination unit listed to both UL 217 and UL 2034. Standard smoke alarms do not detect CO.' },
+      { q: 'Is carbon monoxide heavier than air?', a: 'Slightly lighter. Carbon monoxide has a molar mass of 28.01 g/mol against about 28.97 for air, so its density is about 97% of air’s. It mixes evenly with room air rather than pooling at the floor or ceiling, which is why CO alarms work at any height the manufacturer allows.' },
     ],
     references: ['UL 2034, Standard for Single and Multiple Station Carbon Monoxide Alarms', 'International Residential Code, Section R315 (carbon monoxide alarms)', 'NFPA 72, National Fire Alarm and Signaling Code (CO detection provisions)', 'US Consumer Product Safety Commission, carbon monoxide safety guidance', 'CDC, Carbon Monoxide Poisoning — prevention guidance', 'NIOSH Pocket Guide to Chemical Hazards: Carbon monoxide'],
     related: [{ href: '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide', label: 'Carbon Monoxide vs Carbon Dioxide' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }],

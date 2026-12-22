@@ -231,7 +231,7 @@ export const EXP6: Record<string, Article> = {
     seoTitle: 'What Is a Furnace? How It Works, Parts and Safety',
     title: 'What Is a Furnace? How a Furnace Works Step by Step, Its Parts, Safety Controls and Lifespan',
     description: 'What a furnace is and how it works step by step: ignition sequence, heat exchanger, blower, safety switches, venting, electric vs gas, costs and lifespan.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A furnace is a forced-air heater: it warms air and a blower pushes that air through ducts to the rooms of a house. Most North American furnaces burn natural gas or propane; others burn oil or use electric resistance elements. Most explanations stop at “burner heats air”. This guide follows the real sequence of operation a modern gas furnace runs every time the thermostat calls for heat, explains the safety controls that stop it when something is wrong, and covers venting, running costs and how long furnaces last.',
     keyPoints: [
       'A furnace heats air in a sealed heat exchanger and a blower distributes it through ducts; combustion gases never mix with house air in a sound furnace.',
@@ -323,6 +323,8 @@ export const EXP6: Record<string, Article> = {
       { type: 'p', text: 'Early gravity furnaces relied on hot air rising through large ducts, with no blower. Forced-air furnaces with blowers followed in the mid-twentieth century and made central air conditioning practical on the same ducts. Induced-draft designs with electronic ignition replaced standing pilots, and condensing furnaces recover heat from water vapor in the flue gas to reach efficiencies above 90 percent.' },
       { type: 'h2', id: 'maintenance', text: 'Annual maintenance' },
       { type: 'p', text: 'A yearly service should include inspecting the heat exchanger and venting, cleaning the flame sensor and burners, checking gas pressure and combustion, measuring temperature rise, testing safety switches, cleaning the blower and, on condensing furnaces, clearing the condensate trap and drain. Maintenance keeps efficiency near its rating and catches dangerous faults early.' },
+      { type: 'h2', id: 'forced-air', text: 'What forced-air heating means' },
+      { type: 'p', text: 'Forced-air heating means a blower pushes heated air through ducts to supply registers in each room and pulls it back through return grilles. A gas, propane or oil furnace is the most common forced-air heat source, but a heat pump with an air handler, or an electric furnace, is also forced air. The alternatives are hydronic systems, which carry heat in water to radiators, baseboard or radiant floors, and room-by-room heaters such as ductless mini-splits and electric baseboard. A forced-air system can also filter, humidify and cool the air through the same ducts, which is its main advantage; its weak points are duct losses, noise and uneven temperatures when ducts are poorly designed.' },
     ],
     faqs: [
       { q: 'What is a furnace in a house?', a: 'A central heater that warms air by burning fuel or using electric elements and blows it through ducts to each room.' },
@@ -335,6 +337,7 @@ export const EXP6: Record<string, Article> = {
       { q: 'Why does my furnace blow cold air at first?', a: 'Usually it does not: the blower waits until the heat exchanger is warm. Cold air for a long time points to a failed ignition, a tripped limit switch or the fan set to ON.' },
       { q: 'What size furnace do I need?', a: 'One sized from a heat loss calculation at your local design temperature, compared by output Btu/h, not input.' },
       { q: 'What does the furnace blower do?', a: 'It moves house air across the heat exchanger and through the ducts, and in most homes also serves the air conditioner.' },
+      { q: 'Is a furnace the same as forced-air heating?', a: 'A furnace is one type of forced-air heating. Forced air describes any system that heats air and blows it through ducts, including heat pumps with air handlers and electric furnaces.' },
     ],
     references: ['NFPA 54 / ANSI Z223.1, National Fuel Gas Code', 'ANSI Z21.47 / CSA 2.3, Gas-fired central furnaces', 'US DOE Energy Saver, furnaces and boilers', 'ASHRAE Handbook — HVAC Systems and Equipment, furnaces', 'Manufacturer installation and service manuals'],
     related: [{ href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }],
@@ -344,7 +347,7 @@ export const EXP6: Record<string, Article> = {
     seoTitle: 'Bathroom Exhaust Fan: CFM Sizing, Code & Installation',
     title: 'Bathroom Exhaust Fans: CFM Sizing, Code Requirements, Ducting, Noise and Installation',
     description: 'How to size a bathroom exhaust fan in CFM, IRC code minimums, why installed fans move less air than rated, duct size, sones, controls and venting outdoors.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A bathroom exhaust fan removes moisture and odors before they cause mold, peeling paint and fogged mirrors. Most guides stop at “1 CFM per square foot”. That rule is a start, but field studies show many installed fans move only a fraction of their rated airflow because of poor ducting. This guide covers the code minimums, how to size a fan for small and large bathrooms, how duct size and length cut real airflow, what sones mean, which controls make a fan actually run long enough, and how to vent it correctly.',
     keyPoints: [
       'The IRC requires bathroom exhaust of at least 50 CFM for intermittent fans or 20 CFM for continuous fans, ducted to the outdoors.',
@@ -419,6 +422,9 @@ export const EXP6: Record<string, Article> = {
         ['Cold draft from the fan', 'Missing or stuck backdraft damper', 'Replace damper or exterior cap'],
         ['Mold on bathroom ceiling', 'Inadequate exhaust and cold ceiling', 'Increase airflow and run time; add attic insulation'],
       ] },
+      { type: 'h2', id: 'lights-heaters', text: 'Bathroom exhaust fans with lights or heaters' },
+      { type: 'p', text: 'Combination fans put a fan, an LED light and sometimes a heater or night light in one ceiling housing. They save a ceiling penetration and suit small bathrooms, but the same sizing rules apply: pick the fan by its certified airflow at 0.25 in. w.c. or your expected duct pressure, not by the light. Wire the fan and light on separate switches or use a control that lets the fan keep running after the light goes off, so moisture is cleared after showers.' },
+      { type: 'ul', items: ['Over a tub or shower: the National Electrical Code requires luminaires within 3 ft horizontally and 8 ft vertically of the tub rim or shower threshold to be listed for damp locations, or wet locations where exposed to shower spray. Many fan-light manufacturers also require a GFCI-protected circuit for that location.', 'Heater fans: built-in heaters typically draw 1,000 to 1,500 W and often need a dedicated circuit. Check the installation manual for the circuit size and do not run a heater fan on a circuit shared with other bathroom loads unless the manual allows it.', 'Lighting: look for the lumen output and color temperature on the spec sheet; a fan-light alone rarely lights a vanity well, so treat it as general or shower lighting.', 'Replacement: a combination unit often needs a larger housing and an extra conductor for separate control. If the existing box has only one switched cable, a single-switch model or a smart control that separates the functions avoids opening the ceiling.'] },
     ],
     faqs: [
       { q: 'What size bathroom fan do I need?', a: 'About 1 CFM per square foot for bathrooms up to 100 ft² (minimum 50 CFM); for larger rooms, about 50 CFM per toilet, shower and tub and 100 CFM for a jetted tub.' },
@@ -431,8 +437,9 @@ export const EXP6: Record<string, Article> = {
       { q: 'Do I need a bathroom fan if I have a window?', a: 'Some codes accept an operable window, but windows are rarely opened in winter. A fan is far more reliable for moisture control.' },
       { q: 'How much does a bathroom fan cost to run?', a: 'Very little: a 10 W fan running 1 hour a day uses about 3.7 kWh a year. Efficient continuous-duty fans use only a few watts.' },
       { q: 'Can I put a bathroom fan over the shower?', a: 'Only a fan listed for that wet location, wired as the manufacturer and electrical code require, often with GFCI protection.' },
+      { q: 'Can a bathroom fan with a light go over a shower?', a: 'Yes, if the unit is listed for that location. Fixtures within 3 ft horizontally and 8 ft vertically of a tub rim or shower threshold must be listed for damp locations, or wet locations if exposed to spray, and many manufacturers require GFCI protection there.' },
     ],
     references: ['International Residential Code, Chapter 15 (exhaust systems) and Table M1505.4.4 local exhaust rates', 'ASHRAE Standard 62.2, Ventilation and Acceptable Indoor Air Quality in Residential Buildings', 'Home Ventilating Institute (HVI), bathroom exhaust fan guidance and certified ratings', 'PNNL Building America Solution Center, bathroom exhaust fans', 'International Energy Conservation Code, fan efficacy requirements'],
-    related: [{ href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
+    related: [{ href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/ventilation/exhaust/range-hood', label: 'Range Hood CFM Sizing' }],
   },
 };

@@ -288,10 +288,10 @@ const BASE_TOOLS: Tool[] = [
   },
   {
     slug: 'hvac-unit-converter', keyword: 'btu to tons', category: 'hvac-equipment',
-    title: 'HVAC Unit Converter: BTU, Tons, kW, in. w.c., Pa, CFM', h1: 'HVAC Unit Converter',
-    description: 'Convert BTU/h to tons and kW, inches of water column to pascals, and CFM to m³/h and L/s.',
+    title: 'HVAC Unit Converter: BTU to Tons, Pa, CFM, GPM to L/min', h1: 'HVAC Unit Converter',
+    description: 'Convert BTU/h to tons and kW, inches of water column to pascals, CFM to m³/h and L/s, and water flow between gpm, L/min and cubic feet per second.',
     inputs: [
-      { id: 'kind', label: 'Convert', kind: 'select', default: 'btu', options: [{ value: 'btu', label: 'BTU/h → tons, kW' }, { value: 'ton', label: 'Tons → BTU/h, kW' }, { value: 'inwc', label: 'in. w.c. → Pa' }, { value: 'pa', label: 'Pa → in. w.c.' }, { value: 'cfm', label: 'CFM → m³/h, L/s' }, { value: 'm3h', label: 'm³/h → CFM, gpm' }] },
+      { id: 'kind', label: 'Convert', kind: 'select', default: 'btu', options: [{ value: 'btu', label: 'BTU/h → tons, kW' }, { value: 'ton', label: 'Tons → BTU/h, kW' }, { value: 'inwc', label: 'in. w.c. → Pa' }, { value: 'pa', label: 'Pa → in. w.c.' }, { value: 'cfm', label: 'CFM → m³/h, L/s' }, { value: 'm3h', label: 'm³/h → CFM, gpm' }, { value: 'gpm', label: 'gpm → L/min, m³/h, ft³/s' }, { value: 'lpm', label: 'L/min → gpm' }, { value: 'cfs', label: 'ft³/s (cfs) → gpm' }] },
       { id: 'x', label: 'Value', kind: 'number', default: 36000, step: 1 },
     ],
     compute: (v) => {
@@ -304,13 +304,16 @@ const BASE_TOOLS: Tool[] = [
         case 'pa': return { primary: { label: 'Inches of water column', value: fmt(x / U.paPerInWc, 3), unit: 'in. w.c.' } };
         case 'cfm': return { primary: { label: 'Cubic meters per hour', value: fmt(x * U.m3hPerCfm, 1), unit: 'm³/h' }, rows: [{ label: 'Liters per second', value: fmt(x * U.lsPerCfm, 1) }] };
         case 'm3h': return { primary: { label: 'CFM', value: fmt(x / U.m3hPerCfm, 1) }, rows: [{ label: 'US gpm (liquid)', value: fmt(x * U.gpmPerM3h, 2) }] };
+        case 'gpm': return { primary: { label: 'Liters per minute', value: fmt(x * U.lpmPerGpm, 2), unit: 'L/min' }, rows: [{ label: 'Cubic meters per hour', value: fmt(x / U.gpmPerM3h, 3) }, { label: 'Cubic feet per second', value: fmt(x / U.gpmPerCfs, 4) }] };
+        case 'lpm': return { primary: { label: 'US gallons per minute', value: fmt(x / U.lpmPerGpm, 2), unit: 'gpm' }, rows: [{ label: 'Cubic meters per hour', value: fmt(x * 0.06, 3) }] };
+        case 'cfs': return { primary: { label: 'US gallons per minute', value: fmt(x * U.gpmPerCfs, 1), unit: 'gpm' }, rows: [{ label: 'Liters per second', value: fmt(x * 28.31685, 2) }] };
         default: return { primary: { label: 'Tons of refrigeration', value: fmt(x / U.btuhPerTon, 2), unit: 'tons' }, rows: [{ label: 'kW', value: fmt(x / U.btuPerKwh, 2) }] };
       }
     },
-    formula: ['1 ton = 12,000 BTU/h', '1 kW = 3,412.14 BTU/h', '1 in. w.c. = 249.09 Pa', '1 CFM = 1.699 m³/h = 0.4719 L/s'],
+    formula: ['1 ton = 12,000 BTU/h', '1 kW = 3,412.14 BTU/h', '1 in. w.c. = 249.09 Pa', '1 CFM = 1.699 m³/h = 0.4719 L/s', '1 gpm = 3.785 L/min; 1 ft³/s = 448.8 gpm'],
     explanation: 'A ton of refrigeration is the heat absorbed by melting one short ton of ice in 24 hours, defined as 12,000 BTU/h.',
     example: '36,000 BTU/h = 3 tons = 10.55 kW.',
-    assumptions: ['in. w.c. referenced to water at 60 °F.'],
+    assumptions: ['in. w.c. referenced to water at 60 °F.', 'gpm means US gallons per minute (1 US gal = 3.785411784 L); an imperial gallon is 4.546 L.'],
     references: ['NIST Special Publication 811, Guide for the Use of SI'],
     related: [{ href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }],
   },

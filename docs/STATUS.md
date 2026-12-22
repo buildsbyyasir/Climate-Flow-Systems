@@ -1,5 +1,15 @@
 # Work log
 
+## 2026-12-22 — A-to-Z site audit and fixes
+
+Checked on a local production build: 332 sitemap URLs, all 200; 0 broken internal links or images; every page has one H1, a unique title (≤ 65 characters) and description (70–165), a canonical, og:image and twitter:image; every guide, resource and calculator has a hero image, a diagram and 1,800+ words.
+
+- SEO: brand suffix added to titles only when it fits; Open Graph and Twitter images (page hero, or a default 1200×630 image); `image` in TechArticle; per-page `lastModified` in the sitemap; CollectionPage + ItemList schema on hubs, /tools and /resources.
+- Internal links: contextual links in body paragraphs (one per paragraph, up to 12 per page, preferring less-linked pages) from `src/content/anchors.ts`; a "More in this section" box on every guide and calculator. Lowest inbound link count went from 2 to 4.
+- Design: category and section hubs rebuilt with unique intros, image cards, stats and "Start here" picks; removed "coming soon/planned" wording and the "Maintenances" plural bug; home page gained topic grid, latest guides, popular calculators and library sections; library and calculator indexes grouped with images; 404 page with search; responsive hero images (800 px variant).
+- Content: new range hood guide (page 282); keyword-gap sections on VOCs (HCHO), refrigerants (R-600a, R-290), dehumidifiers (industrial), fluid mechanics (drag, Stokes settling), bath fans (lights and heaters), furnaces (forced air); unit converter gained gpm, L/min and cfs. See docs/competitor-gaps.md.
+- Not changed: DNS, domain cutover and indexing (still noindex unless ALLOW_INDEXING=1).
+
 ## 2026-12-21 — original photography
 - 65 original images generated with FLUX 3.1 (bfl/flux-3.1-image) via Vercel AI Gateway, ~$0.0225 each (~$1.75 incl. redos): 7 homepage photos + one hero photo for each of the 35 articles and 23 calculators. Each was reviewed for technical accuracy; ones showing wrong equipment (inverted capture hood, boiler-like furnace, belt drive in a residential furnace, full-height "crawl space") were regenerated.
 - Gemini image models were requested but Vercel classes them as language models, so the image tool cannot return them; FLUX 3.1 was chosen by the owner as the cheaper alternative.

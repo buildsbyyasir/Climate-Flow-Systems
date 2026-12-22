@@ -289,4 +289,5 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/heating-cooling/boilers-radiant/boiler-vs-furnace': img('/img/pages/heating-cooling--boilers-radiant--boiler-vs-furnace.webp', 'Basement mechanical room with a wall-hung gas boiler, copper piping and expansion tank on the left and an upright furnace with its supply plenum and ductwork on the right'),
   '/resources/steam-tables': img('/img/pages/resources--steam-tables.webp', 'Old steam boiler in a basement with a pressure gauge, a glass sight glass showing the water level and black iron steam piping, with a wisp of steam at an air vent'),
   '/resources/thermal-expansion': img('/img/pages/resources--thermal-expansion.webp', 'Insulated hot water piping in a mechanical room with an overhead U-shaped expansion loop, roller supports, spring hangers and a stainless bellows expansion joint'),
+  '/ventilation/exhaust/range-hood': img('/img/pages/ventilation--exhaust--range-hood.webp', 'Stainless steel wall-mounted chimney range hood above a gas cooktop, with steam from a pot rising toward the hood'),
 };

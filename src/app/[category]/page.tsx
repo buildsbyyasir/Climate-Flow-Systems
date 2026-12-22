@@ -1,62 +1,91 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
+import { JsonLd } from '@/components/JsonLd';
+import { PageCard } from '@/components/PageCard';
+import { CATEGORY_HUBS, SUB_HUBS } from '@/content/hubs';
+import { PAGE_IMAGES } from '@/content/images';
+import { formatAnchor, formatPlural, monthYear } from '@/lib/formats';
 import { CATEGORIES, FORMATS, category, pagesIn, subcategoriesOf } from '@/lib/site';
-import { pageMeta } from '@/lib/seo';
+import { collectionLd, pageMeta } from '@/lib/seo';
+import { lastModified, variant } from '@/lib/summary';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => CATEGORIES.map((c) => ({ category: c.slug }));
 
 type P = { params: Promise<{ category: string }> };
 
+const live = (cat: string, sub?: string) => pagesIn(cat, sub).filter((p) => p.published).sort((a, b) => b.volume - a.volume);
+
 export async function generateMetadata({ params }: P) {
   const c = category((await params).category);
   if (!c) return {};
-  const live = pagesIn(c.slug).filter((p) => p.published).length;
-  return pageMeta({ title: `${c.name}: Guides & Calculators`, description: `${c.name} engineering guides, comparisons, troubleshooting and calculators from ClimateFlowSystems.`, path: `/${c.slug}`, noindex: live === 0 });
+  const h = CATEGORY_HUBS[c.slug];
+  const first = live(c.slug).find((p) => PAGE_IMAGES[p.url]);
+  return pageMeta({ title: h?.title ?? c.name, description: h?.description ?? `${c.name} guides and calculators.`, path: `/${c.slug}`, noindex: live(c.slug).length === 0, image: first ? PAGE_IMAGES[first.url] : undefined });
 }
 
 export default async function CategoryPage({ params }: P) {
   const c = category((await params).category);
   if (!c) notFound();
+  const h = CATEGORY_HUBS[c.slug];
+  const pages = live(c.slug);
+  const subs = subcategoriesOf(c.slug).filter((s) => live(c.slug, s.slug).length);
+  const calc = pages.filter((p) => p.format === 'Calculator').length;
+  const refs = pages.filter((p) => p.format === 'Technical Resource').length;
+  const updated = pages.map((p) => lastModified(p.url)).sort().pop()!;
   return (
-    <div className="container">
+    <div className="container" style={{ paddingBottom: 56 }}>
+      <JsonLd data={collectionLd({ name: c.name, description: h?.description ?? '', path: `/${c.slug}`, items: pages.map((p) => ({ name: p.title, path: p.url })) })} />
       <Breadcrumbs crumbs={[{ name: c.name, path: `/${c.slug}` }]} />
       <h1 className="hub-title">{c.name}</h1>
-      <p className="lede">Browse by topic. Published guides are linked; topics marked “coming soon” are on our research roadmap.</p>
-      <nav aria-label="Browse by format" style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginBottom: 28 }}>
-        {FORMATS.map((f) => {
-          const n = pagesIn(c.slug).filter((p) => p.format === f).length;
-          return n ? <a key={f} href={`#fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} className="pill" style={{ background: '#fff', color: 'var(--navy)', border: '1px solid var(--line)' }}>{f.endsWith('Maintenance') ? f : `${f}s`} · {n}</a> : null;
-        })}
-      </nav>
-      <div className="grid3" style={{ paddingBottom: 40 }}>
-        {subcategoriesOf(c.slug).map((s) => {
-          const pages = pagesIn(c.slug, s.slug).sort((a, b) => Number(b.published) - Number(a.published) || b.volume - a.volume);
+      {h && <p className="hub-intro">{h.intro}</p>}
+      <p className="hub-stats"><span><strong>{pages.length}</strong> guides</span><span><strong>{subs.length}</strong> sections</span>{calc > 0 && <span><strong>{calc}</strong> {calc === 1 ? 'calculator' : 'calculators'}</span>}{refs > 0 && <span><strong>{refs}</strong> {refs === 1 ? 'reference table' : 'reference tables'}</span>}<span>Updated {monthYear(updated)}</span></p>
+
+      {h?.start && (
+        <>
+          <h2 className="hub-h2">Start here</h2>
+          <div className="grid3">{h.start.map((u) => <PageCard key={u} url={u} />)}</div>
+        </>
+      )}
+
+      <h2 className="hub-h2">Sections</h2>
+      <div className="grid3">
+        {subs.map((s) => {
+          const list = live(c.slug, s.slug);
+          const img = list.map((p) => PAGE_IMAGES[p.url]).find(Boolean);
+          const sh = SUB_HUBS[`${c.slug}/${s.slug}`];
           return (
-            <section key={s.slug} className="card" style={{ padding: 22 }}>
-              <h2 style={{ margin: '0 0 12px', fontSize: 19 }}><Link href={`/${c.slug}/${s.slug}`} style={{ color: 'var(--ink)' }}>{s.name}</Link></h2>
-              <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8, fontSize: 14 }}>
-                {pages.slice(0, 8).map((p) => <li key={p.url}>{p.published ? <Link href={p.url}>{p.title}</Link> : <span style={{ color: 'var(--muted)' }}>{p.title} <em style={{ fontSize: 12 }}>· coming soon</em></span>}</li>)}
-              </ul>
-              {pages.length > 8 && <Link href={`/${c.slug}/${s.slug}`} style={{ display: 'inline-block', marginTop: 12, fontSize: 14, fontWeight: 600 }}>All {pages.length} topics →</Link>}
+            <section key={s.slug} className="card sub-card">
+              {img && <Link href={`/${c.slug}/${s.slug}`} className="sub-img" tabIndex={-1} aria-hidden="true"><img src={variant(img.src, 480)} width={480} height={210} alt={img.alt} loading="lazy" decoding="async" /></Link>}
+              <div className="sub-b">
+                <h2><Link href={`/${c.slug}/${s.slug}`}>{s.name}</Link></h2>
+                {sh && <p>{sh.description}</p>}
+                <ul>{list.slice(0, 4).map((p) => <li key={p.url}><Link href={p.url}>{p.title.split(':')[0]}</Link></li>)}</ul>
+                <Link className="all" href={`/${c.slug}/${s.slug}`}>All {list.length} {list.length === 1 ? 'guide' : 'guides'} →</Link>
+              </div>
             </section>
           );
         })}
       </div>
+
+      <h2 className="hub-h2">Browse by format</h2>
+      <nav aria-label="Browse by format" className="fmt-nav">
+        {FORMATS.map((f) => {
+          const n = pages.filter((p) => p.format === f).length;
+          return n ? <a key={f} href={`#${formatAnchor(f)}`}>{formatPlural(f)} · {n}</a> : null;
+        })}
+      </nav>
       {FORMATS.map((f) => {
-        const list = pagesIn(c.slug).filter((p) => p.format === f).sort((a, b) => Number(b.published) - Number(a.published) || b.volume - a.volume);
+        const list = pages.filter((p) => p.format === f);
         if (!list.length) return null;
         return (
-          <section key={f} id={`fmt-${f.replace(/\W+/g, '-').toLowerCase()}`} style={{ marginBottom: 32 }}>
-            <h2 style={{ fontSize: 22 }}>{f.endsWith('Maintenance') ? f : `${f}s`}</h2>
-            <ul style={{ columns: '2 320px', gap: 32, paddingLeft: 18, fontSize: 15 }}>
-              {list.map((p) => <li key={p.url} style={{ marginBottom: 6 }}>{p.published ? <Link href={p.url}>{p.title}</Link> : <span style={{ color: 'var(--muted)' }}>{p.title} · coming soon</span>}</li>)}
-            </ul>
+          <section key={f} id={formatAnchor(f)}>
+            <h3 style={{ fontSize: 19, margin: '28px 0 10px' }}>{formatPlural(f)}</h3>
+            <ul className="fmt-list">{list.map((p) => <li key={p.url}><Link href={p.url}>{p.title}</Link></li>)}</ul>
           </section>
         );
       })}
-      <div style={{ height: 32 }} />
     </div>
   );
 }

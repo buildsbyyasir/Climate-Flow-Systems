@@ -5,6 +5,7 @@ import { JsonLd } from '@/components/JsonLd';
 import { RESOURCES } from '@/content/resources';
 import { RESOURCE_ARTICLES } from '@/content/resource-articles';
 import { ArticleView } from '@/components/ArticleView';
+import { PAGE_IMAGES } from '@/content/images';
 import { articleLd, faqLd, pageMeta } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -15,9 +16,9 @@ const D = '2026-12-20';
 export async function generateMetadata({ params }: P) {
   const path = `/resources/${(await params).slug}`;
   const a = RESOURCE_ARTICLES[path];
-  if (a) return pageMeta({ title: a.seoTitle, description: a.description, path, type: 'article', modified: a.modified });
+  if (a) return pageMeta({ title: a.seoTitle, description: a.description, path, type: 'article', modified: a.modified, image: PAGE_IMAGES[path] });
   const r = RESOURCES[path];
-  return r ? pageMeta({ title: r.seoTitle, description: r.description, path, type: 'article' }) : {};
+  return r ? pageMeta({ title: r.seoTitle, description: r.description, path, type: 'article', image: PAGE_IMAGES[path] }) : {};
 }
 
 export default async function ResourcePage({ params }: P) {
@@ -25,7 +26,7 @@ export default async function ResourcePage({ params }: P) {
   const a = RESOURCE_ARTICLES[path];
   if (a) return (
     <div className="container">
-      <JsonLd data={articleLd({ title: a.title, description: a.description, path, published: a.published, modified: a.modified })} />
+      <JsonLd data={articleLd({ title: a.title, description: a.description, path, published: a.published, modified: a.modified, image: PAGE_IMAGES[path]?.src })} />
       {a.faqs.length > 0 && <JsonLd data={faqLd(a.faqs)} />}
       <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: a.title.split(':')[0], path }]} />
       <ArticleView a={a} path={path} />
@@ -35,7 +36,7 @@ export default async function ResourcePage({ params }: P) {
   if (!r) notFound();
   return (
     <div className="container">
-      <JsonLd data={articleLd({ title: r.title, description: r.description, path, published: D, modified: D })} />
+      <JsonLd data={articleLd({ title: r.title, description: r.description, path, published: D, modified: D, image: PAGE_IMAGES[path]?.src })} />
       <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: r.title.split(':')[0], path }]} />
       <article className="prose" style={{ maxWidth: 900, paddingBottom: 64 }}>
         <span className="pill">Technical Resource</span>

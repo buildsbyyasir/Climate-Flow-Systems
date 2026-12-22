@@ -99,7 +99,7 @@ export const NEW19: Record<string, Article> = {
     seoTitle: 'HVAC Refrigerants: R-22, R-410A, R-454B, R-32 and the Transition',
     title: 'HVAC Refrigerants Explained: R-22 Phaseout, R-410A, the Move to A2L Refrigerants R-454B and R-32, GWP Limits and What Homeowners Should Know',
     description: 'A guide to HVAC refrigerants: R-22 phaseout, R-410A, A2L refrigerants R-454B and R-32, GWP and EPA technology transition rules, safety, service and what it means.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Refrigerants are the working fluids that carry heat in air conditioners and heat pumps. US residential systems have moved from R-22 to R-410A and now to lower-global-warming-potential refrigerants such as R-454B and R-32, driven by environmental regulations. These changes affect what equipment can be manufactured and installed, how systems are serviced and what homeowners pay for repairs. This guide explains how refrigerants work, what GWP means, the key EPA rules under the AIM Act, the properties and safety class of new A2L refrigerants, and practical advice for owners of older systems.',
     keyPoints: [
       'R-22 production for new equipment ended years ago; remaining supply is limited and expensive.',
@@ -191,6 +191,12 @@ export const NEW19: Record<string, Article> = {
         'When replacing, replace indoor and outdoor components as a matched system.',
         'Ask about leak detection and refrigerant warranties on new equipment.',
       ] },
+      { type: 'h2', id: 'r600a-r290', text: 'R-600a (isobutane) and R-290 (propane)' },
+      { type: 'p', text: 'Two hydrocarbon refrigerants show up on many appliance nameplates. R-600a is isobutane and R-290 is propane. Both have ozone depletion potential of zero and global warming potentials in the single digits, both are classed A3 (higher flammability) under ASHRAE Standard 34, and both are used in small, factory-sealed systems where the charge is tiny. R-600a dominates new household refrigerators and freezers; R-290 is used in stand-alone commercial display cases, some window and portable air conditioners, and many monobloc air-to-water heat pumps.' },
+      { type: 'table', caption: 'Computed with CoolProp; gauge pressures referenced to 14.696 psia. R-290 runs at pressures close to R-22; R-600a runs well below R-134a and in a vacuum on the low side of a freezer.', head: ['Refrigerant', 'Boiling point at 1 atm', 'Saturation pressure at −10°F', 'At 40°F', 'At 104°F'], rows: [['R-600a (isobutane)', '10.9°F (−11.7°C)', '11 in. Hg vacuum', '11.9 psig', '62.3 psig'], ['R-290 (propane)', '−43.8°F (−42.1°C)', '16.7 psig', '63.9 psig', '183.9 psig'], ['R-134a', '−14.9°F (−26.1°C)', '1.9 psig', '35.0 psig', '132.7 psig'], ['R-22', '−41.5°F (−40.8°C)', '16.5 psig', '68.6 psig', '207.7 psig']] },
+      { type: 'p', text: 'In the United States, EPA’s SNAP program lists R-600a, R-290 and the blend R-441A as acceptable in household refrigerators and freezers only in new equipment that meets UL 60335-2-24, which limits each refrigerant circuit to 150 grams. They are not approved retrofit refrigerants: putting isobutane or propane into a refrigerator, freezer or air conditioner designed for R-134a, R-22 or R-410A is unsafe and not permitted.' },
+      { type: 'callout', tone: 'safety', title: 'Servicing hydrocarbon systems', text: 'Work on R-600a and R-290 equipment calls for tools rated for flammable refrigerants: non-sparking recovery equipment, a leak detector that responds to hydrocarbons, ventilation of the work area and no ignition sources. Follow the appliance’s service instructions, which usually specify a process tube and a brazing procedure after the charge is removed.' },
+      { type: 'p', text: 'For homeowners the practical points are simple. A refrigerator marked R-600a needs no special care in normal use, but it should be moved and recycled with the refrigerant circuit intact. A window AC or portable unit labeled R-290 is designed and listed for its small charge, with requirements on room size and installation in its manual. Neither refrigerant can be used to top up a different system.' },
     ],
     faqs: [
       { q: 'What refrigerant does my AC use?', a: 'Check the nameplate on the outdoor unit; it lists the refrigerant type and charge.' },
@@ -199,6 +205,8 @@ export const NEW19: Record<string, Article> = {
       { q: 'Are A2L refrigerants safe?', a: 'They are lower toxicity and mildly flammable; equipment and codes include safety measures.' },
       { q: 'Can I add R-454B to my R-410A system?', a: 'No; systems must use the refrigerant they were designed for.' },
       { q: 'What is GWP?', a: 'Global warming potential, comparing a gas’s warming effect with CO2.' },
+      { q: 'Is R-600a the same as R-134a?', a: 'No. R-600a is isobutane, a flammable hydrocarbon with much lower operating pressures. It is not a drop-in replacement for R-134a and is approved only in new equipment designed and listed for it.' },
+      { q: 'What is R-600a refrigerant used for?', a: 'Mainly household refrigerators and freezers, which hold a small factory-sealed charge of 150 grams or less per circuit under UL 60335-2-24.' },
     ],
     references: ['US EPA, Technology Transitions rules and fact sheets (2023–2026)', 'Federal Register, 88 FR 2023-28500 interim final rule', 'US EPA, Technology Transitions Reconsideration Final Rule (May 2026)', 'ASHRAE Standard 34, Designation and Safety Classification of Refrigerants', 'UL 60335-2-40'],
     related: [{ href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }],
@@ -535,6 +543,6 @@ export const NEW19: Record<string, Article> = {
       { q: 'Does a recirculating hood need makeup air?', a: 'No, because it does not exhaust air outdoors, though it removes less moisture and pollutants.' },
     ],
     references: ['International Residential Code, Section M1503 Makeup air', 'Journal of Light Construction, Makeup air for kitchen range hoods', 'Fine Homebuilding, The basics of makeup air', 'Green Building Advisor, All about makeup air', 'Penn State PHRC, Makeup air threshold brief'],
-    related: [{ href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }],
+    related: [{ href: '/ventilation/fundamentals/negative-air-pressure-stack-effect', label: 'Negative Pressure and Stack Effect' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/ventilation/exhaust/range-hood', label: 'Range Hood CFM Sizing' }],
   },
 };

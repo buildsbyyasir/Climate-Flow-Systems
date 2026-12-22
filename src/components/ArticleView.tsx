@@ -1,10 +1,12 @@
 import Link from 'next/link';
 import type { Article, Block } from '@/content/types';
-import { isPublished } from '@/lib/site';
+import { isPublished, pageByUrl, pagesIn, subcategory } from '@/lib/site';
 import { AdSlot } from './AdSlot';
 import { Comments } from './Comments';
 import { Diagram } from './Diagrams';
 import { PAGE_IMAGES } from '@/content/images';
+import { BASE, Linker } from '@/lib/autolink';
+import { variant } from '@/lib/summary';
 
 /** Section ids, made unique so two sections with the same id never break anchors. */
 export function headingIds(blocks: Block[]): Map<number, string> {
@@ -37,7 +39,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
         </div>
         {PAGE_IMAGES[path] && (
           <figure className="art-photo">
-            <img src={PAGE_IMAGES[path].src} width={PAGE_IMAGES[path].width} height={PAGE_IMAGES[path].height} alt={PAGE_IMAGES[path].alt} fetchPriority="high" />
+            <img src={PAGE_IMAGES[path].src} srcSet={`${variant(PAGE_IMAGES[path].src, 800)} 800w, ${PAGE_IMAGES[path].src} 1536w`} sizes="(max-width: 820px) 100vw, 780px" width={PAGE_IMAGES[path].width} height={PAGE_IMAGES[path].height} alt={PAGE_IMAGES[path].alt} fetchPriority="high" />
             <figcaption>{PAGE_IMAGES[path].caption}</figcaption>
           </figure>
         )}
@@ -53,7 +55,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
             <ol>{toc.map((h) => <li key={h.id}><a href={`#${h.id}`}>{h.text}</a></li>)}{a.faqs.length > 0 && <li><a href="#faq">FAQs</a></li>}</ol>
           </nav>
         )}
-        <Blocks blocks={a.blocks} />
+        <Blocks blocks={a.blocks} path={path} />
         {a.faqs.length > 0 && (
           <>
             <h2 id="faq">FAQs</h2>
@@ -69,6 +71,7 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
       </article>
       <aside>
         <RelatedBox links={a.related} />
+        <SectionBox path={path} exclude={a.related.map((r) => r.href)} />
         <AdSlot variant="sidebar" />
       </aside>
     </div>
@@ -81,15 +84,38 @@ export function RelatedBox({ links, title = 'Related tools & guides' }: { links:
   return <div className="sidebox"><h2>{title}</h2><ul>{live.map((l) => <li key={l.href}><Link href={l.href}>{l.label}</Link></li>)}</ul></div>;
 }
 
-export function Blocks({ blocks }: { blocks: Block[] }) {
+/** Up to four other guides from the same section, favouring pages that are linked least elsewhere. */
+export function SectionBox({ path, exclude }: { path: string; exclude: string[] }) {
+  const me = pageByUrl(path);
+  if (!me) return null;
+  const s = subcategory(me.category, me.subcategory);
+  const all = pagesIn(me.category, me.subcategory)
+    .filter((p) => p.published && p.url !== path && !exclude.includes(p.url))
+    .sort((x, y) => (BASE.get(x.url) ?? 0) - (BASE.get(y.url) ?? 0) || y.volume - x.volume);
+  // Two least-linked pages, then two more chosen by a stable rotation so every sibling gets linked from somewhere.
+  const rest = all.slice(2);
+  const h = [...path].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) >>> 0, 7);
+  const list = [...all.slice(0, 2), ...rest.map((_, i) => rest[(h + i) % rest.length]).slice(0, 2)];
+  if (!list.length || !s) return null;
+  return (
+    <div className="sidebox">
+      <h2>More in {s.name}</h2>
+      <ul>{list.map((p) => <li key={p.url}><Link href={p.url}>{p.title.split(':')[0]}</Link></li>)}</ul>
+      <Link href={`/${me.category}/${me.subcategory}`} style={{ display: 'inline-block', marginTop: 10, fontSize: 13, fontWeight: 600 }}>All {s.name} guides →</Link>
+    </div>
+  );
+}
+
+export function Blocks({ blocks, path }: { blocks: Block[]; path?: string }) {
   const ids = headingIds(blocks);
+  const L = path ? new Linker(path) : null;
   return (
     <>
         {blocks.map((b, i) => {
           switch (b.type) {
             case 'h2': return <h2 key={i} id={ids.get(i)}>{b.text}</h2>;
             case 'h3': return <h3 key={i}>{b.text}</h3>;
-            case 'p': return <p key={i}>{b.text}</p>;
+            case 'p': return <p key={i}>{L ? L.link(b.text) : b.text}</p>;
             case 'ul': return <ul key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ul>;
             case 'ol': return <ol key={i}>{b.items.map((t) => <li key={t}>{t}</li>)}</ol>;
             case 'table': return (

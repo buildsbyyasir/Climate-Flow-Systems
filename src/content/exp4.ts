@@ -91,7 +91,7 @@ export const EXP4: Record<string, Article> = {
     seoTitle: 'Attic Ventilation: Baffles, Attic Fans, Soffit & Ridge Vents',
     title: 'Attic Ventilation: Baffles, Soffit and Ridge Vents, Attic Fans and Code Requirements',
     description: 'Attic ventilation explained: IRC 1/150 and 1/300 vent rules, installing attic baffles, soffit vs ridge vents, and whether attic and solar fans help.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'A vented attic is designed to be cold in winter and to carry away moisture and excess heat with a steady flow of outdoor air. Done right, attic ventilation keeps roof sheathing dry, reduces ice dams and extends shingle life. Done wrong — blocked soffits, mixed vent types, or powered fans pulling conditioned air out of the house — it can make moisture and energy problems worse. This guide covers the physics, the code requirements, how to install baffles, the vent types, and the evidence on attic fans.',
     blocks: [
       { type: 'h2', id: 'why', text: 'What attic ventilation is for' },
@@ -113,7 +113,7 @@ export const EXP4: Record<string, Article> = {
       { type: 'p', text: 'Section R806 of the International Residential Code sets the minimum net free ventilating area for vented attics at 1/150 of the area of the vented space. The requirement may be reduced to 1/300 when at least 40 percent and not more than 50 percent of the required ventilating area is provided by vents in the upper portion of the attic, no more than 3 feet below the ridge, with the balance provided by eave or cornice vents; some editions add a ceiling vapor retarder condition in the coldest climate zones. The IRC also requires a minimum 1-inch air space between insulation and roof sheathing at the location of each vent.' },
       { type: 'formula', lines: ['Required NFA (ft²) = attic floor area ÷ 150   (or ÷ 300 with balanced high/low venting)', 'NFA in in² = ft² × 144; split about 50/50 between intake and exhaust'], where: 'Example: a 1,500 ft² attic at 1/300 needs 5 ft² (720 in²) of net free area — about 360 in² at the soffits and 360 in² at the ridge. Use each product’s listed NFA per linear foot or per vent. The attic ventilation calculator on this site does the arithmetic.' },
       { type: 'ad' },
-      { type: 'h2', id: 'baffles', text: 'Attic baffles (rafter vents)' },
+      { type: 'h2', id: 'baffles', text: 'Attic insulation baffles (rafter vents)' },
       { type: 'p', text: 'Baffles, also called rafter vents or insulation stops, are channels installed between rafters at the eaves. They hold insulation away from the roof deck so air from the soffit vents can reach the attic, and they let you insulate fully over the top plate of the exterior walls, which is often the coldest part of the ceiling. Without baffles, blown insulation commonly drifts into the eaves and blocks the soffits, cutting off intake air.' },
       { type: 'ol', items: [
         'Air-seal the top plates and any openings at the eaves first.',

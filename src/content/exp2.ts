@@ -8,7 +8,7 @@ export const EXP2: Record<string, Article> = {
     seoTitle: 'Mold in the House: Signs, Black Mold, Health Effects & Cleanup',
     title: 'Mold in the Home: Warning Signs, Health Effects, Testing & Removal',
     description: 'Signs of mold in a house, what black mold looks like, what CDC says about health effects and “mold toxicity”, when testing helps, and how to clean up and prevent it.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Mold is a fungus that grows wherever moisture stays high for long enough on something it can feed on — drywall paper, wood, dust, carpet backing or ceiling tiles. Mold spores are present everywhere outdoors and indoors, so the goal is not a spore-free house; it is keeping indoor surfaces dry enough that mold cannot grow. This guide covers how to recognize a mold problem, what public-health agencies say about its health effects (including the popular idea of “mold toxicity”), when testing is and is not useful, how to clean up safely, and how HVAC and moisture control keep it from coming back.',
     blocks: [
       { type: 'h2', id: 'why', text: 'Why mold grows indoors' },
@@ -52,7 +52,7 @@ export const EXP2: Record<string, Article> = {
         'Attic sheathing: dark staining on the underside of roof decking usually comes from warm, moist house air leaking into the attic or from bath fans venting into it.',
         'Behind furniture on exterior walls: cold, poorly ventilated corners stay damp; leave a gap and improve insulation.',
       ] },
-      { type: 'h2', id: 'health', text: 'Health effects: what the evidence shows' },
+      { type: 'h2', id: 'health', text: 'Mold exposure symptoms and health effects: what the evidence shows' },
       { type: 'p', text: 'According to the CDC, exposure to damp and moldy environments may cause a variety of health effects, or none at all. For people who are sensitive to mold, symptoms can include a stuffy nose, sore throat, coughing or wheezing, burning eyes or skin rash. People with asthma or mold allergies may have stronger reactions, and people with weakened immune systems are at higher risk of mold infections.' },
       { type: 'callout', tone: 'note', title: 'About “mold toxicity” and “black mold poisoning”', text: 'Some molds produce mycotoxins, and online lists of “mold toxicity symptoms” are common. The CDC states that a link between molds — including Stachybotrys chartarum — and effects such as memory loss or lethargy has not been proven, and that there is no blood test for mold exposure. If you have symptoms, talk to a physician (often an allergist) rather than relying on online symptom lists or home test kits.' },
       { type: 'ad' },
@@ -108,7 +108,7 @@ export const EXP2: Record<string, Article> = {
     seoTitle: 'Basement Drainage, Leaks & Moisture: Causes and Fixes',
     title: 'Basement Moisture: Drainage, Leaks, Flooding and How Water Is Controlled',
     description: 'Why basements leak, flood or smell musty, and how grading, gutters, drain tile, sump pumps, waterproofing and dehumidifiers fix each cause.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Basements sit in the ground, so they are always surrounded by soil moisture and sometimes by water under pressure. Wet basements are caused by four different mechanisms — bulk water from rain and groundwater, capillary wicking through concrete, water vapor moving through walls and floors, and condensation on cool surfaces — and each needs a different fix. Diagnosing which one you have before spending money is the most important step. This guide explains how water gets in, how drainage and waterproofing systems work, and how to keep a basement dry and free of musty odors.',
     blocks: [
       { type: 'h2', id: 'mechanisms', text: 'The four ways water gets into a basement' },
@@ -158,7 +158,7 @@ export const EXP2: Record<string, Article> = {
       ] },
       { type: 'h2', id: 'cracks', text: 'Foundation cracks: which are leaks and which are structural' },
       { type: 'p', text: 'Thin vertical or diagonal shrinkage cracks in poured concrete are common and usually not structural; they matter when they leak. Cracks that are wider than about 1/4 inch, are getting wider, are offset in plane, or form stair-step patterns in block walls — and any horizontal crack with inward bowing — can indicate soil pressure or settlement and should be evaluated by a structural engineer before waterproofing.' },
-      { type: 'h2', id: 'leak-locations', text: 'Basement leak repair by location' },
+      { type: 'h2', id: 'leak-locations', text: 'Water seeping through basement walls or floors: repairs by location' },
       { type: 'table', head: ['Where water appears', 'Likely path', 'Typical repair'], rows: [
         ['Along the wall–floor joint', 'Hydrostatic pressure at the footing cold joint', 'Interior perimeter drain and sump; exterior drain tile if excavating'],
         ['Through a vertical crack', 'Shrinkage crack in poured concrete', 'Polyurethane crack injection after fixing outside drainage'],

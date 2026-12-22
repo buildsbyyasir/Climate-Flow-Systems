@@ -1,10 +1,15 @@
 import Link from 'next/link';
 import { AdSlot } from '@/components/AdSlot';
 import { ARTICLES } from '@/content/articles';
+import { CatIcon } from '@/components/MainNav';
+import { PageCard } from '@/components/PageCard';
+import { CATEGORY_META } from '@/lib/categoryMeta';
+import { CATEGORIES, NAV_LABEL, pagesIn, publishedPages } from '@/lib/site';
 import { pageMeta } from '@/lib/seo';
 import { SITE } from '@/lib/site';
+import { summary } from '@/lib/summary';
 
-export const metadata = pageMeta({ title: `${SITE.name} — HVAC, Airflow & Ventilation Engineering Guides`, description: SITE.description, path: '/' });
+export const metadata = pageMeta({ title: `${SITE.name}: HVAC, Airflow & Ventilation Engineering`, description: SITE.description, path: '/' });
 
 /*
  * Layout follows the supplied homepage reference section by section.
@@ -33,8 +38,12 @@ const WALKTHROUGHS = [
   { href: '/tools/dehumidifier-size-calculator', t: 'Dehumidifier Pint Capacity Sizing', lhs: 'lb/h', num: '4.5 × CFM × ΔW', den: '7,000', d: 'Moisture load from outdoor-air flow and the humidity-ratio difference in grains, converted to the pints per day a dehumidifier must remove.' },
 ];
 
+const POPULAR_TOOLS = ['/tools/btu-calculator', '/tools/cfm-calculator', '/tools/duct-size-calculator', '/tools/dehumidifier-size-calculator', '/tools/psychrometric-calculator', '/tools/static-pressure-calculator', '/tools/heat-loss-calculator', '/tools/air-purifier-room-size-calculator'];
+const LIBRARY = ['/resources/duct-size-chart', '/resources/refrigerant-pt-chart', '/resources/air-filter-sizes', '/resources/ashrae-62.2-ventilation-table', '/resources/steam-tables', '/resources/properties-of-air', '/resources/hvac-serial-number-lookup', '/resources/hvac-maintenance-checklist'];
+
 export default function Home() {
   const f = ARTICLES[FEATURED.url];
+  const latest = publishedPages().filter((p) => !p.url.startsWith('/tools/') && summary(p.url)).sort((a, b) => (summary(b.url)!.modified + b.url).localeCompare(summary(a.url)!.modified + a.url)).slice(0, 8);
   return (
     <>
       <div className="home-top">
@@ -65,6 +74,22 @@ export default function Home() {
           </aside>
         </section>
       </div>
+
+      <section className="container section" aria-labelledby="topics">
+        <h2 id="topics">Browse by Topic</h2>
+        <p className="lede">{publishedPages().length} engineering guides, calculators and reference tables across seven areas of building climate and airflow.</p>
+        <div className="grid4">
+          {CATEGORIES.map((c) => {
+            const n = pagesIn(c.slug).filter((p) => p.published).length;
+            return (
+              <Link key={c.slug} href={`/${c.slug}`} className="card cat-tile">
+                <CatIcon parts={CATEGORY_META[c.slug]?.icon ?? []} size={26} />
+                <span><strong>{NAV_LABEL[c.slug] ?? c.name}</strong><span className="d">{CATEGORY_META[c.slug]?.blurb}</span><span className="n">{n} guides →</span></span>
+              </Link>
+            );
+          })}
+        </div>
+      </section>
 
       <section className="cmp"><div className="container section">
         <h2>Head-to-Head Engineering Comparisons</h2>
@@ -115,6 +140,26 @@ export default function Home() {
             </Link>
           ))}
         </div>
+      </section>
+
+      <section className="band"><div className="container section">
+        <h2>Latest Engineering Guides</h2>
+        <p className="lede">Newly published and recently revised guides, each with diagrams, worked numbers and cited standards.</p>
+        <div className="grid4">{latest.map((p) => <PageCard key={p.url} url={p.url} compact />)}</div>
+      </div></section>
+
+      <section className="container section">
+        <h2>Popular HVAC Calculators</h2>
+        <p className="lede">Free calculators that show the formula, the assumptions and a worked example for every result.</p>
+        <div className="grid4">{POPULAR_TOOLS.map((u) => <PageCard key={u} url={u} compact />)}</div>
+        <p style={{ marginTop: 18 }}><Link className="more" href="/tools">All calculators →</Link></p>
+      </section>
+
+      <section className="container section" style={{ paddingTop: 0 }}>
+        <h2>Engineering Library</h2>
+        <p className="lede">Reference charts and tables used across the guides: duct sizing, refrigerant pressures, filter sizes, ventilation rates and fluid properties.</p>
+        <div className="grid4">{LIBRARY.map((u) => <PageCard key={u} url={u} compact />)}</div>
+        <p style={{ marginTop: 18 }}><Link className="more" href="/resources">Full engineering library →</Link></p>
       </section>
     </>
   );

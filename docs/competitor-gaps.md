@@ -541,3 +541,21 @@ Competitor and reference pages seen in this batch's searches: manufacturer and r
 | /heating-cooling/boilers-radiant/boiler-vs-furnace | Pros/cons lists with outdated boiler standards and no distribution math | Current 2021 boiler minimums and ENERGY STAR levels with chart, withdrawn 2023 proposal, AFUE × distribution efficiency table, cooling and switching guidance, zoning, operating cost |
 | /resources/steam-tables | Printed-table scans or calculators without HVAC context | Computed I-P tables by temperature and psig, SI table, superheated values, quality formulas, condensate, flash steam, humidifier and altitude examples, IAPWS history |
 | /resources/thermal-expansion | Coefficient lists without pipe or water consequences | Sourced coefficient table with ranges, expansion per 100 ft chart, worked CPVC and copper examples, water expansion table and chart, restrained stress, accommodation methods, design checklist |
+
+## Site-wide audit — 2026-12-22
+
+**Re-check of earlier gap claims.** Every "Our page adds" item logged above was checked against the built page text and block structure (tables, formulas, process diagrams, bar charts). All claimed additions are present; items flagged by the automated word match were wording differences (for example "decision diagram" is a process diagram, "quote checklist" is an ordered list).
+
+**Keyword coverage.** Both keyword files (3,700 rows after de-duplication) were matched against every page's title, headings and body. Most unmatched rows were brand, retailer, local ("near me", city AQI), medical (blood CO₂) or off-topic (car filters, BMI) queries and were left out on purpose. Real gaps found and filled:
+
+| Gap | Keywords | What was added |
+|---|---|---|
+| No kitchen range hood guide | range hood, range exhaust insert, under-cabinet and ductless range hoods, installing vent hood exhaust | New page /ventilation/exhaust/range-hood: LBNL capture-efficiency findings, CFM rules with chart, hood types, duct velocity table, ductless limits, IRC 400 CFM makeup air rule, California Table 150.0-G values |
+| HCHO readings unexplained | hcho, formaldehyde levels | VOC page: HCHO on monitors, WHO and OEHHA reference values with ppb conversion, sensor cross-sensitivity, lab confirmation |
+| Hydrocarbon refrigerants | r600a refrigerant, refrigerant r 600, R-290 | Refrigerants page: R-600a and R-290 section with CoolProp pressure table and EPA SNAP/UL 60335-2-24 limits |
+| Industrial dehumidifiers | industrial dehumidifier | Buying guide: LGR, desiccant and pool units, AHAM vs DOE ratings, latent-load formula with worked example |
+| Drag force | drag force formula | Fluid mechanics page: drag equation, C_D table, Stokes settling velocities for PM |
+| Flow unit conversions | gpm to L/min, L/min to gpm, cfs to gpm | Unit converter: three new conversions (tested) and a gpm/L/min/m³/h/cfs table |
+| Fans with lights | bathroom vent fans with lights | Bath fan page: combination fan-light and heater section with NEC 410.10(D) rules |
+| Forced-air heating | what is forced air heating | Furnace page: forced-air section and FAQ |
+| Heading wording | plug-in and battery CO alarms, disadvantages of mini-splits, attic insulation baffles, mold exposure symptoms, water seeping through basement walls | Existing sections renamed to match how people search; one CO FAQ added (is CO heavier than air) |

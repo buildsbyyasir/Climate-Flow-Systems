@@ -1,6 +1,7 @@
 import { notFound } from 'next/navigation';
-import { Blocks, RelatedBox } from '@/components/ArticleView';
+import { Blocks, RelatedBox, SectionBox } from '@/components/ArticleView';
 import { PAGE_IMAGES } from '@/content/images';
+import { variant } from '@/lib/summary';
 import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { Comments } from '@/components/Comments';
@@ -16,7 +17,7 @@ type P = { params: Promise<{ slug: string }> };
 
 export async function generateMetadata({ params }: P) {
   const t = toolBySlug((await params).slug);
-  return t ? pageMeta({ title: t.title, description: t.description, path: `/tools/${t.slug}` }) : {};
+  return t ? pageMeta({ title: t.title, description: t.description, path: `/tools/${t.slug}`, image: PAGE_IMAGES[`/tools/${t.slug}`] }) : {};
 }
 
 export default async function ToolPage({ params }: P) {
@@ -49,7 +50,7 @@ export default async function ToolPage({ params }: P) {
           <AdSlot />
           <h2 id="assumptions">Assumptions and limits</h2>
           <ul>{t.assumptions.map((a) => <li key={a}>{a}</li>)}</ul>
-          {t.guide && <Blocks blocks={t.guide} />}
+          {t.guide && <Blocks blocks={t.guide} path={path} />}
           {t.faqs?.length ? (<><h2 id="faq">FAQs</h2>{t.faqs.map((f, i) => <details key={f.q} open={i === 0}><summary>{f.q}</summary><p style={{ margin: '10px 0 0' }}>{f.a}</p></details>)}</>) : null}
           <h2 id="references" style={{ fontSize: 18 }}>References</h2>
           <ul>{t.references.map((r) => <li key={r} style={{ fontSize: 14 }}>{r}</li>)}</ul>
@@ -58,11 +59,12 @@ export default async function ToolPage({ params }: P) {
         <aside>
           {PAGE_IMAGES[`/tools/${t.slug}`] && (
             <figure className="art-photo" style={{ margin: 0 }}>
-              <img src={PAGE_IMAGES[`/tools/${t.slug}`].src} width={PAGE_IMAGES[`/tools/${t.slug}`].width} height={PAGE_IMAGES[`/tools/${t.slug}`].height} alt={PAGE_IMAGES[`/tools/${t.slug}`].alt} loading="lazy" />
+              <img src={variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 800)} srcSet={`${variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 480)} 480w, ${variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 800)} 800w`} sizes="(max-width: 820px) 100vw, 320px" width={PAGE_IMAGES[`/tools/${t.slug}`].width} height={PAGE_IMAGES[`/tools/${t.slug}`].height} alt={PAGE_IMAGES[`/tools/${t.slug}`].alt} loading="lazy" />
               <figcaption>{PAGE_IMAGES[`/tools/${t.slug}`].caption}</figcaption>
             </figure>
           )}
           <RelatedBox links={t.related} />
+          <SectionBox path={path} exclude={t.related.map((r) => r.href)} />
           <AdSlot variant="sidebar" />
         </aside>
       </div>

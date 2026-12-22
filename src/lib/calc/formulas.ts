@@ -171,4 +171,6 @@ export const UNITS = {
   m3hPerCfm: 1.699011,
   lsPerCfm: 0.4719474,
   gpmPerM3h: 4.402868,
+  lpmPerGpm: 3.785412, // 1 US gallon = 3.785411784 L (exact)
+  gpmPerCfs: 448.8312, // 1 ft³ = 7.480519 US gal; × 60 s/min
 };
