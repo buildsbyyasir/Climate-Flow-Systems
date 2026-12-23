@@ -34,7 +34,10 @@ export const organizationLd = () => ({
   '@type': 'Organization',
   name: SITE.name,
   url: SITE.url,
-  logo: absolute('/logo.svg'),
+  // A square raster logo: Google's logo guidelines ask for at least 112x112 px in a format Google Images indexes.
+  logo: { '@type': 'ImageObject', url: absolute('/icon-512.png'), width: 512, height: 512 },
+  description: SITE.description,
+  slogan: SITE.tagline,
 });
 
 export const websiteLd = () => ({
@@ -56,7 +59,7 @@ export const articleLd = (a: { title: string; short?: string; description: strin
   datePublished: a.published,
   dateModified: a.modified,
   author: { '@type': 'Organization', name: `${SITE.name} Editorial Team`, url: absolute('/editorial-policy') },
-  publisher: { '@type': 'Organization', name: SITE.name, logo: { '@type': 'ImageObject', url: absolute('/logo.svg') } },
+  publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url, logo: { '@type': 'ImageObject', url: absolute('/icon-512.png'), width: 512, height: 512 } },
   inLanguage: 'en-US',
 });
 

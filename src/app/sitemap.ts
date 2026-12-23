@@ -1,7 +1,7 @@
 import type { MetadataRoute } from 'next';
 import { CATEGORIES, absolute, pagesIn, publishedPages, subcategoriesOf } from '@/lib/site';
 import { BASE_DATE, lastModified } from '@/lib/summary';
-import { LEGAL } from '@/content/legal';
+import { LEGAL, LEGAL_MODIFIED } from '@/content/legal';
 
 /** Only published content and hubs that contain published pages are listed, each with its own last-updated date. */
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -21,6 +21,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     }
   }
   for (const u of all) entries.set(u, lastModified(u));
-  for (const k of Object.keys(LEGAL)) entries.set(`/${k}`, BASE_DATE);
+  for (const k of Object.keys(LEGAL)) entries.set(`/${k}`, LEGAL_MODIFIED[k] ?? BASE_DATE);
   return [...entries].map(([u, d]) => ({ url: absolute(u), lastModified: new Date(`${d}T00:00:00Z`) }));
 }

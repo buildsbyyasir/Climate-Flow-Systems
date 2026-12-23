@@ -5,6 +5,12 @@
 const EMAIL = process.env.NEXT_PUBLIC_CONTACT_EMAIL || 'contact@climateflowsystems.com';
 const UPDATED = 'December 23, 2026';
 
+/** Date each page's text last changed (YYYY-MM-DD), used for the sitemap's lastmod. Update it with the text. */
+export const LEGAL_MODIFIED: Record<string, string> = {
+  about: '2026-12-22', contact: '2026-12-23', 'privacy-policy': '2026-12-23', terms: '2026-12-23',
+  disclaimer: '2026-12-23', 'advertising-disclosure': '2026-12-23', 'editorial-policy': '2026-12-23',
+};
+
 export type LegalPage = { title: string; description: string; intro?: string; sections: { h: string; p: string[] }[] };
 
 export const LEGAL: Record<string, LegalPage> = {

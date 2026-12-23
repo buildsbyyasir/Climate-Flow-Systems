@@ -19,7 +19,6 @@ export const metadata: Metadata = {
   title: { default: `${SITE.name} — HVAC, Airflow & Ventilation Engineering Guides`, template: `%s | ${SITE.name}` },
   description: SITE.description,
   applicationName: SITE.name,
-  alternates: { canonical: SITE.url },
   openGraph: { siteName: SITE.name, locale: 'en_US', type: 'website' },
   robots: INDEXABLE ? { index: true, follow: true } : { index: false, follow: false },
 };

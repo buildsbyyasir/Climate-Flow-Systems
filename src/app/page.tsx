@@ -53,7 +53,7 @@ export default function Home() {
             <h1>{f.title}</h1>
             <p className="lede-lg">{f.description}</p>
             <p className="byline">By the ClimateFlowSystems Editorial Team · References: ASHRAE Handbook, ACCA Manual D · Updated {new Date(f.modified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</p>
-            <img className="photo photo-hero" src={FEATURED.img} width={1536} height={539} alt={FEATURED.alt} fetchPriority="high" />
+            <img className="photo photo-hero" src={FEATURED.img} srcSet={`${FEATURED.img.replace('/img/photos/', '/img/photos/w800/')} 800w, ${FEATURED.img} 1536w`} sizes="(max-width: 820px) 100vw, 600px" width={1536} height={539} alt={FEATURED.alt} fetchPriority="high" />
             <p className="summary">{FEATURED.summary}</p>
             <Link className="btn" href={FEATURED.url}>Read the Full Engineering Guide →</Link>
           </div>
@@ -97,11 +97,11 @@ export default function Home() {
         <div className="grid3">
           {COMPARE.map((c) => (
             <article key={c.href} className="card cmp-card">
-              <img src={c.img} width={960} height={480} alt={c.alt} loading="lazy" />
+              <img src={c.img} srcSet={`${c.img.replace('/img/photos/', '/img/photos/w480/')} 480w, ${c.img} 960w`} sizes="(max-width: 820px) 100vw, 330px" width={960} height={480} alt={c.alt} loading="lazy" />
               <div className="body">
                 <h3>{c.title}</h3>
                 <p>{c.text}</p>
-                <Link className="more" href={c.href}>Read Comparison →</Link>
+                <Link className="more" href={c.href} aria-label={`Read the comparison: ${c.title}`}>Read Comparison →</Link>
               </div>
             </article>
           ))}
