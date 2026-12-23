@@ -753,3 +753,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /ventilation/fans/do-fans-cool-a-room | Added fan heat math, evaporative outlet temperatures by humidity, ice-heat calculation, heat-wave research summary | fans that cool like air conditioners, fans that blow cold air |
 | /ventilation/fans/personal-fans | Added battery runtime math, CPSC recall data, charging safety, FAA rules, spec-reading table | mini fan portable fan |
 | /airflow-ducts/air-distribution/hvac-registers | Added measuring method, size-to-faceplate table, airflow/throw/pressure data, sizing example, damper guidance | floor register, hvac register, wall register, vent registers |
+
+## Batch 44 — December 2026 keyword plan, batch 4
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /ventilation/exhaust/air-admittance-valve | Retail pages skip code; added IPC/IRC installation rules, ASSE standards, DFU sizing, prohibited locations, troubleshooting and replacement | air admittance valve, aav vent, studer vent |
+| /ventilation/exhaust/air-curtain | Vendor pages lack code detail; added AMCA 220 velocity at floor, ASHRAE 90.1 and state vestibule exceptions, Food Code insect rule, sizing factors | air curtain, what is an air curtain |
+| /ventilation/exhaust/commercial-kitchen-hood | Added duty classes, cfm-per-foot tables with worked example, energy-code maximums, grease duct and makeup air rules, NFPA 96 and 17A schedules | commercial kitchen exhaust hood, commercial exhaust hood |
+| /ventilation/exhaust/ductless-bathroom-fan | Product pages oversell; added code text on recirculation, computed moisture removal, local exceptions, real alternatives | ventless bathroom fan, ductless bathroom fan, ventless bath fan |
+| /ventilation/exhaust/bathroom-fan-with-heater | Added separate fan and heater sizing, computed circuit loads, manufacturer circuit requirements, switching and running cost | bathroom exhaust fan with heater, bath fan with heater, bathroom vent fan with heater |
+| /ventilation/attic-whole-house/roof-vents | Added NFA math with ridge-length table, ridge/box/soffit steps from manufacturer instructions, power vent research, mistakes | roof vent installation, roof ridge vent installation, soffit vent installation, power roof vent |
+| /hvac-equipment/coils-refrigerant/r404a-refrigerant | Added computed PT chart and glide, current EPA interim limits after the May 2026 rule, R-448A/R-449A retrofit steps, 2032 options | r404a refrigerant, 404a refrigerant, r448a refrigerant |
+| /hvac-equipment/coils-refrigerant/r407c-refrigerant | Added computed bubble/dew chart, glide chart, superheat and subcooling method, computed R-22 comparison, retrofit and fractionation | 407c refrigerant, r407c freon, r407c |
+| /hvac-equipment/coils-refrigerant/r32-vs-r454b | Added computed pressures plus cooling and heating cycles, UL 60335-2-40 detection rules, brand table, 2025 price history | r32 vs r454b, r454b refrigerant price, r - 32 |
+| /hvac-equipment/coils-refrigerant/hfc-refrigerants | Added EPA GWP table, AIM Act schedule chart, sector limits after the 2026 rule, ER&R leak thresholds, reclaim and myths | hfc refrigerant, hfc's |

@@ -155,7 +155,7 @@ export const NEW26: Record<string, Article> = {
     seoTitle: 'Bathroom Fan Not Working: Humming, Weak or Dead Fan Fixes',
     title: 'Bathroom Exhaust Fan Not Working: Diagnosing a Dead, Humming, Noisy or Weak Fan, Ducts and Dampers, and When to Replace',
     description: 'Why a bathroom exhaust fan stops working or moves little air: power and GFCI, humming motors, stuck dampers, crushed ducts, blocked caps, tests and fixes.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 11, comments: true,
     intro: 'A bathroom fan that stops working, hums without spinning, rattles, or runs but barely moves air leaves moisture behind to fog mirrors, peel paint and grow mold. Most problems fall into a few groups: no power, a motor that cannot turn, a damper or duct that blocks airflow, or a fan that was undersized or poorly ducted from the start. This guide walks through each symptom, simple tests homeowners can do safely, what to look for in the duct and outdoor termination, and when to repair or replace the fan.',
     keyPoints: ['No power: check the switch, breaker, GFCI and any timer or humidity control.', 'Humming without spinning usually means the motor gets power but is jammed by dust, worn bearings or a failed motor.', 'Weak airflow is often a stuck backdraft damper, crushed or disconnected duct, or blocked exterior cap.', 'A tissue test or flow measurement shows whether the fan actually moves air.', 'Always turn off power at the breaker before removing the grille or motor.'],
     blocks: [
@@ -217,7 +217,7 @@ export const NEW26: Record<string, Article> = {
       { q: 'Why does air come into my bathroom through the fan?', a: 'The backdraft damper is stuck, broken or missing, or ducts are shared.' },
     ],
     references: ['AppliancePartsPros, Bathroom fan humming but not working; Fan blowing air back into the room; Fan pulling in outside air', 'Screwfix, How to fix a bathroom extractor fan', 'Retro Renovation, bathroom fan damper case', 'HomeServe, Is My Bathroom Exhaust Fan Actually Working?', 'iFixit, How to Replace or Repair a Bathroom Exhaust Fan', 'Building America Solution Center, Bathroom Exhaust Fans'],
-    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/bathroom-dehumidifier', label: 'Bathroom Dehumidifier vs Fan' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the House' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }],
+    related: [{ href: '/ventilation/exhaust/ductless-bathroom-fan', label: 'Ventless and Ductless Bathroom Fans' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/bathroom-dehumidifier', label: 'Bathroom Dehumidifier vs Fan' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the House' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }],
   },
   '/ventilation/fundamentals/blower-door-test': {
     seoTitle: 'Blower Door Test: How It Works, ACH50, Code Limits, Results',

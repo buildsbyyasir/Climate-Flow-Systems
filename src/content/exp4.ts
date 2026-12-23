@@ -190,7 +190,7 @@ export const EXP4: Record<string, Article> = {
       { q: 'What is net free area?', a: 'The actual open area of a vent after deducting screens and louvers, listed by the manufacturer in square inches.' },
     ],
     references: ['International Residential Code, Section R806 (roof ventilation) and R806.5 (unvented attic assemblies)', 'US DOE Building America Solution Center, attic air sealing and ventilation guidance', 'Building Science Corporation, attic ventilation research', 'Florida Solar Energy Center and Oak Ridge National Laboratory research on powered attic ventilators'],
-    related: [{ href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/tools/r-value-calculator', label: 'R-Value Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }],
+    related: [{ href: '/ventilation/attic-whole-house/roof-vents', label: 'Roof Vent Installation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/tools/r-value-calculator', label: 'R-Value Calculator' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }],
   },
 
   '/heating-cooling/furnaces/furnace-types': {

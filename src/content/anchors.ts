@@ -410,4 +410,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/ventilation/fans/do-fans-cool-a-room': ['fans cool people', 'do fans cool a room'],
   '/ventilation/fans/personal-fans': ['personal fan', 'personal fans', 'neck fan', 'handheld fan', 'mini fan'],
   '/airflow-ducts/air-distribution/hvac-registers': ['floor register', 'floor registers', 'wall register', 'HVAC register', 'HVAC registers'],
+  // Batch 44
+  '/ventilation/exhaust/air-admittance-valve': ['air admittance valve', 'air admittance valves', 'AAV', 'AAVs', 'Studor vent', 'AAV vent'],
+  '/ventilation/exhaust/air-curtain': ['air curtain', 'air curtains', 'air door', 'air doors'],
+  '/ventilation/exhaust/commercial-kitchen-hood': ['commercial kitchen hood', 'commercial kitchen hoods', 'commercial kitchen exhaust hood', 'commercial kitchen exhaust hoods', 'Type I hood', 'Type I hoods', 'grease duct', 'grease ducts'],
+  '/ventilation/exhaust/ductless-bathroom-fan': ['ventless bathroom fan', 'ventless bathroom fans', 'ductless bathroom fan', 'ductless bathroom fans', 'ventless or ductless bathroom fan', 'recirculating bathroom fan', 'recirculating bath fan'],
+  '/ventilation/exhaust/bathroom-fan-with-heater': ['bathroom exhaust fan with heater', 'bathroom exhaust fans with heaters', 'bath fan with heater', 'bathroom fan heater', 'combination fan heater'],
+  '/ventilation/attic-whole-house/roof-vents': ['roof vent installation', 'roof vents', 'box vent', 'box vents', 'power roof vent', 'power roof vents', 'power roof ventilator'],
+  '/hvac-equipment/coils-refrigerant/r404a-refrigerant': ['R-404A', 'R404A', 'R-448A', 'R-449A'],
+  '/hvac-equipment/coils-refrigerant/r407c-refrigerant': ['R-407C', 'R407C'],
+  '/hvac-equipment/coils-refrigerant/r32-vs-r454b': ['R-32 vs R-454B', 'R32 vs R454B', 'R-32 or R-454B'],
+  '/hvac-equipment/coils-refrigerant/hfc-refrigerants': ['HFC refrigerant', 'HFC refrigerants', 'hydrofluorocarbon', 'hydrofluorocarbons', 'AIM Act', 'HFC phasedown'],
 };

@@ -319,6 +319,6 @@ export const NEW23: Record<string, Article> = {
       { q: 'Is it safe to use a dehumidifier in a bathroom?', a: 'Only with a GFCI-protected outlet, away from water, and following the manual.' },
     ],
     references: ['Building America Solution Center, Bathroom Exhaust Fans', 'ENERGY STAR Certified Homes, Bathroom exhaust requirements', 'ASHRAE Standard 62.2', 'International Residential Code, Section M1507', 'Home Ventilating Institute guidance (via Pro Builder)', 'ENERGY STAR, Dehumidifiers'],
-    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the House' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }],
+    related: [{ href: '/ventilation/exhaust/ductless-bathroom-fan', label: 'Ventless and Ductless Bathroom Fans' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/exhaust/exhaust-fans', label: 'Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-buying-guide', label: 'Dehumidifier Buying Guide' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the House' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }],
   },
 };

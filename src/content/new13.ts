@@ -213,7 +213,7 @@ export const NEW13: Record<string, Article> = {
     seoTitle: 'Plumbing Vent Stack: How Vents Work, Clogs, AAVs and Code',
     title: 'The Plumbing Vent Stack: How Drain Venting Works, Signs of a Clogged Vent, Air Admittance Valves and Code Basics for Vent Terminals',
     description: 'How plumbing vents and vent stacks work, signs of a clogged vent, safe ways to clear it, air admittance valves, and code rules for roof vent height and location.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Every drain in a house is connected to a vent system that lets air in and out of the pipes. Without venting, water rushing down a drain would create suction that pulls water out of fixture traps — the U-shaped bends that keep sewer gas out of the house — and would cause slow, gurgling drains. The vent stack is the vertical pipe, usually exiting through the roof, that ties the vents together and lets the system breathe. This guide explains how drain venting works, the difference between a vent stack and a stack vent, signs of a clogged vent, how vents are cleared, what air admittance valves do, and the code basics for where vents terminate.',
     keyPoints: [
       'Vents balance air pressure in drain pipes so water flows freely and fixture traps keep their water seal.',
@@ -308,7 +308,7 @@ export const NEW13: Record<string, Article> = {
       { q: 'Can I clear a plumbing vent myself?', a: 'Possibly, with a hose or auger from the roof, but roof work is dangerous; hire a plumber if unsure.' },
     ],
     references: ['International Residential Code (2024), Chapter 31 Vents', 'International Code Council, CodeNotes: Installation of Air Admittance Valves', 'International Code Council, Methods of Venting Plumbing Fixtures and Traps in the 2021 IPC', 'State plumbing code amendments (Ohio, Wisconsin, Utah)', 'ASSE 1050 and 1051 standards'],
-    related: [{ href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }],
+    related: [{ href: '/ventilation/exhaust/air-admittance-valve', label: 'Air Admittance Valves (AAV Vents)' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air': {

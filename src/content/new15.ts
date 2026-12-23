@@ -446,7 +446,7 @@ export const NEW15: Record<string, Article> = {
     seoTitle: 'Negative Air Pressure and Stack Effect in Homes Explained',
     title: 'Negative Air Pressure and the Stack Effect: Why Houses Pull In Air, Backdrafting Risks, Makeup Air Rules and How to Fix Pressure Problems',
     description: 'How stack effect, wind and exhaust fans create negative pressure in homes, backdrafting and moisture risks, the 400 cfm makeup air rule, and how to fix them.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A house is never quite at the same air pressure as the outdoors. Warm air rising inside, wind blowing against walls, and fans pushing air out all create small pressure differences that drive air through every crack and opening. When a house — or part of it — is at lower pressure than outdoors, it is under negative pressure, and outdoor air, crawl space air, garage air or even combustion gases can be pulled inside. This guide explains the stack effect, wind and mechanical depressurization, the problems negative pressure causes, how to measure it, the makeup air rule for large range hoods, and practical fixes.',
     keyPoints: [
       'Stack effect: warm indoor air rises in winter, creating higher pressure at the top of the house and negative pressure at the bottom.',
@@ -534,6 +534,6 @@ export const NEW15: Record<string, Article> = {
       { q: 'How is house pressure measured?', a: 'With a digital manometer during combustion safety and blower door testing.' },
     ],
     references: ['International Residential Code, Section M1503 Makeup air', 'Journal of Light Construction, Makeup air for kitchen range hoods', 'Green Building Advisor, All about makeup air', 'ASHRAE Handbook — Fundamentals, Ventilation and Infiltration', 'BPI combustion safety testing standards'],
-    related: [{ href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/erv-hrv/heat-recovery-ventilator', label: 'Heat Recovery Ventilators' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
+    related: [{ href: '/ventilation/exhaust/air-curtain', label: 'Air Curtains' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/ventilation/erv-hrv/heat-recovery-ventilator', label: 'Heat Recovery Ventilators' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
   },
 };

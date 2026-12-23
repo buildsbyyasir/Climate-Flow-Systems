@@ -226,7 +226,7 @@ export const NEW6: Record<string, Article> = {
       { q: 'Do whole-house fans lose heat in winter?', a: 'They can unless the opening has an insulated, sealed damper or cover.' },
     ],
     references: ['US DOE / Building America, Whole-House Fans (Building America Solution Center, PNNL)', 'US DOE Energy Efficiency and Renewable Energy, whole-house ventilation fact sheet', 'NREL, whole-house fan field and modeling studies', 'Manufacturer installation manuals', 'Local building and mechanical codes'],
-    related: [{ href: '/ventilation/fans/window-fan', label: 'Window Fans' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }],
+    related: [{ href: '/ventilation/attic-whole-house/roof-vents', label: 'Roof Vent Installation' }, { href: '/ventilation/fans/window-fan', label: 'Window Fans' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }],
   },
 
   '/ventilation/erv-hrv/energy-recovery-ventilator': {
