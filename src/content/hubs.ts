@@ -114,6 +114,11 @@ export const SUB_HUBS: Record<string, HubCopy> = {
     description: 'How the Air Quality Index works, the 2024 PM2.5 breakpoints, why air quality gets bad, wildfire smoke and ozone, and protecting indoor air.',
     intro: 'Outdoor pollution sets the starting point for indoor air. EPA’s Air Quality Index converts ozone, fine and coarse particles, carbon monoxide, sulfur dioxide and nitrogen dioxide to one 0–500 scale, and since May 2024 PM2.5 counts as Good only up to 9.0 µg/m³. These guides explain how the index is calculated, what causes bad air days such as wildfire smoke, summer ozone and winter inversions, and how to keep indoor air clean when outdoor air is not.',
   },
+  'indoor-air-quality/personal-protection': {
+    title: 'Respirators, PAPRs & Fume Extractors',
+    description: 'Respirator types and protection factors, PAPRs, N95 and P100 filters, cartridge colors, fit testing, and fume extractors for soldering and welding.',
+    intro: 'When ventilation and source control cannot bring exposure low enough, protection moves to the worker’s breathing zone. Local exhaust such as a fume extractor captures contaminants at the source; a respirator filters what remains before it is inhaled. These guides explain the respirator types in OSHA’s standard and their assigned protection factors, how powered air-purifying respirators work and what NIOSH requires of them, and how to size and position fume extractors for soldering and welding.',
+  },
   'indoor-air-quality/pollutants': {
     title: 'Indoor Air Pollutants: PM2.5, VOCs, Mold & Testing',
     description: 'What indoor air quality means, PM2.5, VOCs and formaldehyde, mold in the house, how to test indoor air and which monitor readings matter.',

@@ -1,7 +1,5 @@
 import type { Article } from './types';
 
-const D = '2026-12-21';
-
 /** Expansion batch 4 — AC tonnage, attic ventilation, furnace types, evaporator coils. */
 export const EXP4: Record<string, Article> = {
   '/heating-cooling/sizing-costs/ac-tonnage': {
@@ -92,7 +90,7 @@ export const EXP4: Record<string, Article> = {
       { q: 'How much does a 3 ton AC cost installed?', a: 'National 2026 guides put a 3-ton central air conditioner at about $2,500–$8,000 (Fixr) or $4,000–$11,000 with an average near $7,500 (PickHVAC), installed on existing ducts. Efficiency level, the indoor coil, electrical work and local labor rates explain most of the spread.' },
     ],
     references: ['ACCA Manual J, Residential Load Calculation, 8th edition', 'ACCA Manual S, Residential Equipment Selection', 'ACCA Manual D, Residential Duct Systems', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'ASHRAE Handbook — Fundamentals, refrigeration units and load calculation', 'Fixr, How Much Does AC Installation Cost? (2026 data, cost by tons)', 'PickHVAC, Residential AC Unit Cost by Tonnage: 1 to 5 Ton (May 2026)'],
-    related: [{ href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }],
+    related: [{ href: '/heating-cooling/air-conditioners/mobile-home-ac', label: 'Mobile Home Air Conditioners' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }],
   },
 
   '/ventilation/attic-whole-house/attic-ventilation': {
@@ -197,7 +195,7 @@ export const EXP4: Record<string, Article> = {
     seoTitle: 'Furnace Types: Gas, Propane, High-Efficiency & Two-Stage',
     title: 'Furnace Types: Gas, Propane, High-Efficiency, Two-Stage and Modulating Furnaces',
     description: 'Compare furnace types: gas vs propane, 80% vs 95%+ AFUE condensing, single-stage vs two-stage vs modulating, venting, ECM blowers and the DOE rule.',
-    badge: 'Comparison', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Comparison', published: '2026-12-20', modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'A furnace heats air by burning fuel or running electric elements and blows it through ducts to the house. Furnaces differ in fuel, efficiency, how their burners modulate, how they vent combustion gases and what kind of blower motor they use. Those differences affect comfort, operating cost, installation requirements and, increasingly, regulatory compliance. This guide compares the main furnace types so you can match one to your house, climate and fuel prices.',
     blocks: [
       { type: 'h2', id: 'fuel', text: 'Furnace types by fuel' },
@@ -297,7 +295,7 @@ export const EXP4: Record<string, Article> = {
       { q: 'How long do furnaces last?', a: 'Commonly 15 to 20 years or more with annual maintenance.' },
     ],
     references: ['10 CFR 430.32(e), energy conservation standards for residential furnaces', 'US DOE, 2023 final rule for consumer furnaces (95% AFUE) and the 2026 notice of an industry petition to delay compliance', 'NFPA 54 / ANSI Z223.1, National Fuel Gas Code', 'ACCA Manual J and Manual S', 'US DOE, furnace fan energy conservation standards (2019)'],
-    related: [{ href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }],
+    related: [{ href: '/heating-cooling/furnaces/mobile-home-furnace', label: 'Mobile Home Furnaces' }, { href: '/heating-cooling/furnaces/electric-furnace', label: 'Electric Furnaces' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }],
   },
 
   '/hvac-equipment/coils-refrigerant/evaporator-coil': {

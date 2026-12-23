@@ -373,7 +373,7 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/space-heaters/radiant-tube-heater': ['radiant tube heater', 'tube heater', 'tube heaters', 'infrared tube heater'],
   '/indoor-air-quality/air-purifiers/personal-air-purifier': ['personal air purifier', 'wearable air purifier', 'personal air purifiers'],
   '/heating-cooling/air-conditioners/warehouse-cooling': ['warehouse cooling', 'warehouse AC'],
-  '/indoor-air-quality/air-purifiers/industrial-air-purifier': ['industrial air purifier', 'ambient air cleaner', 'oil mist collector', 'fume extractor'],
+  '/indoor-air-quality/air-purifiers/industrial-air-purifier': ['industrial air purifier', 'ambient air cleaner', 'oil mist collector'],
   '/resources/sound-pressure-level': ['sound pressure level', 'sones', 'decibels'],
   '/resources/tank-volume': ['tank volume', 'volume of a tank', 'dipstick chart'],
   '/resources/air-density': ['air density at sea level', 'standard air density', 'moist air density', 'standard air'],
@@ -385,7 +385,7 @@ export const ANCHORS: Record<string, string[]> = {
   '/ventilation/fans/industrial-fans': ['industrial fan', 'industrial fans', 'drum fan', 'fan energy index'],
   '/hvac-equipment/coils-refrigerant/r134a-refrigerant': ['R-134a', 'HFC-134a', 'R134a'],
   '/hvac-equipment/controls/building-automation-system': ['building automation system', 'building automation', 'building management system'],
-  '/heating-cooling/sizing-costs/ac-rental': ['spot cooler', 'spot coolers', 'AC rental', 'portable AC rental'],
+  '/heating-cooling/sizing-costs/ac-rental': ['AC rental', 'portable AC rental'],
   '/heating-cooling/air-conditioners/portable-swamp-cooler': ['portable swamp cooler', 'portable evaporative cooler', 'evaporative air cooler'],
   '/indoor-air-quality/outdoor-air/air-quality-index': ['Air Quality Index', 'AQI'],
   // Batch 42
@@ -454,4 +454,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/indoor-air-quality/pollutants/radon-testing': ['radon test', 'radon tests', 'radon testing', 'test for radon', 'radon levels'],
   '/indoor-air-quality/pollutants/radon-mitigation-fan': ['radon fan', 'radon fans', 'radon mitigation', 'sub-slab depressurization', 'soil depressurization'],
   '/indoor-air-quality/dust/cyclone-dust-collector': ['cyclone dust collector', 'cyclone dust collectors', 'cyclone separator', 'cyclone separators', 'cyclone collector', 'cyclone collectors', 'cyclone pre-separator', 'pulse-jet', 'baghouse'],
+  // Batch 48
+  '/indoor-air-quality/personal-protection/papr': ['PAPR', 'PAPRs', 'powered air purifying respirator', 'powered air-purifying respirator', 'powered air purifying respirators', 'powered air-purifying respirators'],
+  '/indoor-air-quality/personal-protection/respirator-types': ['air purifying respirator', 'air-purifying respirator', 'air-purifying respirators', 'N95 respirator', 'N95 respirators', 'respirator fit test', 'fit testing', 'respiratory protective equipment'],
+  '/indoor-air-quality/personal-protection/fume-extractor': ['fume extractor', 'fume extractors', 'fume extraction', 'solder fume', 'welding fume', 'welding fumes', 'local exhaust ventilation'],
+  '/indoor-air-quality/dust/what-is-dust-made-of': ['house dust', 'dust mites', 'dust mite'],
+  '/indoor-air-quality/pollutants/air-quality-sensors': ['air quality sensor', 'air quality sensors', 'low-cost sensors', 'PurpleAir', 'air sensors'],
+  '/heating-cooling/furnaces/electric-furnace': ['electric furnace', 'electric furnaces', 'heat kit', 'electric resistance heat', 'electric resistance heating'],
+  '/heating-cooling/furnaces/mobile-home-furnace': ['mobile home furnace', 'mobile home furnaces', 'manufactured home furnace', 'HUD Code'],
+  '/heating-cooling/air-conditioners/mobile-home-ac': ['mobile home air conditioner', 'mobile home air conditioners', 'mobile home AC', 'manufactured home air conditioning'],
+  '/heating-cooling/air-conditioners/spot-cooler': ['spot cooler', 'spot coolers', 'industrial portable air conditioner', 'commercial portable air conditioner'],
+  '/hvac-troubleshooting/maintenance/ac-lifespan': ['AC lifespan', 'air conditioner lifespan', 'how long an air conditioner lasts', 'median service life'],
 };

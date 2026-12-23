@@ -465,7 +465,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'Heat Pump vs Furnace: Efficiency, Costs, Climate and Comfort',
     title: 'Heat Pump vs Furnace: How Each Heats, Efficiency Ratings Compared, Operating Cost Math, Climate Fit, Comfort, Lifespan and Choosing',
     description: 'Heat pump vs furnace compared: how each heats, HSPF and AFUE, operating cost formula, cold-climate performance, comfort, lifespan, dual fuel and how to choose.',
-    badge: 'Comparison', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Comparison', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'Choosing between a heat pump and a furnace is one of the biggest HVAC decisions a homeowner makes. A furnace burns fuel or uses electric resistance to create heat; a heat pump moves existing heat from outdoors into the house using electricity, and also provides cooling. Which is better depends on climate, energy prices, existing equipment and comfort preferences. This guide compares how they work, efficiency ratings, operating cost math, cold-climate performance, comfort, lifespan and the dual-fuel option.',
     keyPoints: [
       'Furnaces create heat (AFUE up to about 98.5%); heat pumps move heat and can deliver 2–4 units of heat per unit of electricity.',
@@ -561,6 +561,6 @@ export const NEW17: Record<string, Article> = {
       { q: 'What is dual fuel?', a: 'A heat pump paired with a furnace that takes over in cold weather.' },
     ],
     references: ['US DOE Energy Saver, Air-Source Heat Pumps', 'US DOE, Home Heating Systems guide', 'US DOE, Consumer furnace standards final rule (88 FR 87502, 2023)', 'NREL analysis of heat pump bill impacts', 'ACEEE, Furnace and Heat Pump Energy Use'],
-    related: [{ href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/sizing-costs/heat-pump-cost', label: 'Heat Pump Cost' }],
+    related: [{ href: '/heating-cooling/furnaces/electric-furnace', label: 'Electric Furnaces' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/sizing-costs/heat-pump-cost', label: 'Heat Pump Cost' }],
   },
 };

@@ -340,7 +340,7 @@ export const EXP6: Record<string, Article> = {
       { q: 'Is a furnace the same as forced-air heating?', a: 'A furnace is one type of forced-air heating. Forced air describes any system that heats air and blows it through ducts, including heat pumps with air handlers and electric furnaces.' },
     ],
     references: ['NFPA 54 / ANSI Z223.1, National Fuel Gas Code', 'ANSI Z21.47 / CSA 2.3, Gas-fired central furnaces', 'US DOE Energy Saver, furnaces and boilers', 'ASHRAE Handbook — HVAC Systems and Equipment, furnaces', 'Manufacturer installation and service manuals'],
-    related: [{ href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }],
+    related: [{ href: '/heating-cooling/furnaces/mobile-home-furnace', label: 'Mobile Home Furnaces' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }],
   },
 
   '/ventilation/exhaust/bathroom-exhaust-fan': {

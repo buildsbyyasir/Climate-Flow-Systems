@@ -133,7 +133,7 @@ export const NEW2: Record<string, Article> = {
     seoTitle: 'Furnace Replacement Cost in 2026: New Furnace Prices',
     title: 'Furnace Replacement Cost in 2026: What a New Furnace Costs Installed, What Changes the Price, and 80% vs 95% AFUE',
     description: 'What a new furnace costs installed in 2026: prices by fuel and efficiency, 80% vs 95% AFUE, venting and add-ons, repair vs replace, and comparing quotes.',
-    badge: 'Cost Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Cost Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A new furnace is usually less expensive than a new air conditioner or heat pump, but quotes still range widely — from under $3,000 to well over $10,000. Most of the difference comes from fuel type, efficiency, venting changes, size and access. This guide gathers what 2026 price guides report, explains what each cost driver means in engineering terms, compares 80 percent and condensing furnaces on total cost, and lists what a sound quote should include.',
     keyPoints: [
       '2026 sources commonly put an installed gas furnace at about $3,800–$10,000, with Angi data cited by NerdWallet averaging about $4,800.',
@@ -260,7 +260,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'How long does a furnace last?', a: 'Commonly 15–20 years or more with maintenance.' },
     ],
     references: ['NerdWallet, Cost to Replace a Furnace (citing Angi 2026 data)', 'Angi, How Much Does a New Furnace Cost?', 'Carrier, Gas Furnace Replacement Guide (2026)', 'Green Calculus furnace replacement cost calculator, based on US DOE 2023 furnace rule cost analysis', 'IRS, FAQs on section 25C under Public Law 119-21', 'NFPA 54, National Fuel Gas Code'],
-    related: [{ href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/heating-cooling/sizing-costs/furnace-size', label: 'What Size Furnace Do I Need?' }, { href: '/heating-cooling/sizing-costs/hvac-system-replacement-cost', label: 'New HVAC System Cost' }],
+    related: [{ href: '/heating-cooling/furnaces/electric-furnace', label: 'Electric Furnaces' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }, { href: '/heating-cooling/sizing-costs/furnace-size', label: 'What Size Furnace Do I Need?' }, { href: '/heating-cooling/sizing-costs/hvac-system-replacement-cost', label: 'New HVAC System Cost' }],
   },
 
   '/heating-cooling/air-conditioners/portable-air-conditioner': {
@@ -400,7 +400,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'How much electricity does a portable AC use?', a: 'Roughly SACC divided by CEER; an 8,000 Btu/h unit with CEER 8 draws about 1,000 W.' },
     ],
     references: ['10 CFR Part 430, Subpart B, Appendix CC — uniform test method for portable air conditioners', 'US DOE, portable air conditioner test procedure final rules (2016, 2023)', 'ANSI/AHAM PAC-1, portable air conditioner performance standard', 'Midea, Energy Rating Information on SACC', 'ASHRAE Handbook — Fundamentals, infiltration'],
-    related: [{ href: '/heating-cooling/sizing-costs/ac-rental', label: 'Portable AC and Spot Cooler Rental' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
+    related: [{ href: '/heating-cooling/air-conditioners/spot-cooler', label: 'Industrial Portable Air Conditioners' }, { href: '/heating-cooling/sizing-costs/ac-rental', label: 'Portable AC and Spot Cooler Rental' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Air Conditioning Works' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
   },
 
   '/heating-cooling/sizing-costs/heat-pump-cost': {
