@@ -117,7 +117,7 @@ export const NEW6: Record<string, Article> = {
     seoTitle: 'Whole-House Fans: How They Work, Sizing, Venting & Safety',
     title: 'Whole-House Fans: How They Cool a Home, Sizing in CFM, Attic Vent Area, Installation, Safety and Savings',
     description: 'How whole-house fans cool homes with night air: sizing at 2–3 cfm per square foot, attic vent area, window openings, installation and backdraft safety.',
-    badge: 'Installation Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Installation Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A whole-house fan pulls cool outdoor air in through open windows and pushes warm indoor air up into the attic and out through the attic vents. In climates with cool evenings and nights — much of the western US and many other regions in spring and fall — it can cool a house and its furnishings quickly for a fraction of the electricity an air conditioner uses. This guide explains how whole-house fans work, how to size the fan, the attic vent area and window openings, installation and air-sealing details, combustion-safety concerns, and when a whole-house fan is and is not a good idea.',
     keyPoints: [
       'A whole-house fan works only when outdoor air is cooler (and not much more humid) than indoor air — typically evenings and nights.',
@@ -224,6 +224,7 @@ export const NEW6: Record<string, Article> = {
       { q: 'Can a whole-house fan replace AC?', a: 'In dry climates with cool nights it can on many days; it cannot cool when outdoor air is hot or humid.' },
       { q: 'Is it safe to run a whole-house fan with windows closed?', a: 'No; it can backdraft gas appliances and fireplaces and strain the fan.' },
       { q: 'Do whole-house fans lose heat in winter?', a: 'They can unless the opening has an insulated, sealed damper or cover.' },
+      { q: 'Is an entire house fan the same as a whole-house fan?', a: 'Yes. An entire house fan pulls outdoor air through open windows and exhausts it through the attic.' },
     ],
     references: ['US DOE / Building America, Whole-House Fans (Building America Solution Center, PNNL)', 'US DOE Energy Efficiency and Renewable Energy, whole-house ventilation fact sheet', 'NREL, whole-house fan field and modeling studies', 'Manufacturer installation manuals', 'Local building and mechanical codes'],
     related: [{ href: '/ventilation/attic-whole-house/roof-vents', label: 'Roof Vent Installation' }, { href: '/ventilation/fans/window-fan', label: 'Window Fans' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/attic-ventilation-calculator', label: 'Attic Ventilation Calculator' }, { href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }],
@@ -233,7 +234,7 @@ export const NEW6: Record<string, Article> = {
     seoTitle: 'Energy Recovery Ventilator (ERV): How It Works & Install',
     title: 'Energy Recovery Ventilators (ERVs): How They Work, How Much Air You Need, Installation Options and Maintenance',
     description: 'How an energy recovery ventilator works: enthalpy cores, ASHRAE 62.2 ventilation rates, recovery ratings, ducting options, balancing, frost control and upkeep.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Modern homes are built tightly to save energy, which means they need mechanical ventilation to bring in fresh air and remove moisture, odors and pollutants. An energy recovery ventilator (ERV) does that while transferring heat — and some moisture — between the outgoing and incoming air streams, so the fresh air arrives closer to indoor conditions. This guide explains how ERVs work, how much ventilation a home needs, how efficiency is rated, the main installation configurations, balancing and frost control, and maintenance.',
     keyPoints: [
       'An ERV exchanges stale indoor air for fresh outdoor air through a core that transfers heat and some moisture between the streams.',
@@ -243,6 +244,7 @@ export const NEW6: Record<string, Article> = {
       'Clean filters every few months and the core as the manufacturer directs; check that supply and exhaust flows are balanced.',
     ],
     blocks: [
+      { type: 'p', text: 'In HVAC terms, ERV units are balanced ventilators with a core that transfers both heat and moisture between the outgoing and incoming air. An ERV unit for HVAC use in a home is usually a small cabinet with two fans; in commercial buildings the same job is done by an energy recovery unit or an energy recovery wheel built into a rooftop or dedicated outdoor air unit.' },
       { type: 'h2', id: 'how', text: 'How an ERV works' },
       { type: 'process', caption: 'Two air streams cross in the ERV core without mixing.', steps: [
         { label: 'Stale air exhausted', sub: 'From baths, kitchen, laundry' },
@@ -477,7 +479,7 @@ export const NEW6: Record<string, Article> = {
     seoTitle: 'Indoor Air Quality Testing: What to Test, Monitors & Kits',
     title: 'Indoor Air Quality Testing: What to Measure, Which Monitors and Kits Work, How to Read the Results, and When to Hire a Pro',
     description: 'Home air quality testing guide: CO2, PM2.5, VOCs, formaldehyde, radon, CO, humidity and mold; monitor sensor types, test kits, benchmarks and when to hire a pro.',
-    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 13, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Indoor air quality testing ranges from a $100 desktop monitor to a lab-analyzed radon test to a full assessment by an industrial hygienist. The useful question is not “is my air good?” but “which pollutant am I worried about, and what measurement will tell me something I can act on?” This guide explains what to measure, how consumer monitors and test kits work, which readings matter and what they mean, and when professional testing is worth it.',
     keyPoints: [
       'Start with the tests that matter most for health and are easy to do: radon, carbon monoxide alarms, and humidity.',
@@ -583,6 +585,9 @@ export const NEW6: Record<string, Article> = {
       { q: 'What radon level requires action?', a: 'EPA recommends fixing homes at 4 pCi/L or above and considering fixes between 2 and 4 pCi/L.' },
       { q: 'Should I test for mold?', a: 'Usually not if you can see or smell mold; fix the moisture and clean it up. Sampling helps only in specific cases.' },
       { q: 'What is a good PM2.5 level indoors?', a: 'As low as practical; EPA’s 2024 annual outdoor standard is 9.0 µg/m³ and WHO’s guideline is 5 µg/m³.' },
+      { q: 'How can I check the air quality in my home?', a: 'Use a consumer monitor for PM2.5, CO2, humidity and temperature, test for radon with a certified kit, and keep working CO alarms.' },
+      { q: 'Is a household air quality testing kit worth it?', a: 'Radon kits and CO alarms are essential; multi-sensor monitors are useful for trends; mold air tests are rarely needed when mold is visible.' },
+      { q: 'What does an air quality meter measure?', a: 'Most measure PM2.5 and some add CO2, TVOC, temperature and humidity; accuracy varies by sensor type.' },
     ],
     references: ['US EPA, A Citizen’s Guide to Radon', 'US EPA, Final rule strengthening the PM2.5 NAAQS (2024)', 'World Health Organization, Global Air Quality Guidelines (2021)', 'US EPA, A Brief Guide to Mold, Moisture and Your Home', 'ASHRAE position documents on indoor carbon dioxide'],
     related: [{ href: '/indoor-air-quality/pollutants/air-quality-sensors', label: 'Air Quality Sensors' }, { href: '/indoor-air-quality/pollutants/radon-testing', label: 'Radon Testing' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],

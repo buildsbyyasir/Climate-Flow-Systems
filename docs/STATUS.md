@@ -235,3 +235,16 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Links: anchors for the 10 pages (“energy efficiency ratio” left on the efficiency ratings page because of a clash); 26 related links added on older pages, including overriding entries in exp1, exp5, exp8 and exp9. Removed an unused date constant in exp1.ts left after the related-link edits.
 - Regression: 75 tests, typecheck, lint, build (513 static pages); 503 sitemap pages 200 with no broken links; QA shows only the known text-extraction baseline; every primary and supporting keyword appears on its page.
 - The 90-page December keyword plan is now complete. Next: heading and section upgrades on existing pages. Still not done: domain cutover, DNS changes, ALLOW_INDEXING and email setup (not authorized).
+
+## 2026-12-23 — Heading and section upgrades on existing pages (December keyword plan, no new URLs)
+- Re-checked the 875 keywords that the December plan assigned to existing pages against the built site: 54 were already covered. About 390 were brand, store, local, news, automotive, pneumatic-tool, medical-treatment or misspelled queries and were set aside, not forced into pages.
+- Five upgrade passes edited about 75 existing pages, with 21 heading renames, about 25 new sections and about 150 new FAQs. Examples:
+  - bathroom fan-light combos, quiet ENERGY STAR sone limits, wall-mounted fans and grille covers;
+  - bath fan motor replacement steps; floor and ceiling vents; cold air return vents; fresh air intake types; water dripping from AC vents; range hood installation steps;
+  - square feet per ton by AC size; room size by BTU, from the ENERGY STAR chart; what BTU means on an AC; AC replacement cost by size (PickHVAC 2026);
+  - SEER to SEER2 chart with computed yearly kWh; 2–5 zone mini-splits; the outside AC unit's names; package units and RTUs; chiller sizes with computed flow;
+  - HVAC technician pay and training (BLS May 2024); HVAC full form; CO2 danger levels (OSHA, NIOSH); particulate matter definition (EPA); VOC examples; recirculation pumps.
+- New figures come from ENERGY STAR, BLS, DOE, EPA, OSHA and NIOSH, or from the cost guides already cited on each page; all others were calculated on the page.
+- Fixed the section-insertion helper so it edits the article file that actually renders when a URL is defined in more than one file (new > exp > wave > core).
+- Exact-phrase coverage of the assigned keywords rose from 54 to about 270. Most remaining phrases are close wording variants of intents that are now covered.
+- Regression: 75 tests, typecheck, lint and build (513 static pages) pass. The audit finds 503 pages returning 200 and no broken links. QA shows only the known text-extraction baseline.

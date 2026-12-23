@@ -110,7 +110,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'What Is a VAV Box? Types, Controls, Reheat and Sizing',
     title: 'VAV Boxes Explained: How Variable Air Volume Terminals Work, Types, Reheat, Minimum Airflow, Controls and Common Problems',
     description: 'What a VAV box is and how it works: pressure-independent control, reheat and fan-powered types, minimum airflow, cfm sizing formulas, controls and common faults.',
-    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Variable air volume (VAV) systems are the most common way to heat and cool multi-zone commercial buildings. A central air handler supplies cool air, typically around 55°F, to a network of ducts, and each zone has a VAV box — a terminal unit with a damper and an airflow sensor — that varies how much of that air enters the zone to hold the room temperature. Many boxes also include reheat coils or fans. This guide explains how VAV boxes work, the main types, how airflow is calculated and controlled, why minimum airflow settings matter for ventilation and energy, and the faults technicians find most often.',
     keyPoints: [
       'A VAV box varies the volume of constant-temperature supply air to each zone to match its cooling load.',
@@ -197,6 +197,8 @@ export const NEW11: Record<string, Article> = {
       { q: 'What does pressure-independent mean?', a: 'The box measures airflow and holds a setpoint regardless of changes in duct pressure.' },
       { q: 'How is VAV airflow calculated?', a: 'Cooling cfm ≈ sensible load ÷ (1.08 × temperature difference); the controller measures airflow from velocity pressure and a K-factor.' },
       { q: 'What is a fan-powered VAV box?', a: 'A VAV box with a fan that mixes plenum air with primary air, in series (constant fan) or parallel (fan in heating).' },
+      { q: 'What does VAV stand for in HVAC?', a: 'Variable air volume: a system that varies the airflow to each zone to control temperature.' },
+      { q: 'What is the VAV HVAC meaning of a box?', a: 'A VAV box is the terminal unit with a damper, and often a reheat coil, that controls airflow to one zone.' },
     ],
     references: ['ASHRAE Handbook — HVAC Systems and Equipment, air distribution and terminal units', 'ASHRAE Guideline 36, High-Performance Sequences of Operation for HVAC Systems', 'ASHRAE Standards 62.1 and 90.1', 'AHRI Standard 880, performance rating of air terminals', 'Manufacturer VAV terminal catalogs'],
     related: [{ href: '/airflow-ducts/air-distribution/cav-system', label: 'CAV Systems' }, { href: '/hvac-equipment/controls/hvac-actuators', label: 'HVAC Actuators' }, { href: '/hvac-equipment/controls/building-automation-system', label: 'Building Automation Systems' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
@@ -418,7 +420,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'Inline Duct Fans and Register Booster Fans: Do They Work?',
     title: 'Inline Duct Fans and Register Booster Fans: When They Help Weak Airflow, When They Hurt, Sizing, Installation and Better Fixes',
     description: 'Inline duct and register booster fans: why rooms get weak airflow, when a booster helps or hurts, sizing by cfm and static pressure, and better long-term fixes.',
-    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'When one room is always too hot in summer or too cold in winter, a duct booster fan looks like an easy fix: put a fan in the duct or under the register and force more air into the room. Sometimes that helps. Often it only moves the problem — pulling air away from other rooms — or masks a leaky, crushed or undersized duct that should be fixed. This guide explains the types of inline and register booster fans, why rooms get poor airflow in the first place, when a booster is a reasonable solution, how to size and install one, and the alternatives that usually work better.',
     keyPoints: [
       'Booster fans add pressure in one branch; they cannot create more total airflow than the main blower and duct system deliver.',
@@ -428,7 +430,7 @@ export const NEW11: Record<string, Article> = {
       'Inline fans are also used for exhaust and ventilation, where they are a standard, effective solution.',
     ],
     blocks: [
-      { type: 'h2', id: 'types', text: 'Types of booster fans' },
+      { type: 'h2', id: 'types', text: 'Types of booster fans: register vent booster fans and in line fans' },
       { type: 'table', head: ['Type', 'Where it goes', 'Notes'], rows: [
         ['Register booster fan', 'Sits on or replaces the floor or wall register', 'Easy to install; often noisy; limited effect'],
         ['Inline duct booster (round)', 'Installed in a round branch duct', 'More capable; needs access and wiring'],
@@ -521,6 +523,8 @@ export const NEW11: Record<string, Article> = {
       { q: 'How do I size an inline duct fan?', a: 'Choose a fan that delivers the room’s needed cfm at the branch duct’s static pressure, using the fan curve.' },
       { q: 'Should a booster fan run all the time?', a: 'No; wire it to run only when the HVAC blower runs.' },
       { q: 'What is better than a booster fan?', a: 'Fixing duct leaks and restrictions, rebalancing, adding returns, zoning or a mini-split for problem rooms.' },
+      { q: 'Do vent booster fans work?', a: 'A register vent booster fan can help a weak room a little, but most weak airflow comes from duct leaks, crushed flex duct, closed dampers or poor returns.' },
+      { q: 'Is a heat register booster fan safe?', a: 'Use a listed unit, keep it clean and do not let it block the register; it adds noise and does not fix the cause of low airflow.' },
     ],
     references: ['ACCA Manual D, Residential Duct Systems', 'ACCA Manual J, Residential Load Calculation', 'US DOE Energy Saver, minimizing energy losses in ducts', 'Building America Solution Center, duct design and sealing', 'Manufacturer inline fan performance curves'],
     related: [{ href: '/indoor-air-quality/pollutants/radon-mitigation-fan', label: 'Radon Mitigation Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }],

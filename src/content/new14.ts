@@ -109,7 +109,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Parts of an Air Conditioner: Outdoor, Indoor and Controls',
     title: 'Parts of an Air Conditioner: Every Major Component of a Central AC Explained, From Compressor and Coils to Control Board and Float Switch',
     description: 'The parts of a central air conditioner: compressor, coils, fans, capacitors, contactor, metering device, refrigerant lines, drain pan, control board and thermostat.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A central air conditioner is a system of parts spread between an outdoor unit, an indoor coil and blower, connecting refrigerant lines, ductwork and controls. Knowing what each part does makes it easier to understand repair quotes, describe symptoms to a technician and keep the system maintained. This guide walks through the components of a typical split-system central air conditioner — outdoor, indoor, refrigerant circuit, condensate system and controls — explains what each does and how it commonly fails, and points out which tasks are safe for homeowners.',
     keyPoints: [
       'Outdoor unit: compressor, condenser coil, condenser fan, capacitors, contactor, service valves and a nearby disconnect.',
@@ -221,6 +221,10 @@ export const NEW14: Record<string, Article> = {
       { q: 'What is a contactor?', a: 'A relay in the outdoor unit that switches power to the compressor and fan when the thermostat calls for cooling.' },
       { q: 'What does the float switch do?', a: 'It shuts off cooling if condensate backs up, preventing water damage.' },
       { q: 'Which AC parts can homeowners maintain?', a: 'Filters, debris around the outdoor unit, gentle coil rinsing and condensate drain care.' },
+      { q: 'What are the main HVAC unit components?', a: 'Compressor, condenser coil and fan outdoors; evaporator coil, blower, filter and drain indoors; refrigerant lines, metering device and controls.' },
+      { q: 'What is an AC relay?', a: 'In a central AC the main relay is the contactor, which switches power to the compressor and outdoor fan when the thermostat calls for cooling.' },
+      { q: 'What is an accumulator in an AC?', a: 'A suction accumulator protects the compressor from liquid refrigerant; it is standard on heat pumps.' },
+      { q: 'Should I open the HVAC control panel?', a: 'Only after switching off power at the disconnect and furnace switch; internal panels hold high voltage and should be serviced by a technician.' },
     ],
     references: ['US DOE Energy Saver, Central air conditioning', 'ASHRAE Handbook — HVAC Systems and Equipment', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer installation and service manuals'],
     related: [{ href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }],
@@ -230,7 +234,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Heat Recovery Ventilator (HRV): How It Works, Efficiency, Sizing',
     title: 'Heat Recovery Ventilators (HRVs): How They Work, Sensible Recovery Efficiency, Sizing, Ducting, Defrost, Balancing and Maintenance',
     description: 'How a heat recovery ventilator works: the heat exchange core, sensible recovery efficiency, recovered-heat math, sizing, ducting, defrost, balancing and upkeep.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A heat recovery ventilator (HRV) brings fresh outdoor air into a home and exhausts stale indoor air at the same time, passing both streams through a heat exchange core so the outgoing air warms the incoming air in winter and cools it in summer. Because the streams never mix, the house gets fresh air while recovering much of the heat that ordinary ventilation would waste. HRVs are common in cold climates and in tight, energy-efficient homes. This guide explains how an HRV works, how its efficiency is rated, how to estimate recovered heat, how to size and duct one, how defrost and balancing work, and how HRVs compare with ERVs.',
     keyPoints: [
       'An HRV is a balanced ventilator with two fans and a core that transfers sensible heat between exhaust and supply air.',
@@ -240,6 +244,7 @@ export const NEW14: Record<string, Article> = {
       'HRVs transfer heat only; ERVs also transfer some moisture, which suits humid climates and very dry winters.',
     ],
     blocks: [
+      { type: 'p', text: 'A heat recovery ventilation system, often shortened to HRV heat recovery system, is a balanced ventilation appliance: one fan exhausts stale air and a second fan supplies an equal amount of fresh outdoor air, with both airstreams passing through a heat exchanger core. An HRV heat recovery ventilation system transfers heat but not moisture, which is the main difference from an ERV.' },
       { type: 'h2', id: 'how', text: 'How an HRV works' },
       { type: 'p', text: 'An HRV has two fans and two separate air paths. The exhaust fan draws stale air from bathrooms, kitchens and laundry areas and sends it outdoors. The supply fan draws outdoor air and delivers it to bedrooms and living areas. Both streams pass through a core — usually a cross-flow or counter-flow plate heat exchanger made of thin aluminum or plastic — where heat moves from the warmer stream to the cooler one through the plates. Filters protect the core and fans.' },
       { type: 'process', caption: 'Air paths through a heat recovery ventilator in winter.', steps: [
@@ -556,6 +561,7 @@ export const NEW14: Record<string, Article> = {
       { q: 'Should I seal or replace my ducts?', a: 'Seal sound ducts with leaky joints; replace damaged, contaminated or poorly designed systems.' },
       { q: 'How long does ductwork last?', a: 'It varies widely with material and conditions; inspect and test rather than relying on age alone.' },
       { q: 'Do I need a permit to replace ducts?', a: 'Often yes; check with your local building department.' },
+      { q: 'What is the cost to install HVAC ductwork?', a: 'Published 2026 ranges vary widely with house size, material and access; see the cost tables on this page and get itemized quotes.' },
     ],
     references: ['This Old House, Air duct replacement cost (2026)', 'Angi, Air duct replacement cost', 'HomeAdvisor, Ductwork installation cost', 'HomeGuide, Cost to replace ductwork', 'Fixr, Ductwork cost', 'ENERGY STAR, Duct sealing'],
     related: [{ href: '/airflow-ducts/duct-care/duct-repair', label: 'HVAC Duct Repair' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/airflow-ducts/duct-care/mold-in-air-ducts', label: 'Mold in Air Ducts' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],

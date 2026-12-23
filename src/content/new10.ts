@@ -512,6 +512,8 @@ export const NEW10: Record<string, Article> = {
       { q: 'Should I seal ducts before insulating?', a: 'Yes; insulation does not stop air leaks.' },
       { q: 'Do ducts in conditioned space need insulation?', a: 'Generally not for energy code, but insulation can prevent condensation in some locations.' },
       { q: 'What are buried ducts?', a: 'Ducts laid on attic joists and covered with attic insulation; code may credit them with a high effective R-value.' },
+      { q: 'Should I wrap ductwork with insulation?', a: 'Yes, where ducts run through unconditioned space; use duct wrap with a vapor retarder facing out and seal the ducts first.' },
+      { q: 'Is fiberglass duct insulation good?', a: 'Fiberglass duct wrap is the most common choice; its R-value depends on thickness and installed compression.' },
     ],
     references: ['International Energy Conservation Code, Section R403.3 (Ducts)', 'Building America Solution Center, sealed and insulated metal ducts; buried ducts', 'Fine Homebuilding, Insulating Ductwork (2026)', 'ASHRAE Handbook — Fundamentals, heat transfer', 'NAIMA duct insulation installation guidance'],
     related: [{ href: '/airflow-ducts/duct-design/insulated-flex-duct', label: 'Insulated Flex Duct' }, { href: '/airflow-ducts/duct-care/duct-repair', label: 'HVAC Duct Repair' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/r-value-calculator', label: 'R-Value Calculator' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/climate-moisture/crawl-basement/crawl-space-encapsulation', label: 'Crawl Space Encapsulation' }],

@@ -228,6 +228,8 @@ export const EXP9: Record<string, Article> = {
       { q: 'What is SCFM?', a: 'Standard cubic feet per minute: airflow corrected to standard air density, used when temperature or altitude differ from standard conditions.' },
       { q: 'How many CFM does a range hood need?', a: 'Codes set a minimum of about 100 CFM intermittent; many cooks choose 250–600 CFM, and hoods over 400 CFM need makeup air under the IRC.' },
       { q: 'What is the difference between CFM and CMH?', a: 'CFM is cubic feet per minute; CMH is cubic meters per hour. 1 CFM ≈ 1.7 CMH.' },
+      { q: 'How do you determine CFM for HVAC?', a: 'From the heat load (CFM = Btu/h ÷ (1.08 × ΔT)), from air changes per hour, or by measuring velocity times area.' },
+      { q: 'What is the CFM calculation formula in HVAC?', a: 'Sensible: CFM = Btu/h ÷ (1.08 × ΔT); ventilation: CFM = volume × ACH ÷ 60; measured: CFM = velocity (fpm) × area (ft²).' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, duct design and psychrometrics', 'ACCA Manual D, Residential Duct Systems', 'International Residential Code, exhaust and makeup air requirements', 'ASHRAE Standard 62.2', 'Manufacturer fan and blower performance data'],
     related: [{ href: '/tools/cubic-feet-calculator', label: 'Cubic Feet Calculator' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],

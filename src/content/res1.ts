@@ -72,7 +72,7 @@ export const RES1: Record<string, Article> = {
     seoTitle: 'Round Duct Size Chart: CFM by Diameter and Friction Rate',
     title: 'Round Duct Size Chart: CFM by Diameter at 0.06, 0.08 and 0.10 in./100 ft, Velocity, Choosing a Friction Rate and Using Flex vs Metal Duct',
     description: 'Round duct size chart with CFM by diameter at 0.06, 0.08 and 0.10 in./100 ft friction, velocities, how to pick a friction rate, flex duct and worked examples.',
-    badge: 'Reference Chart', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Reference Chart', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A duct size chart answers one question: how much air a round duct of a given diameter can carry at a chosen friction rate. The chart below is computed from the standard friction equation for clean galvanized steel at standard air, for diameters from 4 to 20 inches at 0.06, 0.08 and 0.10 inches of water per 100 feet. This page explains how to read it, how to pick a friction rate from your system’s available static pressure and total effective length, why velocity limits matter, how flex duct differs, and how to convert to rectangular sizes.',
     keyPoints: ['Choose the friction rate from available static pressure and total effective length (Manual D), then size each duct for its cfm.', 'Doubling diameter increases capacity far more than double because area and hydraulic efficiency both grow.', 'Keep residential branch velocities moderate (often below about 700–900 ft/min) to limit noise.', 'Flex duct has higher friction than metal even fully stretched; compressed flex carries far less.', 'Rectangular ducts are sized by equivalent diameter, not by matching cross-sectional area.'],
     blocks: [
@@ -126,6 +126,8 @@ export const RES1: Record<string, Article> = {
       { q: 'Can I use this chart for flex duct?', a: 'Not directly; flex has higher friction. Use flex manufacturer data.' },
       { q: 'How do I convert round to rectangular?', a: 'Use the equivalent diameter formula, not equal area.' },
       { q: 'What velocity is too high?', a: 'Residential branches above roughly 700–900 ft/min can get noisy.' },
+      { q: 'How do I use a CFM chart for ductwork?', a: 'Find the duct size that carries your design CFM at the chosen friction rate and a reasonable velocity; our duct size calculator does the same math.' },
+      { q: 'Is there a flexible duct CFM chart?', a: 'Flex duct carries less air than metal at the same friction rate; use a flex-specific friction chart or the insulated flex duct guide.' },
     ],
     references: ['ASHRAE Handbook—Fundamentals, Chapter 21: Duct Design', 'ACCA Manual D, Residential Duct Systems', 'Air Diffusion Council, Flexible Duct Performance and Installation Standards', 'LBNL / Building America research on flex duct compression'],
     related: [{ href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/airflow-ducts/duct-design/total-effective-length', label: 'Total Effective Length' }, { href: '/airflow-ducts/duct-design/flex-duct-vs-metal-duct', label: 'Flex Duct vs Metal Duct' }, { href: '/airflow-ducts/air-distribution/return-air-sizing', label: 'Return Air Sizing' }, { href: '/resources/air-filter-sizes', label: 'Air Filter Sizes' }],

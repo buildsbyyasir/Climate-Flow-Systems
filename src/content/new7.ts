@@ -112,7 +112,7 @@ export const NEW7: Record<string, Article> = {
     seoTitle: 'Whole-House Air Purifiers: Media Filters, UV, Ionizers & HEPA',
     title: 'Whole-House Air Purifiers: Media Filters, HEPA Bypass Units, Electronic Cleaners, UV and Ionizers Compared',
     description: 'Whole-house air purifiers compared: MERV 13+ media cabinets, HEPA bypass units, electronic air cleaners, UV, ionizers and PCO, plus CARB rules and upkeep.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'A whole-house air purifier cleans the air moving through a forced-air heating and cooling system, so every room served by the ducts benefits without portable units. The term covers very different technologies: thick media filter cabinets, HEPA units on a bypass duct, electronic air cleaners, ultraviolet lamps, ionizers and photocatalytic devices. Some are proven, some are niche, and some carry real concerns. This guide explains how each works, what independent agencies say about them, how to size and install them, and how they compare with portable purifiers.',
     keyPoints: [
       'For particles, a well-sealed media filter rated MERV 13 or higher is the most proven whole-house upgrade.',
@@ -196,6 +196,8 @@ export const NEW7: Record<string, Article> = {
       { q: 'Should I run my HVAC fan continuously for filtration?', a: 'Running it more increases cleaning; use an efficient ECM blower and consider humidity effects in summer.' },
       { q: 'Do UV lights in HVAC work?', a: 'They help keep coils and drain pans clean; their effect on airborne microbes is limited by short exposure.' },
       { q: 'Is a whole-house purifier better than a portable one?', a: 'They do different jobs; many homes benefit from both.' },
+      { q: 'What is a whole home air purification system?', a: 'Filtration or air cleaning installed in the central HVAC system, such as a media filter cabinet, so all circulated air is treated.' },
+      { q: 'Is an in-duct air purification system better than a portable unit?', a: 'It treats the whole house when the blower runs; portable units give higher clean air delivery in one room.' },
     ],
     references: ['US EPA, Guide to Air Cleaners in the Home and Residential Air Cleaners technical summary', 'California Air Resources Board, Air Cleaner Regulation (AB 2276) and certified device list', 'ASHRAE Standard 52.2 and position document on filtration and air cleaning', 'US EPA, Indoor Air Filtration (wildfire smoke)', 'Manufacturer installation manuals'],
     related: [{ href: '/indoor-air-quality/air-filters/merv-ratings', label: 'MERV Ratings' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-purifiers/do-air-purifiers-work', label: 'Do Air Purifiers Work?' }, { href: '/indoor-air-quality/air-purifiers/ozone-generators', label: 'Ozone Generators' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }],

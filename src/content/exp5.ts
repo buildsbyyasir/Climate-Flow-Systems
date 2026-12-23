@@ -117,7 +117,7 @@ export const EXP5: Record<string, Article> = {
     seoTitle: 'What Is a BTU? Meaning, Conversions and HVAC Sizing',
     title: 'What Is a BTU? Meaning, Conversions, Fuel Costs and How BTUs Size HVAC Equipment',
     description: 'What a BTU is, BTU vs BTU per hour, converting BTU to watts, kWh and therms, BTUs in each fuel, heating cost per million BTU, and sizing AC and heaters.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'The British thermal unit is the unit of heat energy used across North American heating and cooling. Furnaces, air conditioners, heat pumps, water heaters, grills and fuel bills all use it. Most explanations stop at the definition and a square-foot chart. This guide goes further: the difference between a BTU and a BTU per hour, conversions to watts, kilowatt-hours and therms, how much energy each fuel contains, how to compare heating costs fairly, and how BTUs connect to efficiency ratings and equipment sizing.',
     keyPoints: [
       'One BTU is the heat needed to raise one pound of water by 1°F — about 1,055 joules, roughly the energy of one burned kitchen match.',
@@ -151,6 +151,10 @@ export const EXP5: Record<string, Article> = {
       { type: 'h2', id: 'cooling', text: 'BTUs in cooling: sensible and latent heat' },
       { type: 'p', text: 'An air conditioner’s Btu/h capacity includes two kinds of heat removal. Sensible heat lowers the air temperature; latent heat removes moisture by condensing water vapor on the coil. Engineers estimate each from airflow using standard-air formulas.' },
       { type: 'formula', lines: ['Sensible Btu/h = 1.08 × CFM × ΔT (°F)', 'Latent Btu/h = 0.68 × CFM × Δ grains of moisture per pound of dry air', 'Total Btu/h = 4.5 × CFM × Δh (Btu per pound of dry air)'], where: 'Example: 1,200 cfm cooled by 18°F is about 1.08 × 1,200 × 18 ≈ 23,300 Btu/h of sensible cooling.' },
+      { type: 'h2', id: 'ac-btu', text: 'What BTU means on an air conditioner' },
+      { type: 'p', text: 'On an air conditioner, BTU means British thermal units per hour of heat the unit can remove, even when the label just says BTU. The British thermal unit definition is the heat needed to raise one pound of water by one degree Fahrenheit, so a 10,000 BTU air conditioner removes 10,000 Btu of heat each hour at its rating conditions. A 12k BTU unit is 12,000 Btu/h, which is exactly one ton of cooling.' },
+      { type: 'table', caption: 'Tons calculated as Btu/h ÷ 12,000.', head: ['Label', 'Btu/h', 'Tons', 'Typical use'], rows: [['5k BTU', '5,000', '0.42', 'Small bedroom window unit'], ['8k BTU', '8,000', '0.67', 'Medium room'], ['12k BTU', '12,000', '1.0', 'Large room or one mini-split head'], ['18k BTU', '18,000', '1.5', 'Large open area or small apartment'], ['24k BTU', '24,000', '2.0', 'Small central system or large mini-split'], ['36k BTU', '36,000', '3.0', 'Typical mid-size central AC']] },
+      { type: 'p', text: 'BTUs for air conditioners describe capacity, not efficiency. Two 12,000 BTU units can use very different amounts of electricity; compare their EER, CEER or SEER2 ratings for that.' },
       { type: 'h2', id: 'efficiency', text: 'How BTUs appear in efficiency ratings' },
       { type: 'table', head: ['Rating', 'Definition', 'Units'], rows: [
         ['EER / EER2', 'Cooling output at one test condition ÷ power input', 'Btu/h per watt'],
@@ -202,6 +206,8 @@ export const EXP5: Record<string, Article> = {
       { q: 'How many BTUs are in a gallon of heating oil?', a: 'About 138,500 BTU for No. 2 heating oil.' },
       { q: 'How many BTUs are in a gallon of propane?', a: 'About 91,500 BTU.' },
       { q: 'What is the difference between BTU and BTU/h?', a: 'BTU is energy; BTU per hour is the rate at which energy is delivered or removed, which is how equipment capacity is rated.' },
+      { q: 'What does BTU mean for AC?', a: 'Btu per hour of heat removed; a 12,000 BTU air conditioner removes 12,000 Btu each hour at rated conditions.' },
+      { q: 'What does 12k BTU mean?', a: '12,000 Btu/h of cooling, equal to one ton.' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, units and conversions; psychrometrics', 'US Energy Information Administration, energy units and heat content of fuels', 'ENERGY STAR, room air conditioner sizing guide', 'ACCA Manual J, Residential Load Calculation', '10 CFR Part 430, efficiency metric definitions for residential HVAC'],
     related: [{ href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }],
