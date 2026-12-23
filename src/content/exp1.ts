@@ -202,6 +202,7 @@ export const EXP1: Record<string, Article> = {
     intro: 'HVAC stands for heating, ventilation and air conditioning. The term covers all the equipment, ducts, piping and controls that keep a building at a comfortable temperature and humidity and supply it with fresh air. In a typical American home, the HVAC system is the largest single energy user and one of the most expensive pieces of equipment to replace, so understanding how it works pays off when you buy, maintain or troubleshoot it. You will also see HVACR, which adds refrigeration, and HVAC&R used for commercial refrigeration work.',
     blocks: [
       { type: 'h2', id: 'meaning', text: 'What each part of “HVAC” means' },
+      { type: 'p', text: 'What’s HVAC in one sentence? It is the equipment that heats, ventilates and cools a building, and the trade that designs, installs and services it. Each letter names one job.' },
       { type: 'table', head: ['Letter', 'Function', 'Typical equipment'], rows: [
         ['H — Heating', 'Adds heat to keep indoor temperature up in cold weather', 'Furnace, boiler, heat pump, electric resistance heat'],
         ['V — Ventilation', 'Replaces stale indoor air with outdoor air and removes moisture and pollutants', 'Exhaust fans, ERV, HRV, supply ventilation, kitchen hood'],

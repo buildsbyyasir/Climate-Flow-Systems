@@ -526,6 +526,7 @@ export const NEW9: Record<string, Article> = {
       { type: 'p', text: 'Check whether the device is CARB-certified and, if possible, whether it meets UL 2998. Switch off the ionizer mode on purifiers that have a separate HEPA filter, if you are concerned about ozone. Keep collector plates clean, avoid using the device in small closed rooms with fragrances or cleaning products, and stop using any device that produces a sharp, chlorine-like smell, which can indicate ozone.' },
     ],
     faqs: [
+      { q: 'What are ionizators?', a: 'Ionizator is a spelling used in several languages, and in some product listings, for an air ionizer: a device that charges airborne particles with ions so they stick to surfaces or a collector. The evidence, ozone concerns and alternatives on this page apply whatever the name.' },
       { q: 'Do air ionizers work?', a: 'They can reduce airborne particles mainly by moving them onto surfaces; evidence for real-world benefits is weaker than for filtration.' },
       { q: 'Are ionizers safe?', a: 'Some produce ozone and byproducts. Choose CARB-certified devices, ideally UL 2998 zero-ozone, or use filtration instead.' },
       { q: 'What is bipolar ionization?', a: 'A technology that emits positive and negative ions, often in HVAC systems; EPA notes its evidence is less documented than filtration.' },

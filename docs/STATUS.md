@@ -318,3 +318,11 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Fume extractor: metal fume fever (zinc oxide fume, timing from CDC-archived clinical literature, NIOSH and OSHA limits, prevention, no medical advice).
 - Offgassing: outgassing in engineering and space (NASA ASTM E595 screening, TML below 1.0%, CVCM below 0.10%).
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-23 — Batch 56 (keyword mapping: ten more page upgrades)
+- What is HVAC: one-sentence "What’s HVAC" answer; window fan: bathroom window exhaust fans (IRC R303.3 window or fan option, 50 cfm, shutter, sealing).
+- Musty smell: British "mouldy smelling" wording; Manual J: web tools such as CoolCalc, ACCA approved-software check, calculating heating load by hand vs full Manual J.
+- Blower motor: heater blower wording (and the separate car heater blower); ozone layer: what a chlorofluorocarbon is vs HCFC and HFC.
+- Air ionizers: "ionizators" FAQ; chiller: HVAC chiller wording; energy efficient ACs: FAQ on what counts as a high efficiency HVAC system (ENERGY STAR floor).
+- Warehouse cooling: section renamed for OSHA heat regulations, with the mid-2026 status (supplemental proposal expected; check OSHA for current status) and new references.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.

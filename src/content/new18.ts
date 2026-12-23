@@ -347,6 +347,7 @@ export const NEW18: Record<string, Article> = {
     ],
     blocks: [
       { type: 'h2', id: 'types', text: 'PSC vs ECM motors' },
+      { type: 'p', text: 'In a furnace the blower is often called the heater blower or furnace fan; it is the same motor that moves air for cooling. (In a car, the heater blower motor is a small 12 V DC fan with a resistor or controller for its speeds, a different part from the home HVAC motors covered here.) The two main motor types are compared below.' },
       { type: 'table', head: ['Feature', 'PSC motor', 'ECM (constant torque)', 'ECM (variable speed / constant airflow)'], rows: [
         ['Control', 'Fixed speed taps', 'Programmed torque settings', 'Microprocessor targets airflow'],
         ['Efficiency', 'Lower', 'Higher', 'Highest at part load'],
