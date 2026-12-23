@@ -2,9 +2,13 @@
  * Comment storage on Upstash Redis via its REST API (no SDK dependency).
  * Keys: c:pending (list of ids) · c:item:<id> (JSON) · c:path:<path> (approved ids) · c:rl:<iphash> (rate limit).
  */
-// The Vercel Marketplace Upstash integration may name these KV_REST_API_URL / KV_REST_API_TOKEN; accept either.
-const URL_ = process.env.UPSTASH_REDIS_REST_URL ?? process.env.KV_REST_API_URL;
-const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.KV_REST_API_TOKEN;
+// The Vercel Marketplace Upstash integration names these KV_REST_API_URL / KV_REST_API_TOKEN, with an optional
+// prefix (this project uses CLIMATEFLOWSYSTEMS_); accept any of those spellings.
+const env = (...keys: string[]) => keys.map((k) => process.env[k]).find((v) => v);
+const URL_ = env('UPSTASH_REDIS_REST_URL', 'KV_REST_API_URL', 'CLIMATEFLOWSYSTEMS_KV_REST_API_URL');
+const TOKEN = env('UPSTASH_REDIS_REST_TOKEN', 'KV_REST_API_TOKEN', 'CLIMATEFLOWSYSTEMS_KV_REST_API_TOKEN');
+/** Secret mixed into IP hashes. COMMENTS_IP_SALT if set; otherwise the store's own secret token, so IPs are never hashed unsalted. */
+export const ipSalt = () => process.env.COMMENTS_IP_SALT ?? TOKEN ?? '';
 export const commentsEnabled = () => Boolean(URL_ && TOKEN);
 
 export type StoredComment = { id: string; path: string; name: string; emailHash: string; body: string; createdAt: string; status: 'pending' | 'approved'; parentId?: string };

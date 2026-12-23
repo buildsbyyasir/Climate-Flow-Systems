@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server';
-import { rateLimited, sha256 } from '@/lib/comments';
+import { ipSalt, rateLimited, sha256 } from '@/lib/comments';
 
 export const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -9,7 +9,7 @@ export async function spamCheck(req: NextRequest, b: Record<string, unknown>, te
   if (typeof b.elapsed !== 'number' || b.elapsed < 3000) return { error: 'Please take a moment before sending.', status: 400 };
   if ((text.match(/https?:\/\//g) ?? []).length > 1) return { error: 'Please include at most one link.', status: 400 };
   const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown';
-  const ipHash = await sha256(`${process.env.COMMENTS_IP_SALT ?? ''}:${ip}`);
+  const ipHash = await sha256(`${ipSalt()}:${ip}`);
   if (await rateLimited(ipHash)) return { error: 'Too many submissions from your connection. Please try again in an hour.', status: 429 };
   return null;
 }

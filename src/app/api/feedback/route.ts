@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { addFeedbackNote, addVote, commentsEnabled, rateLimited, sha256 } from '@/lib/comments';
+import { addFeedbackNote, addVote, commentsEnabled, ipSalt, rateLimited, sha256 } from '@/lib/comments';
 import { isSitePage } from '@/lib/pageKinds';
 import { field, spamCheck } from '@/lib/spam';
 
@@ -15,7 +15,7 @@ export async function POST(req: NextRequest) {
 
   if (!note) {
     const ip = req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ?? 'unknown';
-    if (await rateLimited(await sha256(`${process.env.COMMENTS_IP_SALT ?? ''}:${ip}`), 'v', 40)) return NextResponse.json({ ok: true });
+    if (await rateLimited(await sha256(`${ipSalt()}:${ip}`), 'v', 40)) return NextResponse.json({ ok: true });
     await addVote(path, b.helpful);
     return NextResponse.json({ ok: true }, { status: 201 });
   }
