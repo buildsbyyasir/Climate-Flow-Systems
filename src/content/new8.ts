@@ -203,7 +203,7 @@ export const NEW8: Record<string, Article> = {
       { q: 'How many inches of water column is 1 psi?', a: 'About 27.7 in. w.c.' },
     ],
     references: ['Manufacturer furnace installation manuals (e.g., Amana, Goodman, Rheem, York) — gas pressure specifications', 'ACCA Quality Installation standards and Manual D', 'RESNET/ANSI 380, testing airtightness and duct leakage', 'BPI combustion safety testing standards', 'NFPA 54, National Fuel Gas Code'],
-    related: [{ href: '/hvac-equipment/instruments/anemometer', label: 'Anemometers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }],
+    related: [{ href: '/hvac-equipment/instruments/pressure-transducer', label: 'Pressure Transducers' }, { href: '/hvac-equipment/instruments/anemometer', label: 'Anemometers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }],
   },
 
   '/climate-moisture/humidity/how-to-reduce-humidity': {

@@ -237,7 +237,7 @@ export const EXP9: Record<string, Article> = {
     seoTitle: 'Total External Static Pressure (TESP): Measure & Fix',
     title: 'Total External Static Pressure (TESP): What It Is, How to Measure It, Normal Values and How to Fix High Static',
     description: 'What total external static pressure is, why 0.5 in. w.c. is the usual limit, how to measure TESP with a manometer, pressure budgets, and how to fix high static.',
-    badge: 'Technician Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Technician Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Static pressure is to an HVAC system what blood pressure is to a person: a quick measurement that reveals whether air can move freely. Total external static pressure (TESP) is the resistance the furnace or air handler blower must overcome outside its own cabinet — filter, coil, ducts, grilles. Most residential equipment is rated for about 0.5 inches of water column, yet field surveys find many systems well above that. This guide explains what TESP is, how to measure it, how to break it into a pressure-drop budget, and how to fix high static.',
     keyPoints: [
       'TESP is the sum of the return (negative) and supply (positive) static pressures measured at the equipment, ignoring signs.',
@@ -353,6 +353,6 @@ export const EXP9: Record<string, Article> = {
       { q: 'Can an ECM motor fix high static?', a: 'It can maintain airflow up to a point, but uses more power and makes more noise. Reducing restriction is the real fix.' },
     ],
     references: ['ACCA Manual D and ACCA Quality Installation Standard', 'National Comfort Institute static pressure training materials, as reported in ACHR News and Contracting Business', 'measureQuick technical knowledge base on TESP', 'Manufacturer installation manuals and blower performance tables'],
-    related: [{ href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/tools/return-grille-size-calculator', label: 'Return Grille Size Calculator' }, { href: '/tools/total-effective-length-calculator', label: 'Total Effective Length Calculator' }],
+    related: [{ href: '/hvac-equipment/instruments/pressure-transducer', label: 'Pressure Transducers' }, { href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/tools/return-grille-size-calculator', label: 'Return Grille Size Calculator' }, { href: '/tools/total-effective-length-calculator', label: 'Total Effective Length Calculator' }],
   },
 };

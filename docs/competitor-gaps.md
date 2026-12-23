@@ -781,3 +781,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /indoor-air-quality/air-filters/cleanroom | Added ISO table and formula, ACH and pressure cascades with USP 797/800, certification tests, clean bench vs BSC | cleanroom, cleanroom ventilation, laminar flow cabinet |
 | /heating-cooling/hvac-basics/data-center-cooling | Added CRAC vs CRAH, ASHRAE ranges, rack airflow and PUE calculations, containment, liquid cooling, energy data | crac units, crah unit, data center air conditioning, rack airflow management |
 | /hvac-equipment/controls/ddc-controls | Added point types, PID, pneumatic pressures, upgrade paths with GSA cost data, Guideline 36 savings, architecture | ddc controls, ddc controller, pneumatic thermostats, ddc meaning |
+
+## Batch 46 — December 2026 keyword plan, batch 6
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /hvac-equipment/controls/bacnet | Vendor explainers stay generic; added object and service tables, priority array, MS/TP limits, BBMDs, BACnet/SC comparison, profiles, specification checklist and troubleshooting | bacnet, what is bacnet |
+| /hvac-equipment/controls/hvac-actuators | Product pages list models; added signal types, published torque sizing examples, rated torque chart, valve close-off and Cv math, troubleshooting | damper actuator, electric actuator, valve actuator, actuator motor, ac actuator, hvac actuators |
+| /hvac-equipment/controls/ac-pressure-switch | Parts listings without data; added manufacturer cut-out and cut-in values with computed saturation temperatures, trip causes, safe test procedure, differential switches | ac pressure switch, low pressure switch, differential pressure switch, air con pressure switch |
+| /hvac-equipment/instruments/pressure-transducer | Catalog pages only; added output comparison, worked scaling formulas, accuracy examples, low-pressure air selection, verification and troubleshooting | pressure transducers, wireless pressure sensor, high accuracy low pressure transducer |
+| /airflow-ducts/air-distribution/cav-system | Short definitions; added airflow math, fan-law chart, NBS comparison, ASHRAE 90.1 reheat limits, retrofit steps | cav meaning, cav |
+| /heating-cooling/hvac-basics/vrf-system | Added heat recovery flow diagram, AHRI 1230, RCL room-size math, EPA VRF transition dates, A2L limits chart, pros and cons | variable refrigerant flow, vrv system, what does vrf stand for in hvac, vrf air conditioning |
+| /hvac-equipment/controls/duct-smoke-detector | Added IMC vs NFPA 90A table, exceptions, listed velocity and sampling pressure ranges, integration and NFPA 72 testing steps | duct smoke detector, duct detector |
+| /hvac-equipment/instruments/temperature-monitoring | Vendor pages skip requirements; added CDC and state data logger specs, storage limits table, mapping process, MKT formula with computed examples, alarm design | temperature monitoring, warehouse temperature monitoring, temp alert |
+| /indoor-air-quality/pollutants/pm10 | Added standards history, WHO 2021 comparison chart, AQI breakpoints, computed settling speeds, MERV E3 table | pm10, what is pm10, pm10 air quality |
+| /indoor-air-quality/pollutants/nitrogen-dioxide | Added properties table, three-agency limits with conversions, gas stove research, AQI breakpoints, EPA reduction steps | what is no2, nitrogen dioxide formula, no2 gas |

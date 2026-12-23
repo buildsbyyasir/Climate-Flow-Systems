@@ -320,7 +320,7 @@ export const NEW9: Record<string, Article> = {
     seoTitle: 'Smoke Alarms vs CO Alarms: Placement, Types, Testing, Life',
     title: 'Smoke Alarms and Carbon Monoxide Alarms: Types, Where to Install Them, Testing, Replacement and How They Differ',
     description: 'Smoke alarms vs CO alarms: photoelectric, ionization and dual sensors, NFPA placement, interconnection, monthly testing, 10-year replacement and combo units.',
-    badge: 'Installation Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Installation Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Smoke alarms and carbon monoxide (CO) alarms protect against two different hazards. Smoke alarms detect particles from fire; CO alarms detect an invisible, odorless gas produced by incomplete combustion. Many homes need both, and many have too few of either, or alarms that are too old or have dead batteries. The National Fire Protection Association reports that roughly three of every five home fire deaths result from fires in homes with no smoke alarms or no working smoke alarms. This guide explains the types of alarms, where to install them, how to test and maintain them, when to replace them, and how smoke and CO alarms differ.',
     keyPoints: [
       'Install smoke alarms inside every bedroom, outside each sleeping area and on every level, including the basement (NFPA recommendation).',
@@ -428,7 +428,7 @@ export const NEW9: Record<string, Article> = {
       { q: 'Are combination smoke and CO alarms OK?', a: 'Yes, if listed for both and placed where both hazards are covered.' },
     ],
     references: ['NFPA 72, National Fire Alarm and Signaling Code', 'NFPA, Smoke Alarms in US Home Fires reports and safety tips', 'US Fire Administration (FEMA), Smoke alarms', 'UL 217 (smoke alarms) and UL 2034 (CO alarms)', 'US CPSC, carbon monoxide safety'],
-    related: [{ href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide', label: 'CO vs CO2' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms', label: 'Ionization vs Photoelectric Smoke Alarms' }],
+    related: [{ href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-vs-carbon-dioxide', label: 'CO vs CO2' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/indoor-air-quality/gas-safety/ionization-vs-photoelectric-smoke-alarms', label: 'Ionization vs Photoelectric Smoke Alarms' }],
   },
 
   '/indoor-air-quality/air-purifiers/air-ionizers': {

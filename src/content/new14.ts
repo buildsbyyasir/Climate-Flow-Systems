@@ -109,7 +109,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Parts of an Air Conditioner: Outdoor, Indoor and Controls',
     title: 'Parts of an Air Conditioner: Every Major Component of a Central AC Explained, From Compressor and Coils to Control Board and Float Switch',
     description: 'The parts of a central air conditioner: compressor, coils, fans, capacitors, contactor, metering device, refrigerant lines, drain pan, control board and thermostat.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'A central air conditioner is a system of parts spread between an outdoor unit, an indoor coil and blower, connecting refrigerant lines, ductwork and controls. Knowing what each part does makes it easier to understand repair quotes, describe symptoms to a technician and keep the system maintained. This guide walks through the components of a typical split-system central air conditioner — outdoor, indoor, refrigerant circuit, condensate system and controls — explains what each does and how it commonly fails, and points out which tasks are safe for homeowners.',
     keyPoints: [
       'Outdoor unit: compressor, condenser coil, condenser fan, capacitors, contactor, service valves and a nearby disconnect.',
@@ -223,7 +223,7 @@ export const NEW14: Record<string, Article> = {
       { q: 'Which AC parts can homeowners maintain?', a: 'Filters, debris around the outdoor unit, gentle coil rinsing and condensate drain care.' },
     ],
     references: ['US DOE Energy Saver, Central air conditioning', 'ASHRAE Handbook — HVAC Systems and Equipment', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer installation and service manuals'],
-    related: [{ href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }],
+    related: [{ href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }],
   },
 
   '/ventilation/erv-hrv/heat-recovery-ventilator': {

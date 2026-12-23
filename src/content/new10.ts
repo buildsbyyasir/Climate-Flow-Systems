@@ -111,7 +111,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'How to Reduce Dust in Your House: Causes and Proven Fixes',
     title: 'How to Reduce Household Dust: Where It Comes From, Cleaning Methods That Work, HVAC Filtration, Air Sealing and Humidity Control',
     description: 'Why homes get dusty and how to fix it: dust sources, HEPA vacuuming and damp dusting, MERV 13 filters, sealing duct and air leaks, and humidity for dust mites.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Household dust is a mixture: outdoor soil and pollen tracked in or blown through gaps, fibers from clothing, bedding and carpets, skin flakes, pet dander, dust mite debris, combustion particles and more. Some homes seem to gather a new layer days after cleaning. The fix is rarely more dusting alone; it is reducing what comes in, capturing what is generated, and cleaning in ways that remove dust rather than stirring it back into the air. This guide explains where dust comes from, which cleaning methods work, how the HVAC system can help or hurt, and how air sealing and humidity control fit in.',
     keyPoints: [
       'Dust comes from outdoors (soil, pollen, smoke) and indoors (fibers, skin, dander, dust mites, cooking and combustion).',
@@ -204,7 +204,7 @@ export const NEW10: Record<string, Article> = {
       { q: 'What humidity reduces dust mites?', a: 'Keeping relative humidity below about 50% makes conditions less favorable for dust mites.' },
     ],
     references: ['US EPA, Should You Have the Air Ducts in Your Home Cleaned?', 'US EPA, Guide to Air Cleaners in the Home', 'American Academy of Allergy, Asthma & Immunology, dust mite allergy guidance', 'US DOE Energy Saver, air sealing your home', 'US EPA, Lead Renovation, Repair and Painting program'],
-    related: [{ href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }, { href: '/indoor-air-quality/air-filters/washable-vs-disposable-filters', label: 'Washable vs Disposable Filters' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/indoor-air-quality/dust/dust-collection-systems', label: 'Dust Collection Systems' }],
+    related: [{ href: '/indoor-air-quality/pollutants/pm10', label: 'PM10' }, { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', label: 'MERV 8 vs 11 vs 13' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-for-allergies', label: 'Air Purifiers for Allergies' }, { href: '/indoor-air-quality/air-filters/washable-vs-disposable-filters', label: 'Washable vs Disposable Filters' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/indoor-air-quality/dust/dust-collection-systems', label: 'Dust Collection Systems' }],
   },
 
   '/climate-moisture/dehumidifiers/dehumidifier-for-mold': {

@@ -224,7 +224,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'Types of HVAC Systems: Split, Packaged, Ductless and More',
     title: 'Types of HVAC Systems Explained: Split Systems, Heat Pumps, Packaged Units, Ductless Mini-Splits, Hydronic, Geothermal and Commercial Systems',
     description: 'A guide to the main types of HVAC systems: split AC and furnace, heat pumps, packaged units, ductless mini-splits, hydronic, geothermal, dual fuel and commercial.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'HVAC — heating, ventilation and air conditioning — covers a wide range of equipment. The right system for a home depends on climate, fuel availability, whether ducts exist, budget and comfort goals. This guide walks through the main residential system types, how each one works, where it fits, and its strengths and weaknesses, then briefly covers common commercial systems. It also explains how ventilation and air quality equipment fit into the picture.',
     keyPoints: [
       'Split systems pair an outdoor unit with an indoor furnace or air handler connected by ducts.',
@@ -336,7 +336,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'What does the V in HVAC mean?', a: 'Ventilation: bringing in fresh air and removing stale air.' },
     ],
     references: ['US DOE Energy Saver, Heat Pump Systems', 'US DOE, Home Heating Systems guide', 'US DOE, Consumer furnace energy conservation standards (2023 final rule)', 'ASHRAE Handbook — HVAC Systems and Equipment', 'ACCA Manual J and Manual S'],
-    related: [{ href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/heating-cooling/heat-pumps/heat-pump-vs-furnace', label: 'Heat Pump vs Furnace' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }],
+    related: [{ href: '/heating-cooling/hvac-basics/vrf-system', label: 'VRF Systems' }, { href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/heating-cooling/heat-pumps/heat-pump-vs-furnace', label: 'Heat Pump vs Furnace' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }],
   },
 
   '/hvac-troubleshooting/heating-problems/reversing-valve': {

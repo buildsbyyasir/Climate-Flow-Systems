@@ -509,7 +509,7 @@ export const NEW5: Record<string, Article> = {
     seoTitle: 'What Is an Air Handler? Parts, Types, Sizing & vs Furnace',
     title: 'Air Handlers Explained: What They Do, Their Parts, Heat Strips, Blower Types, Airflow per Ton and Air Handler vs Furnace',
     description: 'What an air handler is and how it works with heat pumps and ACs: blower, coil and heat strips, ECM vs PSC motors, airflow per ton, and air handler vs furnace.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'In a split heat pump or air conditioning system, the outdoor unit gets most of the attention, but the air handler indoors does the work you feel: it moves house air across the refrigerant coil and pushes it through the ducts. In homes with heat pumps and no furnace, the air handler also houses the electric backup heat. This guide explains what an air handler contains, how it differs from a furnace, how blower motors and heat strips work, how airflow is matched to system tonnage, and what to check when installing, servicing or replacing one.',
     keyPoints: [
       'An air handler contains a blower, an indoor refrigerant coil, a filter rack and controls — and often electric heat strips.',
@@ -621,6 +621,6 @@ export const NEW5: Record<string, Article> = {
       { q: 'Where is the air handler located?', a: 'Usually in a closet, basement, attic, garage or crawl space.' },
     ],
     references: ['AHRI Directory of Certified Product Performance', 'ACCA Manual S, Residential Equipment Selection', 'US DOE Energy Saver, Heat pump systems', 'Manufacturer air handler installation manuals and product data', 'NFPA 70 (National Electrical Code), equipment circuit requirements'],
-    related: [{ href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }],
+    related: [{ href: '/airflow-ducts/air-distribution/cav-system', label: 'CAV Systems' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }],
   },
 };

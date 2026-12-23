@@ -199,7 +199,7 @@ export const NEW11: Record<string, Article> = {
       { q: 'What is a fan-powered VAV box?', a: 'A VAV box with a fan that mixes plenum air with primary air, in series (constant fan) or parallel (fan in heating).' },
     ],
     references: ['ASHRAE Handbook — HVAC Systems and Equipment, air distribution and terminal units', 'ASHRAE Guideline 36, High-Performance Sequences of Operation for HVAC Systems', 'ASHRAE Standards 62.1 and 90.1', 'AHRI Standard 880, performance rating of air terminals', 'Manufacturer VAV terminal catalogs'],
-    related: [{ href: '/hvac-equipment/controls/building-automation-system', label: 'Building Automation Systems' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
+    related: [{ href: '/airflow-ducts/air-distribution/cav-system', label: 'CAV Systems' }, { href: '/hvac-equipment/controls/hvac-actuators', label: 'HVAC Actuators' }, { href: '/hvac-equipment/controls/building-automation-system', label: 'Building Automation Systems' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
   },
 
   '/airflow-ducts/duct-care/mold-in-air-ducts': {

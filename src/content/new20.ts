@@ -135,7 +135,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'What does RTU mean in HVAC?', a: 'RTU stands for rooftop unit, a packaged heating and cooling unit mounted on a roof curb with ducts running down into the building. RTUs are common on offices, stores, schools and restaurants.' },
     ],
     references: ['US DOE, 2023 Central Air Conditioner and Heat Pump Standards FAQ', 'AHRI Standard 210/240', 'ACHR News, New year, new HVAC efficiency standards', 'Manufacturer packaged unit installation manuals'],
-    related: [{ href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
+    related: [{ href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
   },
 
   '/hvac-troubleshooting/maintenance/furnace-maintenance': {
