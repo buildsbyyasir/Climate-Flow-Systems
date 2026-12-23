@@ -7,6 +7,7 @@ import { Footer } from '@/components/Footer';
 import { BackToTop } from '@/components/BackToTop';
 import { PageFeedback } from '@/components/PageFeedback';
 import { JsonLd } from '@/components/JsonLd';
+import { Analytics } from '@/components/Analytics';
 import { INDEXABLE, SITE } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
 
@@ -35,6 +36,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <main id="main">{children}<PageFeedback /></main>
         <Footer />
         <BackToTop />
+        <Analytics />
         {ADSENSE && (
           <Script id="adsense" async strategy="afterInteractive" crossOrigin="anonymous" src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${ADSENSE}`} />
         )}
