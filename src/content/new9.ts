@@ -101,8 +101,8 @@ export const NEW9: Record<string, Article> = {
   },
 
   '/indoor-air-quality/pollutants/vocs': {
-    seoTitle: 'VOCs and Formaldehyde Indoors: Sources, Health, How to Reduce',
-    title: 'VOCs and Formaldehyde in the Home: Where They Come From, Health Effects, Testing, Product Standards and How to Reduce Them',
+    seoTitle: 'Volatile Organic Compounds (VOCs) and Formaldehyde Indoors',
+    title: 'Volatile Organic Compounds (VOCs) and Formaldehyde in the Home: Where They Come From, Health Effects, Testing, Product Standards and How to Reduce Them',
     description: 'Indoor VOCs and formaldehyde: common sources, why levels run higher indoors, health effects, TSCA Title VI wood limits, testing, and proven ways to cut exposure.',
     badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Volatile organic compounds (VOCs) are carbon-based chemicals that evaporate at room temperature. Thousands of them are released by paints, finishes, adhesives, cleaning products, air fresheners, furniture, flooring, cosmetics, hobby supplies and stored fuels. Formaldehyde, one of the best-known indoor VOCs, comes mainly from pressed-wood products and some finishes. The US EPA notes that concentrations of many VOCs are consistently higher indoors than outdoors — up to ten times higher. This guide explains where indoor VOCs come from, what is known about their health effects, the product standards that limit formaldehyde, how to measure VOCs, and the steps that reduce exposure most effectively.',
@@ -114,7 +114,7 @@ export const NEW9: Record<string, Article> = {
       'Consumer “TVOC” sensors show changes but cannot identify or accurately measure individual chemicals.',
     ],
     blocks: [
-      { type: 'h2', id: 'what', text: 'What VOCs are' },
+      { type: 'h2', id: 'what', text: 'What volatile organic compounds (VOCs) are' },
       { type: 'p', text: 'VOCs are organic chemicals with high vapor pressure, meaning they readily become gases at normal indoor temperatures. The category is enormous and diverse: it includes solvents such as toluene and xylene, aldehydes such as formaldehyde and acetaldehyde, terpenes such as limonene from citrus scents, chlorinated solvents such as methylene chloride, and fuel components such as benzene. Some are highly toxic; many have no known health effect at typical indoor levels. That diversity is why a single “VOC level” says little about risk.' },
       { type: 'h2', id: 'sources', text: 'Common indoor sources' },
       { type: 'table', head: ['Source', 'Typical VOCs', 'Notes'], rows: [
@@ -186,6 +186,8 @@ export const NEW9: Record<string, Article> = {
       { type: 'p', text: 'VOCs come from many everyday products and materials, and indoor levels are often higher than outdoor levels. Choose low-emitting products, keep chemicals outside the living space, ventilate during and after use, and give new materials time to air out. Use carbon filtration for residual odors, and test specifically when there is a particular concern.' },
       { type: 'h2', id: 'purifiers', text: 'Do air purifiers remove VOCs?' },
       { type: 'p', text: 'HEPA filters do not remove gases. Activated carbon adsorbs many VOCs, but capacity depends on the amount of carbon, and plain carbon is weak for formaldehyde. Purifiers marketed with ionization, plasma or photocatalytic oxidation may break down some VOCs but can form byproducts. For most homes, source control and ventilation remove far more VOCs than any portable purifier; carbon purifiers are best for residual odors.' },
+      { type: 'h3', text: 'Choosing an air purifier: volatile organic compounds need sorbent media' },
+      { type: 'p', text: 'If you buy an air purifier for volatile organic compounds, look at the gas filter, not the particle rating. The CADR numbers on the box describe smoke, dust and pollen removal only; they say nothing about gases. What matters for VOCs is how much sorbent the unit holds, how long air stays in contact with it and how soon it saturates: a deep bed of granular activated carbon measured in pounds does far more than a thin carbon-dusted pre-filter. For formaldehyde in indoor air, look for media impregnated with potassium permanganate or another chemisorbent, because plain carbon holds formaldehyde poorly. Replace the sorbent on the maker’s schedule; a saturated bed can release some of what it collected. Our activated carbon filters guide explains how much carbon different jobs need.' },
       { type: 'h2', id: 'hcho-readings', text: 'What the HCHO reading on an air quality monitor means' },
       { type: 'p', text: 'HCHO is the chemical formula of formaldehyde, and many consumer air quality monitors show it as a separate number in mg/m³, µg/m³ or ppb. At room temperature, 1 ppb of formaldehyde is about 1.23 µg/m³, so 0.10 mg/m³ is about 81 ppb and 0.01 mg/m³ is about 8 ppb. The two most cited reference points differ by an order of magnitude because they protect against different effects over different averaging times.' },
       { type: 'table', caption: 'ppb converted at 25°C and 1 atm (molar mass 30.03 g/mol). RELs are health-protective screening levels, not enforceable limits for homes.', head: ['Reference', 'Value', 'Averaging time', 'Approximate ppb'], rows: [['WHO indoor air guideline', '0.1 mg/m³ (100 µg/m³)', '30 minutes', '81 ppb'], ['California OEHHA acute REL', '55 µg/m³', '1 hour', '45 ppb'], ['California OEHHA 8-hour REL', '9 µg/m³', '8 hours', '7 ppb'], ['California OEHHA chronic REL', '9 µg/m³', 'Long-term average', '7 ppb']] },

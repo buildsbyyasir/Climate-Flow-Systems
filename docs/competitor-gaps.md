@@ -851,3 +851,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Ohm’s law wheel: physics and electronics sites give the formulas without HVAC context; the new library page adds heat strip, 208 V, control circuit, wire and winding examples.
 - Unit heaters: maker catalogs and distributor pages cover products; the new page adds the DOE design standard, garage code heights, sizing math and a cost comparison.
 - Evaporative coolers: competitors show humidity limits as charts; the page now has a computed supply temperature table and chart.
+
+## Batch 52 (23 Dec 2026)
+- PurpleAir and haze: AirNow, EPA and PurpleAir explain the sensor correction; the AQI page now gives the published equation and when to trust the map.
+- Blowers: fan makers (Hartzell and others) explain the ASME fan/blower/compressor split; the fan comparison page now has it with computed pressures and the point that HVAC "blowers" are fans.
+- Dust bags: Rockler, Grizzly and woodworking forums compare 30 micron bags, felt bags and canisters; the dust collection page now has a sourced comparison.
+- Volume formulas and BTU per square foot: math and AC sizing sites rank with formula tables and per-square-foot charts; both calculators now include them.

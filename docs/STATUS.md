@@ -274,3 +274,13 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Images: 5 FLUX 3.1 images; the technician image was regenerated once (face visible), the heat strip image once (garbled meter dial text) and the unit heater image once (gas pipe not connected). 8 images, about $0.18.
 - Links: anchors for the 5 pages; "local exhaust ventilation" moved from the fume extractor page to the new industrial ventilation page; 23 related links added on older pages.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200 with no broken links; every primary and supporting keyword of the new pages and the new upgrade keywords appear on their pages.
+
+## 2026-12-23 — Batch 52 (keyword mapping: ten page upgrades)
+- VOCs: title, SEO title and first heading now say "volatile organic compounds"; new subsection on choosing an air purifier for VOCs (CADR covers particles only, sorbent amount, permanganate media for formaldehyde, link to activated carbon filters).
+- PM2.5: new PM1 vs PM2.5 vs PM10 comparison table (EPA definitions, 2024 NAAQS) and a measurement section comparing the 40 CFR 50 Appendix L gravimetric reference method, continuous monitors and low-cost optical sensors.
+- AQI: PurpleAir named, EPA US-wide correction equation (Barkjohn et al. 2021, extended 2022) with its error figures; FAQs on hazy days and PurpleAir map accuracy.
+- Fans: metal fans section with metal vs plastic table and OSHA guard rule (high velocity fans); blower vs fan section with ASME pressure-ratio classes and computed in. w.c. (axial vs centrifugal); industrial floor, wall and ceiling fan guidance and two FAQs (industrial fans).
+- Dust collection: dust bags, filter bags and canister filters section with published Rockler, Grizzly and Powermatic ratings and NIOSH wood dust REL.
+- R-134a: automotive refrigerants and what drives the cost to recharge car AC, with no invented prices.
+- Calculators: BTU per square foot table computed from the ENERGY STAR chart and a "how many BTUs do I need" FAQ pointing to Manual J; volume formulas (cube, box, cylinder, sphere, cone, prism) with worked examples and cubic feet to cubic meters on the cubic feet calculator.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
