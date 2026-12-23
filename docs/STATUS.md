@@ -308,3 +308,13 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Indoor air quality testing: seven-step routine for checking air quality at home (CO alarms, radon at 4 pCi/L, CO2, PM2.5, EPA humidity range, moisture, exhaust fans) and a no-monitor FAQ.
 - Space heaters: heater fans (fan-forced heaters) and why 1,500 W is about 5,100 Btu/h whatever the type; inline duct fans: heat register booster fans.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-23 — Batch 55 (keyword mapping: ten more page upgrades)
+- Personal fans: office fan wording; whole-house ventilation: "Does air con provide ventilation?" (recirculation vs outdoor air, ASHRAE 62.2).
+- Ozone generators: FAQ on ozone air purifiers with EPA position; AC and heater combo: FAQ on units that do AC heating and cooling (heat pump vs heat strip).
+- DOAS: D.O.A.S. spelling; whole-house air purifier: what an HVAC air purifier covers.
+- What is indoor air quality: IAQ definition and a table of the three families of indoor air contaminants.
+- Types of HVAC systems: "Types of air conditioners at a glance" table (nine types).
+- Fume extractor: metal fume fever (zinc oxide fume, timing from CDC-archived clinical literature, NIOSH and OSHA limits, prevention, no medical advice).
+- Offgassing: outgassing in engineering and space (NASA ASTM E595 screening, TML below 1.0%, CVCM below 0.10%).
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.

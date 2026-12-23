@@ -323,7 +323,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'What Is Indoor Air Quality? Pollutants, Causes and Fixes',
     title: 'What Is Indoor Air Quality? The Main Pollutants, What Affects Them, How to Assess Your Home and the Three Strategies That Improve It',
     description: 'Indoor air quality explained: main pollutants, why indoor air can be worse than outdoor, ventilation and humidity, simple home checks and three ways to improve it.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'Indoor air quality (IAQ) describes how clean and healthy the air inside buildings is, and how comfortable it feels. Because people spend most of their time indoors — at home, at work, at school — the air inside often matters more to their health than the air outside. Indoor air can contain particles from cooking and smoke, gases from combustion and household products, radon from the ground, moisture-driven mold, allergens from pets and dust mites, and high carbon dioxide from people in poorly ventilated rooms. This guide explains the main pollutants, what drives indoor levels, how to assess your home, and the three strategies — source control, ventilation and air cleaning — that improve it.',
     keyPoints: [
       'Indoor air quality covers pollutants, humidity, temperature and ventilation inside buildings.',
@@ -335,6 +335,8 @@ export const NEW10: Record<string, Article> = {
     blocks: [
       { type: 'h2', id: 'why', text: 'Why indoor air quality matters' },
       { type: 'p', text: 'Most people spend the large majority of their time indoors. Homes, offices and schools trap pollutants generated inside and those that enter from outdoors, and tighter, more energy-efficient construction reduces uncontrolled air leakage. Short-term effects of poor IAQ include headaches, fatigue, and irritation of the eyes, nose and throat. Longer-term exposure to some pollutants — radon, secondhand smoke, fine particles — is linked to serious diseases. Humidity and temperature also shape comfort, mold growth and allergen levels.' },
+      { type: 'p', text: 'IAQ is the usual abbreviation for indoor air quality, the term EPA uses for air quality within and around buildings as it relates to the health and comfort of occupants. Indoor air contaminants fall into three groups, and the airborne contaminants in each group need different controls.' },
+      { type: 'table', caption: 'The three families of indoor air contaminants.', head: ['Group', 'Examples', 'What controls them'], rows: [['Particles', 'PM2.5 from cooking and smoke, dust, pollen, pet dander, wildfire smoke', 'Source control, range hoods, filtration'], ['Gases and vapors', 'VOCs, formaldehyde, carbon monoxide, nitrogen dioxide, radon, ozone', 'Source control, ventilation, venting combustion appliances, radon mitigation'], ['Biological', 'Mold, bacteria, viruses, dust mites', 'Moisture and humidity control, cleaning, ventilation and filtration']] },
       { type: 'h2', id: 'pollutants', text: 'The main indoor pollutants' },
       { type: 'table', head: ['Pollutant', 'Main indoor sources', 'Primary control'], rows: [
         ['Fine particles (PM2.5)', 'Cooking, smoking, candles, wildfire smoke, wood stoves', 'Range hood, filtration, source control'],

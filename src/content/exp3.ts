@@ -294,7 +294,7 @@ export const EXP3: Record<string, Article> = {
     seoTitle: 'Ozone Machines: What They Are, Risks & What the EPA Says',
     title: 'Ozone Generators (Ozone Machines): How They Work, Risks and Safer Alternatives',
     description: 'What an ozone machine is, how ozone generators work, why the EPA and CARB advise against them in occupied rooms, health effects and safer options.',
-    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 11, comments: true,
+    badge: 'Educational Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 11, comments: true,
     intro: 'An ozone generator — often sold as an “ozone machine” — produces ozone gas on purpose, using high-voltage corona discharge or ultraviolet lamps. Some are marketed as air purifiers or odor eliminators for homes, cars and offices. The US EPA and the California Air Resources Board advise against using them in occupied spaces: ozone is a lung irritant, and at concentrations that do not harm people it does little to clean indoor air. This guide explains how ozone machines work, what ozone does to people and materials, when professionals use high-concentration “shock” treatments in empty buildings, and what works better for odors, smoke and mold.',
     blocks: [
       { type: 'callout', tone: 'safety', title: 'Do not run in occupied spaces', text: 'People and pets should not be present while an ozone generator runs. Ozone irritates airways and can worsen asthma; children, older adults, people who exercise or work outdoors and people with lung disease are most sensitive.' },
@@ -381,6 +381,7 @@ export const EXP3: Record<string, Article> = {
       { type: 'formula', lines: ['Indoor ozone build-up ≈ generation rate ÷ (ventilation rate + surface decay rate)', 'Closed room, high output, low ventilation → concentrations rise quickly'], where: 'This simple mass balance shows why a machine that seems harmless in a ventilated space can exceed limits in a small closed room.' },
     ],
     faqs: [
+      { q: 'Is an ozone air purifier safe to use in a home?', a: 'EPA advises against it. Devices sold as ozone air purifiers or ozone generators produce ozone on purpose, and EPA notes that at concentrations that do not exceed public health standards, ozone has little potential to remove indoor air contaminants. No federal agency has approved these devices for use in occupied spaces. For particles, use a HEPA purifier; for odors and gases, use ventilation, source removal and activated carbon.' },
       { q: 'What is an ozone machine used for?', a: 'Mostly odor treatment in unoccupied spaces such as fire-damaged rooms or vehicles. It is not an effective or safe household air purifier.' },
       { q: 'Do ionic air purifiers make ozone?', a: 'Some ionizers and electrostatic precipitators produce ozone as a byproduct. In California, look for CARB certification, which limits ozone emissions.' },
       { q: 'How long after using an ozone generator is it safe to go back in?', a: 'Follow the operator’s procedure and ventilate thoroughly until ozone is back to background; professionals verify with an ozone meter rather than a fixed waiting time.' },

@@ -318,7 +318,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'Whole-House Ventilation: Exhaust, Supply, Balanced and ERV',
     title: 'Whole-House Mechanical Ventilation: Why Tight Homes Need It, How Much Air, and Exhaust, Supply, Balanced and ERV/HRV Strategies Compared',
     description: 'Whole-house ventilation explained: why tight homes need it, ASHRAE 62.2 rates, exhaust, supply, balanced and ERV/HRV strategies, controls and climate fit.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Modern homes are built tightly to save energy, and tight homes need a planned supply of fresh air. Whole-house mechanical ventilation replaces stale indoor air — carrying moisture, odors, CO2 and chemicals from furnishings — with outdoor air at a controlled rate, rather than relying on random leaks. Codes now require it in many new homes. This guide explains why it is needed, how much ventilation ASHRAE 62.2 calls for, the four main strategies (exhaust-only, supply-only, balanced, and balanced with energy recovery), how each behaves in different climates, controls, and costs.',
     keyPoints: [
       'Tight homes need mechanical ventilation to control moisture, CO2, odors and indoor chemicals.',
@@ -337,6 +337,8 @@ export const NEW11: Record<string, Article> = {
         ['Odors', 'Cooking, pets, people', 'Dilutes and removes'],
         ['Radon (partly)', 'Soil gas', 'Some dilution; mitigation still needed if high'],
       ] },
+      { type: 'h3', text: 'Does air con provide ventilation?' },
+      { type: 'p', text: 'Usually not. Central air conditioners, heat pumps and ductless mini-splits recirculate and cool the air already in the house; they bring in no outdoor air unless the system has a separate outdoor air duct, an ERV or HRV, or a ventilating dehumidifier. Many window units have a vent lever that opens a small damper, but the exchange is small and uncontrolled. So air con ventilation in the sense of fresh air has to be planned separately, using one of the strategies below and the airflow rates ASHRAE Standard 62.2 sets for homes.' },
       { type: 'h2', id: 'how-much', text: 'How much ventilation' },
       { type: 'formula', lines: ['ASHRAE 62.2 whole-house rate: Q (cfm) = 0.03 × floor area (ft²) + 7.5 × (number of bedrooms + 1)'], where: 'Example: a 2,000 ft² home with three bedrooms needs 0.03 × 2,000 + 7.5 × 4 = 90 cfm of continuous ventilation. The standard allows intermittent operation at higher rates and, in some cases, credit for measured infiltration.' },
       { type: 'bars', caption: 'ASHRAE 62.2 rate for a 2,000 ft² home by number of bedrooms.', unit: 'cfm', items: [{ label: '1 bedroom', value: 75 }, { label: '2 bedrooms', value: 82.5 }, { label: '3 bedrooms', value: 90 }, { label: '4 bedrooms', value: 97.5 }, { label: '5 bedrooms', value: 105 }], note: 'Calculated with the formula above.' },
