@@ -453,7 +453,7 @@ export const ANCHORS: Record<string, string[]> = {
   '/resources/carbon-dioxide-properties': ['properties of carbon dioxide', 'dry ice', 'R-744'],
   '/indoor-air-quality/pollutants/radon-testing': ['radon test', 'radon tests', 'radon testing', 'test for radon', 'radon levels'],
   '/indoor-air-quality/pollutants/radon-mitigation-fan': ['radon fan', 'radon fans', 'radon mitigation', 'sub-slab depressurization', 'soil depressurization'],
-  '/indoor-air-quality/dust/cyclone-dust-collector': ['cyclone dust collector', 'cyclone dust collectors', 'cyclone separator', 'cyclone separators', 'cyclone collector', 'cyclone collectors', 'cyclone pre-separator', 'pulse-jet', 'baghouse'],
+  '/indoor-air-quality/dust/cyclone-dust-collector': ['cyclone dust collector', 'cyclone dust collectors', 'cyclone separator', 'cyclone separators', 'cyclone collector', 'cyclone collectors', 'cyclone pre-separator'],
   // Batch 48
   '/indoor-air-quality/personal-protection/papr': ['PAPR', 'PAPRs', 'powered air purifying respirator', 'powered air-purifying respirator', 'powered air purifying respirators', 'powered air-purifying respirators'],
   '/indoor-air-quality/personal-protection/respirator-types': ['air purifying respirator', 'air-purifying respirator', 'air-purifying respirators', 'N95 respirator', 'N95 respirators', 'respirator fit test', 'fit testing', 'respiratory protective equipment'],
@@ -476,4 +476,8 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/hvac-basics/energy-efficient-building-design': ['energy-efficient design', 'energy efficient design', 'passive solar', 'energy efficient buildings', 'energy-efficient buildings'],
   '/tools/cubic-feet-calculator': ['cubic feet calculator', 'calculate cubic feet', 'cubic footage'],
   '/tools/eer-calculator': ['EER calculator', 'kW per ton'],
+  // Batch 50
+  '/airflow-ducts/duct-design/hvac-ductwork': ['HVAC ductwork', 'HVAC duct system', 'HVAC ducts', 'ductwork basics', 'supply and return ducts', 'duct layouts'],
+  '/ventilation/fans/wall-mounted-fan': ['wall mounted fan', 'wall-mounted fan', 'wall mounted fans', 'wall-mounted fans', 'wall fan', 'wall fans'],
+  '/indoor-air-quality/dust/industrial-dust-collectors': ['industrial dust collector', 'industrial dust collectors', 'industrial dust collection', 'baghouse', 'baghouses', 'pulse-jet', 'cartridge collector', 'cartridge collectors', 'downdraft table', 'downdraft tables'],
 };

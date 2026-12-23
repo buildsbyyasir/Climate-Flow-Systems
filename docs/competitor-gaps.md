@@ -837,3 +837,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /heating-cooling/hvac-basics/energy-efficient-building-design | General green-building articles; added EIA data, DOE passive solar elements, 2021 IECC values, computed load example, verification steps | how to design energy efficient buildings, energy efficient homes |
 | /tools/cubic-feet-calculator | Plain calculators; added unit conversion, cylinder mode, gallons and litres, CFM per air change and a long-form guide with worked examples | how to calculate cubic feet and cubic yard/inch/foot variants |
 | /tools/eer-calculator | Definition pages; added EER/COP/kW-per-ton calculator, AHRI rating conditions, EER2 vs SEER2, DOE minimums, field EER method | eer calculator, energy efficiency ratio, seasonal energy efficiency ratio, eer rating |
+
+## Batch 50 (23 Dec 2026, one US search per cluster)
+- HVAC ductwork: Lowe's, JLC, Angi, Hunker, Housecall Pro and ServiceTitan rank with duct types, materials, parts, sizing methods and sealing; the site had these only on separate pages. New pillar links to all of them.
+- Wall-mounted fans: Sylvane, Lowe's, BestReviews and LearnMetrics cover mounting height, coverage, CFM, oscillation and motor type. New page adds published specs, computed efficiency and running cost, and the OSHA guard rule.
+- Replacing a bathroom fan: Home Depot, Lowe's, Panasonic, Taskrabbit and Family Handyman give tools, time, upgrade kits and electrician criteria; the bathroom page now covers all of these.
+- Industrial dust collectors: Wikipedia, GlobalSpec, Donaldson, Camfil and Kramer cover the five collector families; the woodshop page had none of them. New page uses EPA fact sheets for every efficiency figure.
