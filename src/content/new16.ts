@@ -359,7 +359,7 @@ export const NEW16: Record<string, Article> = {
     seoTitle: 'Indoor CO2 Levels: What PPM Is Normal, High or Unsafe?',
     title: 'Indoor CO2 Levels Explained: Typical PPM Indoors and Outdoors, What CO2 Says About Ventilation, the 1,000 ppm Myth and Exposure Limits',
     description: 'What indoor CO2 levels mean: outdoor ~420 ppm, typical indoor ranges, the 1,000 ppm myth, occupational limits, using CO2 to judge ventilation, and monitors.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'Carbon dioxide (CO2) monitors have become popular as a quick way to judge indoor air. Because people exhale CO2, its concentration rises in rooms with many occupants and little fresh air. That makes CO2 a useful indicator of ventilation — but it is often misunderstood. CO2 at typical indoor levels is not the same as carbon monoxide, and a single number such as 1,000 ppm is not a health limit from ASHRAE. This guide explains typical indoor and outdoor CO2 levels, what CO2 does and does not tell you, how to estimate ventilation from CO2, exposure limits, and how to choose and use a CO2 monitor.',
     keyPoints: [
       'Outdoor CO2 is about 420 ppm today; indoor levels are higher because people exhale CO2.',
@@ -455,7 +455,7 @@ export const NEW16: Record<string, Article> = {
       { q: 'Is CO2 the same as carbon monoxide?', a: 'No; carbon monoxide is poisonous and needs separate CO alarms.' },
     ],
     references: ['ASHRAE, IEQ myths: CO2', 'ASHRAE Technical FAQ 35, Allowable level of CO2', 'ASHRAE position document, Indoor Carbon Dioxide (2024)', 'Persily, Please Don’t Blame Standard 62.1 for 1000 ppm CO2, ASHRAE Journal (2021)', 'ASTM D6245, Indoor CO2 and ventilation', 'Minnesota Department of Health, Carbon dioxide'],
-    related: [{ href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/indoor-air-quality/pollutants/pm2-5', label: 'PM2.5 Explained' }],
+    related: [{ href: '/resources/carbon-dioxide-properties', label: 'Carbon Dioxide Properties' }, { href: '/indoor-air-quality/gas-safety/co2-sensors', label: 'CO2 Sensors' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/ventilation/fundamentals/whole-house-ventilation', label: 'Whole-House Ventilation' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/indoor-air-quality/pollutants/what-is-indoor-air-quality', label: 'What Is Indoor Air Quality?' }, { href: '/indoor-air-quality/pollutants/pm2-5', label: 'PM2.5 Explained' }],
   },
 
   '/heating-cooling/heat-pumps/dual-fuel-heat-pump': {

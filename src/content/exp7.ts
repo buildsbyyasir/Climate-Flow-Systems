@@ -499,6 +499,6 @@ export const EXP7: Record<string, Article> = {
       { q: 'Can plants lower CO2 indoors?', a: 'Not meaningfully. Houseplants absorb far too little to offset people breathing; ventilation is the solution.' },
     ],
     references: ['US EPA, National Ambient Air Quality Standards for carbon monoxide', 'OSHA permissible exposure limits; NIOSH Pocket Guide (carbon monoxide and carbon dioxide)', 'UL 2034, Standard for Single and Multiple Station Carbon Monoxide Alarms', 'Minnesota Department of Health, carbon dioxide in indoor air', 'ASHRAE Standard 62.2 and ASHRAE position document on indoor carbon dioxide', 'MedlinePlus, Carbon Dioxide (CO2) in Blood (US National Library of Medicine)'],
-    related: [{ href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }],
+    related: [{ href: '/resources/carbon-dioxide-properties', label: 'Carbon Dioxide Properties' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }],
   },
 };

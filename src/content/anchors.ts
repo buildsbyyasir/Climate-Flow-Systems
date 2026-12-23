@@ -443,4 +443,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/hvac-equipment/instruments/temperature-monitoring': ['temperature monitoring', 'data logger', 'data loggers', 'digital data logger', 'digital data loggers', 'temperature mapping', 'mean kinetic temperature'],
   '/indoor-air-quality/pollutants/pm10': ['PM10'],
   '/indoor-air-quality/pollutants/nitrogen-dioxide': ['nitrogen dioxide', 'NO2'],
+  // Batch 47
+  '/indoor-air-quality/outdoor-air/ground-level-ozone': ['ground-level ozone', 'ground level ozone', 'tropospheric ozone'],
+  '/indoor-air-quality/pollutants/offgassing': ['offgassing', 'off-gassing', 'off gassing', 'outgassing'],
+  '/indoor-air-quality/pollutants/musty-smell': ['musty smell', 'musty odor', 'musty odors', 'musty smells', 'mildew smell'],
+  '/indoor-air-quality/outdoor-air/reduce-air-pollution': ['reduce air pollution', 'reducing air pollution', 'environmental pollution'],
+  '/indoor-air-quality/gas-safety/carbon-monoxide-sources': ['sources of carbon monoxide', 'carbon monoxide sources', 'carbon monoxide poisoning', 'CO poisoning'],
+  '/indoor-air-quality/gas-safety/co2-sensors': ['CO2 sensor', 'CO2 sensors', 'NDIR sensor', 'NDIR sensors', 'automatic baseline calibration'],
+  '/resources/carbon-dioxide-properties': ['properties of carbon dioxide', 'dry ice', 'R-744'],
+  '/indoor-air-quality/pollutants/radon-testing': ['radon test', 'radon tests', 'radon testing', 'test for radon', 'radon levels'],
+  '/indoor-air-quality/pollutants/radon-mitigation-fan': ['radon fan', 'radon fans', 'radon mitigation', 'sub-slab depressurization', 'soil depressurization'],
+  '/indoor-air-quality/dust/cyclone-dust-collector': ['cyclone dust collector', 'cyclone dust collectors', 'cyclone separator', 'cyclone separators', 'cyclone collector', 'cyclone collectors', 'cyclone pre-separator', 'pulse-jet', 'baghouse'],
 };

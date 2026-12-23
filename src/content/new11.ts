@@ -418,7 +418,7 @@ export const NEW11: Record<string, Article> = {
     seoTitle: 'Inline Duct Fans and Register Booster Fans: Do They Work?',
     title: 'Inline Duct Fans and Register Booster Fans: When They Help Weak Airflow, When They Hurt, Sizing, Installation and Better Fixes',
     description: 'Inline duct and register booster fans: why rooms get weak airflow, when a booster helps or hurts, sizing by cfm and static pressure, and better long-term fixes.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'When one room is always too hot in summer or too cold in winter, a duct booster fan looks like an easy fix: put a fan in the duct or under the register and force more air into the room. Sometimes that helps. Often it only moves the problem — pulling air away from other rooms — or masks a leaky, crushed or undersized duct that should be fixed. This guide explains the types of inline and register booster fans, why rooms get poor airflow in the first place, when a booster is a reasonable solution, how to size and install one, and the alternatives that usually work better.',
     keyPoints: [
       'Booster fans add pressure in one branch; they cannot create more total airflow than the main blower and duct system deliver.',
@@ -523,6 +523,6 @@ export const NEW11: Record<string, Article> = {
       { q: 'What is better than a booster fan?', a: 'Fixing duct leaks and restrictions, rebalancing, adding returns, zoning or a mini-split for problem rooms.' },
     ],
     references: ['ACCA Manual D, Residential Duct Systems', 'ACCA Manual J, Residential Load Calculation', 'US DOE Energy Saver, minimizing energy losses in ducts', 'Building America Solution Center, duct design and sealing', 'Manufacturer inline fan performance curves'],
-    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }],
+    related: [{ href: '/indoor-air-quality/pollutants/radon-mitigation-fan', label: 'Radon Mitigation Fans' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'Static Pressure' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM?' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }],
   },
 };

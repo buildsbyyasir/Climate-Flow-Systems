@@ -477,7 +477,7 @@ export const NEW6: Record<string, Article> = {
     seoTitle: 'Indoor Air Quality Testing: What to Test, Monitors & Kits',
     title: 'Indoor Air Quality Testing: What to Measure, Which Monitors and Kits Work, How to Read the Results, and When to Hire a Pro',
     description: 'Home air quality testing guide: CO2, PM2.5, VOCs, formaldehyde, radon, CO, humidity and mold; monitor sensor types, test kits, benchmarks and when to hire a pro.',
-    badge: 'Equipment Review', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 13, comments: true,
     intro: 'Indoor air quality testing ranges from a $100 desktop monitor to a lab-analyzed radon test to a full assessment by an industrial hygienist. The useful question is not “is my air good?” but “which pollutant am I worried about, and what measurement will tell me something I can act on?” This guide explains what to measure, how consumer monitors and test kits work, which readings matter and what they mean, and when professional testing is worth it.',
     keyPoints: [
       'Start with the tests that matter most for health and are easy to do: radon, carbon monoxide alarms, and humidity.',
@@ -585,6 +585,6 @@ export const NEW6: Record<string, Article> = {
       { q: 'What is a good PM2.5 level indoors?', a: 'As low as practical; EPA’s 2024 annual outdoor standard is 9.0 µg/m³ and WHO’s guideline is 5 µg/m³.' },
     ],
     references: ['US EPA, A Citizen’s Guide to Radon', 'US EPA, Final rule strengthening the PM2.5 NAAQS (2024)', 'World Health Organization, Global Air Quality Guidelines (2021)', 'US EPA, A Brief Guide to Mold, Moisture and Your Home', 'ASHRAE position documents on indoor carbon dioxide'],
-    related: [{ href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
+    related: [{ href: '/indoor-air-quality/pollutants/radon-testing', label: 'Radon Testing' }, { href: '/indoor-air-quality/air-purifiers/air-purifier-buying-guide', label: 'Air Purifier Buying Guide' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/ventilation/erv-hrv/energy-recovery-ventilator', label: 'Energy Recovery Ventilators' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }],
   },
 };

@@ -19,6 +19,7 @@ import { RES17 } from './res17';
 import { RES18 } from './res18';
 import { RES19 } from './res19';
 import { RES20 } from './res20';
+import { RES21 } from './res21';
 
 /** Engineering Library pages written to the full article standard. They render at /resources/<slug> and replace any short RESOURCES entry with the same URL. */
-export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6, ...RES7, ...RES8, ...RES9, ...RES10, ...RES11, ...RES12, ...RES13, ...RES14, ...RES15, ...RES16, ...RES17, ...RES18, ...RES19, ...RES20 };
+export const RESOURCE_ARTICLES: Record<string, Article> = { ...RES1, ...RES2, ...RES3, ...RES4, ...RES5, ...RES6, ...RES7, ...RES8, ...RES9, ...RES10, ...RES11, ...RES12, ...RES13, ...RES14, ...RES15, ...RES16, ...RES17, ...RES18, ...RES19, ...RES20, ...RES21 };
