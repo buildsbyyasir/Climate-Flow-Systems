@@ -12,5 +12,5 @@ export function isSitePage(path: string) {
   return Boolean(subcategory(cat, sub)) && pagesIn(cat, sub).some((p) => p.published);
 }
 
-/** Public comments are open on every real page except search and contact, where a thread makes no sense. */
-export const commentsOpen = (path: string) => isSitePage(path) && path !== '/search' && path !== '/contact';
+/** Public comments are open on every real page, so a reader can comment after reading any of them. */
+export const commentsOpen = (path: string) => isSitePage(path);

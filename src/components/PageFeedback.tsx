@@ -36,7 +36,6 @@ function FeedbackBlock({ path }: { path: string }) {
   const [mode, setMode] = useState<'public' | 'private'>('public');
   const [formStatus, setFormStatus] = useState<Status>({ kind: 'idle' });
   const [replyTo, setReplyTo] = useState<C | null>(null);
-  const contact = path === '/contact';
 
   useEffect(() => {
     try { const v = localStorage.getItem(`cfs-vote:${path}`); if (v) setVote(v === 'yes'); } catch { /* storage blocked */ }
@@ -110,7 +109,7 @@ function FeedbackBlock({ path }: { path: string }) {
         )}
       </div>}
 
-      {!contact && (
+      {(
         <div className="fb-card fb-talk" id="comments">
           <h2>{open ? 'Comments & questions' : 'Send us a message'}</h2>
           {open && (top.length === 0
