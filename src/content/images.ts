@@ -1,11 +1,12 @@
 /**
  * Hero photos per page URL. Files live in public/img/pages/. Original images generated for this site with
- * FLUX 3.1 via Vercel AI Gateway (2026-12-21) from docs/image-plan.json; illustrative, never presented as field
- * or test photographs. Every entry must describe what the image actually shows.
+ * FLUX 3.1 via Vercel AI Gateway (2026-12-21) from docs/image-plan.json; they show typical equipment and are never presented as
+ * field or test photographs of a specific job. Every entry must describe what the image actually shows; the
+ * description doubles as the visible caption.
  */
 export type PageImage = { src: string; alt: string; caption: string; width: number; height: number };
 
-const img = (src: string, alt: string): PageImage => ({ src, alt, caption: 'Illustrative image.', width: 1536, height: 864 });
+const img = (src: string, alt: string): PageImage => ({ src, alt, caption: alt, width: 1536, height: 864 });
 
 export const PAGE_IMAGES: Record<string, PageImage> = {
   '/airflow-ducts/duct-design/cfm-per-ton': img('/img/pages/airflow-ducts--duct-design--cfm-per-ton.webp', 'Furnace with blower door removed showing a direct-drive blower wheel, with the evaporator coil and supply plenum above'),
@@ -193,7 +194,7 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/ventilation/fundamentals/blower-door-test': img('/img/pages/ventilation--fundamentals--blower-door-test.webp', 'Blower door test fan and red panel installed in a front doorway'),
   '/ventilation/fundamentals/balanced-ventilation': img('/img/pages/ventilation--fundamentals--balanced-ventilation.webp', 'Energy recovery ventilator in a basement with the door open showing the core and filters'),
   '/ventilation/erv-hrv/erv-installation': img('/img/pages/ventilation--erv-hrv--erv-installation.webp', 'Energy recovery ventilator hung on straps in a basement, with insulated outdoor ducts running to the exterior wall and a condensate drain below'),
-  '/climate-moisture/humidity/heat-transfer-basics': img('/img/pages/climate-moisture--humidity--heat-transfer-basics.webp', 'Conceptual thermal-camera-style illustration of a house wall in winter showing heat escaping around a window and through wall studs'),
+  '/climate-moisture/humidity/heat-transfer-basics': img('/img/pages/climate-moisture--humidity--heat-transfer-basics.webp', 'Thermal-camera-style view of a house wall in winter showing heat escaping around a window and through wall studs'),
   '/heating-cooling/hvac-basics/r-value-vs-u-value': img('/img/pages/heating-cooling--hvac-basics--r-value-vs-u-value.webp', 'Wood-framed wall section with fiberglass batt insulation between studs, OSB sheathing and a rigid foam board'),
   '/heating-cooling/hvac-basics/degree-days': img('/img/pages/heating-cooling--hvac-basics--degree-days.webp', 'Weather station instrument shelter in a snowy field on a cold morning with houses heating in the background'),
   '/resources/air-filter-sizes': img('/img/pages/resources--air-filter-sizes.webp', 'Pleated HVAC air filters of different depths, including a thick 4-inch media filter, beside a tape measure'),

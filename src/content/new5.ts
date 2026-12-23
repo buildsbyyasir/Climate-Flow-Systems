@@ -272,7 +272,7 @@ export const NEW5: Record<string, Article> = {
         ['EnergySage (2025 quotes)', 'Average $4,944 per ton; typical system about 3.7 tons; $19,556 average after incentives'],
       ] },
       { type: 'p', text: 'The spread reflects what is being bought. A 9,000–12,000 Btu/h single-zone unit for one room with a short line set is at the bottom. Whole-home ductless heat pumps sized to replace a furnace — often several outdoor units or a large multi-zone unit with four or five heads — sit at the top.' },
-      { type: 'bars', caption: 'Illustrative installed cost at EnergySage’s reported average of $4,944 per ton.', unit: '$', items: [{ label: '1 ton', value: 4944 }, { label: '2 tons', value: 9888 }, { label: '3 tons', value: 14832 }, { label: '3.7 tons', value: 18293 }], note: 'Calculated from the per-ton average; small single-zone jobs often cost more per ton, large jobs less.' },
+      { type: 'bars', caption: 'Example installed cost at EnergySage’s reported average of $4,944 per ton.', unit: '$', items: [{ label: '1 ton', value: 4944 }, { label: '2 tons', value: 9888 }, { label: '3 tons', value: 14832 }, { label: '3.7 tons', value: 18293 }], note: 'Calculated from the per-ton average; small single-zone jobs often cost more per ton, large jobs less.' },
       { type: 'h2', id: 'drivers', text: 'What drives the price' },
       { type: 'table', head: ['Factor', 'Effect'], rows: [
         ['Number of zones (indoor heads)', 'The biggest driver; each head adds equipment, line set, wiring and a wall penetration'],
@@ -340,7 +340,7 @@ export const NEW5: Record<string, Article> = {
       ] },
       { type: 'p', text: 'Ask the installer to leave commissioning readings and the model and serial numbers, and to register the warranty. Many manufacturers offer extended parts warranties when equipment is installed by a credentialed dealer and registered within a set period after installation.' },
       { type: 'h2', id: 'by-home', text: 'Example scenarios' },
-      { type: 'table', caption: 'Illustrative configurations; prices depend on equipment, region and installation conditions.', head: ['Scenario', 'Typical configuration', 'Where it falls in published ranges'], rows: [
+      { type: 'table', caption: 'Example configurations; prices depend on equipment, region and installation conditions.', head: ['Scenario', 'Typical configuration', 'Where it falls in published ranges'], rows: [
         ['Garage conversion or bonus room', 'One 9,000–12,000 Btu/h single-zone heat pump', 'Low end — often within single-zone ranges'],
         ['Primary bedroom and living room', 'Two single-zone units or a dual-zone system', 'Mid range'],
         ['Whole 1,500 ft² home without ducts', 'Three to five heads, or a mix of heads and a small concealed-duct unit', 'Upper range'],

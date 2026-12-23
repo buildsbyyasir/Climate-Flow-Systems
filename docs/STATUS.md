@@ -1,5 +1,16 @@
 # Work log
 
+## 2026-12-23 — A-to-Z audit, wording, policy pages, feedback on every page (branch fix/site-audit-feedback)
+
+- Checked on a local production build: 505 pages return 200 (plus the 404 page), one H1 each, unique titles and descriptions, 1,326 images and files all load, no duplicate ids. Header, mega menus, footer and every page type reviewed on the live site; all 448 page photos reviewed on contact sheets.
+- Wording: no page says "illustrative", "illustration" or "placeholder" any more. Hero photo captions now describe what the photo shows (was "Illustrative image."); worked-example captions say "Worked example"/"Example". The word "sample" remains only in its technical sense (air, gas or water samples).
+- Feedback on every page (`src/components/PageFeedback.tsx`, rendered once in the root layout): "Was this page helpful?" Yes/No with an optional note; public comments (moderated) on every real page except search and contact; a private-message option in the same form; a contact form on /contact. Old per-template Comments component removed.
+- APIs: `/api/feedback`, `/api/messages`, `/api/comments` (open on hubs, index and policy pages too), `/api/comments/moderate` now returns comments, messages, notes and vote totals. Shared spam checks in `src/lib/spam.ts` (honeypot, time on page, link limit, per-IP rate limit). Owner inbox at `/admin` (noindex, blocked in robots.txt) using `COMMENTS_ADMIN_TOKEN`.
+- Policy pages expanded: Contact (form, what to include, what we can help with), Terms, Disclaimer (health, calculators, costs, brands), Advertising Disclosure, Editorial Policy (writing process, computed vs published data, photos, AI tools), Privacy Policy (messages, feedback, retention).
+- Home: alt texts no longer start with "Illustrative photo"; "Operating Cost Study" tag renamed "Operating Cost Math". Footer link "Contact & Feedback".
+- Storage still needed: forms show on every page but save only once `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN`, `COMMENTS_ADMIN_TOKEN` and `COMMENTS_IP_SALT` are set in Vercel (Upstash Redis free plan via the Vercel Marketplace).
+- Checks: typecheck, lint, 75 tests, build pass; all form APIs tested against a local Redis-compatible store (post, reject, rate limit, approve, delete, inbox).
+
 ## 2026-12-22 — Tier 2 sections added to 12 existing pages
 
 - Sections added or renamed on 11 page files (heat vs temperature, space heater buying guide, heater for large rooms, ideal gas law, positive displacement pumps, wet-bulb temperature, heat exchanger types, humidifier buying guide, refrigeration cycle, ideal indoor humidity, superheat and subcooling). Power-outage keywords assigned to the portable gas heater page, which already answers them.

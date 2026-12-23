@@ -5,6 +5,7 @@ import './globals.css';
 import { Header } from '@/components/Header';
 import { Footer } from '@/components/Footer';
 import { BackToTop } from '@/components/BackToTop';
+import { PageFeedback } from '@/components/PageFeedback';
 import { JsonLd } from '@/components/JsonLd';
 import { INDEXABLE, SITE } from '@/lib/site';
 import { organizationLd, websiteLd } from '@/lib/seo';
@@ -32,7 +33,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={organizationLd()} />
         <JsonLd data={websiteLd()} />
         <Header />
-        <main id="main">{children}</main>
+        <main id="main">{children}<PageFeedback /></main>
         <Footer />
         <BackToTop />
         {ADSENSE && (

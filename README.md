@@ -33,10 +33,10 @@ See `.env.example`. None are required for the site to build; ads and comments sw
 | `NEXT_PUBLIC_SITE_URL` | Canonical URLs, sitemap (`https://climateflowsystems.com`) |
 | `NEXT_PUBLIC_ADSENSE_CLIENT` | AdSense script, ad units, `/ads.txt` |
 | `NEXT_PUBLIC_CONTACT_EMAIL` | Contact, About, Privacy pages |
-| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Comments storage (Upstash via Vercel Marketplace) |
-| `COMMENTS_ADMIN_TOKEN` (≥ 24 chars), `COMMENTS_IP_SALT` | Comment moderation API, rate limiting |
+| `UPSTASH_REDIS_REST_URL`, `UPSTASH_REDIS_REST_TOKEN` | Storage for comments, private messages and page feedback (Upstash via Vercel Marketplace) |
+| `COMMENTS_ADMIN_TOKEN` (≥ 24 chars), `COMMENTS_IP_SALT` | Owner inbox at `/admin` (comments, messages, feedback), rate limiting |
 
-Moderate comments: `GET /api/comments/moderate` and `POST {id, action: "approve"|"delete"}` with `Authorization: Bearer $COMMENTS_ADMIN_TOKEN`.
+Moderate: open `/admin` and enter `COMMENTS_ADMIN_TOKEN`, or use `GET /api/comments/moderate` and `POST {kind: "comment"|"message"|"note", id, action: "approve"|"delete"}` with `Authorization: Bearer $COMMENTS_ADMIN_TOKEN`.
 
 ## Ad placement rules (enforced in templates)
 Labeled units only; never inside calculators, tables, navigation or step lists; reserved height to avoid layout shift; nothing renders until `NEXT_PUBLIC_ADSENSE_CLIENT` is set. Before applying to AdSense, configure Google's certified consent message (Privacy & messaging) for EEA/UK/Swiss visitors — the privacy policy already describes it.

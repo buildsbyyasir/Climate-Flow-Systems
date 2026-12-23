@@ -472,7 +472,7 @@ export const NEW2: Record<string, Article> = {
         ['Cold winters', 'Cold-climate certified heat pump or dual fuel', 'Maintains capacity at 5°F and below; limits backup heat'],
       ] },
       { type: 'h2', id: 'payback', text: 'Example annual comparison' },
-      { type: 'table', caption: 'Illustrative home needing 50 million Btu of delivered heat per year, at the example prices above.', head: ['Heating option', 'Annual heating cost'], rows: [
+      { type: 'table', caption: 'Example home needing 50 million Btu of delivered heat per year, at the example prices above.', head: ['Heating option', 'Annual heating cost'], rows: [
         ['Heat pump, seasonal COP 2.8', '≈ $838'], ['95% gas furnace', '≈ $790'], ['80% gas furnace', '≈ $938'], ['95% propane furnace', '≈ $1,610'], ['Electric resistance', '≈ $2,345'],
       ] },
       { type: 'h2', id: 'hidden', text: 'Costs that surprise buyers' },

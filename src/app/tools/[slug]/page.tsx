@@ -5,7 +5,6 @@ import { PAGE_IMAGES } from '@/content/images';
 import { variant } from '@/lib/summary';
 import { AdSlot } from '@/components/AdSlot';
 import { Breadcrumbs } from '@/components/Breadcrumbs';
-import { Comments } from '@/components/Comments';
 import { JsonLd } from '@/components/JsonLd';
 import { ToolForm } from '@/components/ToolForm';
 import { TOOLS, toolBySlug } from '@/lib/calc/tools';
@@ -66,7 +65,6 @@ export default async function ToolPage({ params }: P) {
           {t.guide && <Blocks blocks={t.guide} path={path} />}
           {t.faqs?.length ? (<><h2 id="faq">FAQs</h2><FaqList faqs={t.faqs} /></>) : null}
           <RefList refs={t.references} />
-          <Comments path={path} />
         </article>
         <aside>
           {PAGE_IMAGES[`/tools/${t.slug}`] && (

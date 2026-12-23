@@ -2,7 +2,6 @@ import Link from 'next/link';
 import type { Article, Block } from '@/content/types';
 import { isPublished, pageByUrl, pagesIn, subcategory } from '@/lib/site';
 import { AdSlot } from './AdSlot';
-import { Comments } from './Comments';
 import { Diagram } from './Diagrams';
 import { PAGE_IMAGES } from '@/content/images';
 import { BASE, Linker } from '@/lib/autolink';
@@ -82,7 +81,6 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
         <RefList refs={a.references} />
         <AdSlot />
         <KeepReading path={path} exclude={a.related.map((r) => r.href)} />
-        {a.comments && <Comments path={path} />}
       </article>
       <aside>
         <RelatedBox links={a.related} />

@@ -11,7 +11,7 @@ const POLICY_LINKS = [
   { href: '/terms', label: 'Terms of use' }, { href: '/disclaimer', label: 'Disclaimer' }, { href: '/contact', label: 'Contact' },
 ];
 
-export function LegalView({ slug }: { slug: keyof typeof LEGAL }) {
+export function LegalView({ slug, children }: { slug: keyof typeof LEGAL; children?: React.ReactNode }) {
   const page = LEGAL[slug];
   return (
     <div className="container">
@@ -19,6 +19,8 @@ export function LegalView({ slug }: { slug: keyof typeof LEGAL }) {
       <div className="layout">
         <article className="primary prose">
           <h1>{page.title}</h1>
+          {page.intro && <p className="lede">{withMail(page.intro)}</p>}
+          {children}
           {page.sections.map((s) => (
             <section key={s.h}><h2>{s.h}</h2>{s.p.map((p) => <p key={p}>{withMail(p)}</p>)}</section>
           ))}

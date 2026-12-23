@@ -25,7 +25,7 @@ export function Footer() {
           <FooterCol title="About & Compliance" links={[
             { href: '/about', label: 'About Us' }, { href: '/editorial-policy', label: 'Editorial Policy & Methodology' },
             { href: '/advertising-disclosure', label: 'Advertising Disclosure' }, { href: '/privacy-policy', label: 'Privacy Policy' },
-            { href: '/terms', label: 'Terms of Use' }, { href: '/disclaimer', label: 'Disclaimer' }, { href: '/contact', label: 'Contact' },
+            { href: '/terms', label: 'Terms of Use' }, { href: '/disclaimer', label: 'Disclaimer' }, { href: '/contact', label: 'Contact & Feedback' },
           ]} />
         </div>
         <div className="legal">© {new Date().getFullYear()} ClimateFlowSystems.com. All rights reserved.</div>
