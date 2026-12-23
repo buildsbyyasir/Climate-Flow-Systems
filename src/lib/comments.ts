@@ -2,8 +2,9 @@
  * Comment storage on Upstash Redis via its REST API (no SDK dependency).
  * Keys: c:pending (list of ids) · c:item:<id> (JSON) · c:path:<path> (approved ids) · c:rl:<iphash> (rate limit).
  */
-const URL_ = process.env.UPSTASH_REDIS_REST_URL;
-const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN;
+// The Vercel Marketplace Upstash integration may name these KV_REST_API_URL / KV_REST_API_TOKEN; accept either.
+const URL_ = process.env.UPSTASH_REDIS_REST_URL ?? process.env.KV_REST_API_URL;
+const TOKEN = process.env.UPSTASH_REDIS_REST_TOKEN ?? process.env.KV_REST_API_TOKEN;
 export const commentsEnabled = () => Boolean(URL_ && TOKEN);
 
 export type StoredComment = { id: string; path: string; name: string; emailHash: string; body: string; createdAt: string; status: 'pending' | 'approved'; parentId?: string };
