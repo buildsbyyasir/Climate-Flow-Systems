@@ -210,7 +210,7 @@ export const EXP5: Record<string, Article> = {
       { q: 'What does 12k BTU mean?', a: '12,000 Btu/h of cooling, equal to one ton.' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, units and conversions; psychrometrics', 'US Energy Information Administration, energy units and heat content of fuels', 'ENERGY STAR, room air conditioner sizing guide', 'ACCA Manual J, Residential Load Calculation', '10 CFR Part 430, efficiency metric definitions for residential HVAC'],
-    related: [{ href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }],
+    related: [{ href: '/resources/ohms-law', label: 'Ohm’s law for HVAC' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }],
   },
 
   '/heating-cooling/air-conditioners/how-central-ac-works': {

@@ -457,7 +457,7 @@ export const ANCHORS: Record<string, string[]> = {
   // Batch 48
   '/indoor-air-quality/personal-protection/papr': ['PAPR', 'PAPRs', 'powered air purifying respirator', 'powered air-purifying respirator', 'powered air purifying respirators', 'powered air-purifying respirators'],
   '/indoor-air-quality/personal-protection/respirator-types': ['air purifying respirator', 'air-purifying respirator', 'air-purifying respirators', 'N95 respirator', 'N95 respirators', 'respirator fit test', 'fit testing', 'respiratory protective equipment'],
-  '/indoor-air-quality/personal-protection/fume-extractor': ['fume extractor', 'fume extractors', 'fume extraction', 'solder fume', 'welding fume', 'welding fumes', 'local exhaust ventilation'],
+  '/indoor-air-quality/personal-protection/fume-extractor': ['fume extractor', 'fume extractors', 'fume extraction', 'solder fume', 'welding fume', 'welding fumes'],
   '/indoor-air-quality/dust/what-is-dust-made-of': ['house dust', 'dust mites', 'dust mite'],
   '/indoor-air-quality/pollutants/air-quality-sensors': ['air quality sensor', 'air quality sensors', 'low-cost sensors', 'PurpleAir', 'air sensors'],
   '/heating-cooling/furnaces/electric-furnace': ['electric furnace', 'electric furnaces', 'heat kit', 'electric resistance heat', 'electric resistance heating'],
@@ -480,4 +480,10 @@ export const ANCHORS: Record<string, string[]> = {
   '/airflow-ducts/duct-design/hvac-ductwork': ['HVAC ductwork', 'HVAC duct system', 'HVAC ducts', 'ductwork basics', 'supply and return ducts', 'duct layouts'],
   '/ventilation/fans/wall-mounted-fan': ['wall mounted fan', 'wall-mounted fan', 'wall mounted fans', 'wall-mounted fans', 'wall fan', 'wall fans'],
   '/indoor-air-quality/dust/industrial-dust-collectors': ['industrial dust collector', 'industrial dust collectors', 'industrial dust collection', 'baghouse', 'baghouses', 'pulse-jet', 'cartridge collector', 'cartridge collectors', 'downdraft table', 'downdraft tables'],
+  // Batch 51
+  '/ventilation/fundamentals/industrial-ventilation': ['local exhaust ventilation', 'industrial ventilation', 'LEV system', 'capture velocity', 'dilution ventilation', 'industrial exhaust system'],
+  '/heating-cooling/hvac-basics/what-does-an-hvac-technician-do': ['HVAC technician', 'HVAC technicians', 'HVAC tech', 'HVACR technician', 'what an HVAC technician does'],
+  '/indoor-air-quality/personal-protection/occupational-exposure-limits': ['occupational exposure limit', 'occupational exposure limits', 'permissible exposure limit', 'permissible exposure limits', 'threshold limit value', 'recommended exposure limit'],
+  '/resources/ohms-law': ['Ohm’s law', 'Ohm’s law wheel', 'ohms law'],
+  '/heating-cooling/space-heaters/unit-heater': ['unit heater', 'unit heaters', 'gas unit heater', 'electric unit heater', 'hydronic unit heater'],
 };

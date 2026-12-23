@@ -67,6 +67,7 @@ import { NEW52 } from './new52';
 import { NEW53 } from './new53';
 import { NEW54 } from './new54';
 import { NEW55 } from './new55';
+import { NEW56 } from './new56';
 import { KEY_POINTS } from './keypoints';
 
 const D = '2026-12-20';
@@ -366,7 +367,7 @@ const CORE: Record<string, Article> = {
   },
 };
 
-const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4, ...EXP5, ...EXP6, ...EXP7, ...EXP8, ...EXP9, ...NEW1, ...NEW2, ...NEW3, ...NEW4, ...NEW5, ...NEW6, ...NEW7, ...NEW8, ...NEW9, ...NEW10, ...NEW11, ...NEW12, ...NEW13, ...NEW14, ...NEW15, ...NEW16, ...NEW17, ...NEW18, ...NEW19, ...NEW20, ...NEW21, ...NEW22, ...NEW23, ...NEW24, ...NEW25, ...NEW26, ...NEW27, ...NEW28, ...NEW29, ...NEW30, ...NEW31, ...NEW32, ...NEW33, ...NEW34, ...NEW35, ...NEW36, ...NEW37, ...NEW38, ...NEW39, ...NEW40, ...NEW41, ...NEW42, ...NEW43, ...NEW44, ...NEW45, ...NEW46, ...NEW47, ...NEW48, ...NEW49, ...NEW50, ...NEW51, ...NEW52, ...NEW53, ...NEW54, ...NEW55 };
+const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE1C, ...WAVE2A, ...EXP1, ...EXP2, ...EXP3, ...EXP4, ...EXP5, ...EXP6, ...EXP7, ...EXP8, ...EXP9, ...NEW1, ...NEW2, ...NEW3, ...NEW4, ...NEW5, ...NEW6, ...NEW7, ...NEW8, ...NEW9, ...NEW10, ...NEW11, ...NEW12, ...NEW13, ...NEW14, ...NEW15, ...NEW16, ...NEW17, ...NEW18, ...NEW19, ...NEW20, ...NEW21, ...NEW22, ...NEW23, ...NEW24, ...NEW25, ...NEW26, ...NEW27, ...NEW28, ...NEW29, ...NEW30, ...NEW31, ...NEW32, ...NEW33, ...NEW34, ...NEW35, ...NEW36, ...NEW37, ...NEW38, ...NEW39, ...NEW40, ...NEW41, ...NEW42, ...NEW43, ...NEW44, ...NEW45, ...NEW46, ...NEW47, ...NEW48, ...NEW49, ...NEW50, ...NEW51, ...NEW52, ...NEW53, ...NEW54, ...NEW55, ...NEW56 };
 
 /** All articles, with key takeaways attached where they are kept separately. */
 export const ARTICLES: Record<string, Article> = Object.fromEntries(

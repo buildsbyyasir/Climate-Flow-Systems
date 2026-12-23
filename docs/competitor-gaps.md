@@ -843,3 +843,11 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Wall-mounted fans: Sylvane, Lowe's, BestReviews and LearnMetrics cover mounting height, coverage, CFM, oscillation and motor type. New page adds published specs, computed efficiency and running cost, and the OSHA guard rule.
 - Replacing a bathroom fan: Home Depot, Lowe's, Panasonic, Taskrabbit and Family Handyman give tools, time, upgrade kits and electrician criteria; the bathroom page now covers all of these.
 - Industrial dust collectors: Wikipedia, GlobalSpec, Donaldson, Camfil and Kramer cover the five collector families; the woodshop page had none of them. New page uses EPA fact sheets for every efficiency figure.
+
+## Batch 51 (23 Dec 2026)
+- Industrial and local exhaust ventilation: the OSHA Technical Manual, NIOSH and university course notes rank with hood types, capture velocity and testing; the site had capture velocity only on the fume extractor page. New pillar adds the hood equations with a computed distance chart, entry loss, stacks, dilution math and the HSE test interval.
+- What HVAC technicians do: trade schools (UTI, Lincoln Tech and others) dominate with duties, training and pay. New page cites the BLS handbook with dated figures and the EPA 608 types instead of school marketing claims.
+- Occupational exposure limits: OSHA and NIOSH pages define PELs and RELs separately; the new page puts PEL, REL and TLV side by side with worked TWA and mixture math and HVAC-relevant substances.
+- Ohm’s law wheel: physics and electronics sites give the formulas without HVAC context; the new library page adds heat strip, 208 V, control circuit, wire and winding examples.
+- Unit heaters: maker catalogs and distributor pages cover products; the new page adds the DOE design standard, garage code heights, sizing math and a cost comparison.
+- Evaporative coolers: competitors show humidity limits as charts; the page now has a computed supply temperature table and chart.
