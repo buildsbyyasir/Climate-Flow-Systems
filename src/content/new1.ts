@@ -124,6 +124,8 @@ export const NEW1: Record<string, Article> = {
       ] },
     ],
     faqs: [
+      { q: 'How much is an aircon to buy and install?', a: 'For a central air conditioner, 2026 consumer price guides commonly report about $3,500 to $9,500 for a standard replacement with existing ducts, and $11,000 to $15,000 or more for premium variable-speed systems. Window and portable units cost far less but cool one room.' },
+      { q: 'What should I check before buying an AC unit?', a: 'Get a Manual J load calculation to confirm the size, compare SEER2 and EER2 ratings, make sure the outdoor unit is AHRI-matched with the indoor coil, ask which refrigerant it uses and what the warranty covers, and hire a licensed contractor who pulls the permit. Compare quotes line by line.' },
       { q: 'How much does it cost to replace a central AC unit?', a: '2026 price guides commonly report about $3,500–$9,500 for a standard replacement with existing ducts, and $11,000–$15,000 or more for premium variable-speed systems.' },
       { q: 'How much is a 3-ton AC unit installed?', a: 'Published 2026 ranges for a 3-ton replacement run from roughly $4,500–$6,800 (entry and standard) to $6,500–$9,500 for mid-tier 16–17 SEER2 systems.' },
       { q: 'Is there still a federal tax credit for a new AC?', a: 'No. The 25C credit does not apply to equipment placed in service after December 31, 2025. State and utility rebates may still be available.' },

@@ -284,3 +284,15 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - R-134a: automotive refrigerants and what drives the cost to recharge car AC, with no invented prices.
 - Calculators: BTU per square foot table computed from the ENERGY STAR chart and a "how many BTUs do I need" FAQ pointing to Manual J; volume formulas (cube, box, cylinder, sphere, cone, prism) with worked examples and cubic feet to cubic meters on the cubic feet calculator.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-23 — Batch 53 (keyword mapping: ten more page upgrades)
+- Do air purifiers work: new "air purifier benefits" section with EPA Guide to Air Cleaners evidence statements and an evidence-strength table.
+- Air handler: commercial AHU section renamed and expanded (AHU sections process diagram, AHU vs RTU, where AHUs sit, DOAS).
+- Carbon dioxide properties: at-a-glance table at the top (symbol and formula, meaning of the name, linear O=C=O structure, molar mass, CAS 124-38-9, other names).
+- Air purifier buying guide: air purification filter families paragraph and FAQs on high efficiency purifiers and water air purifiers.
+- Personal air purifier: small room air purifier section with EPA minimum CADR chart (about two-thirds of floor area).
+- Tank volume: gallon calculator section with exact conversions and computed examples.
+- Exhaust fans: ceiling exhaust fans, extractor fans (UK term) and portable exhaust fans with backdraft dampers.
+- Media filter cabinet: now targets whole house air filters in title and SEO title, with a whole-house filter types table before the installation steps.
+- AC replacement cost: FAQs on what an aircon costs and what to check before buying; cleanroom: FAQs on cleanliness classes and the clean rooms spelling.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.

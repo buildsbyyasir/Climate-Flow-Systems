@@ -35,6 +35,7 @@ export const NEW3: Record<string, Article> = {
       { type: 'callout', tone: 'key', title: 'Compare at the speed you will use', text: 'Rated CADR is measured at the highest fan speed. Ask for, or estimate, the airflow at the speed you can tolerate in that room. A larger purifier running at medium speed is usually quieter and more effective than a small one running flat out.' },
       { type: 'h2', id: 'filters', text: 'Filters: HEPA, “HEPA-type” and carbon' },
       { type: 'p', text: 'In the United States, a HEPA filter must capture at least 99.97 percent of 0.3-micrometer particles. European H13 and H14 grades under EN 1822 are similar or stricter. “HEPA-type”, “HEPA-like” and “99% HEPA” have no standard meaning; the CADR tells you how well the whole machine performs regardless of label. For odors, cooking smells and the smell of smoke, activated carbon is needed, and capacity scales with weight — several pounds of granular carbon for meaningful gas removal, versus a few grams in a thin carbon-dusted sheet.' },
+      { type: 'p', text: 'Air purification filters come in three families: mechanical particle filters (HEPA and lower-grade pleated media), sorbent filters (activated carbon, sometimes treated for formaldehyde), and pre-filters that catch hair and lint to protect the main filter. Compare replacement filter price and life as carefully as the purifier itself.' },
       { type: 'h2', id: 'technologies', text: 'Technologies to approach with caution' },
       { type: 'table', head: ['Technology', 'Concern'], rows: [
         ['Ionizers, “plasma”, bipolar ionization', 'Limited independent evidence; some produce ozone or byproducts'],
@@ -125,6 +126,8 @@ export const NEW3: Record<string, Article> = {
       ] },
     ],
     faqs: [
+      { q: 'What is a high efficiency air purifier?', a: 'There is no legal definition. Look for three things: a true HEPA filter (not “HEPA-type”), a smoke CADR large enough for the room, and, for energy use, ENERGY STAR certification, which rates efficiency as CADR per watt. A “high efficiency” label without a CADR tells you little.' },
+      { q: 'Do water air purifiers work?', a: 'A water air purifier, sometimes sold as an air revitalizer, passes air over or through water. They catch some large dust but rarely publish an AHAM CADR, so there is no independent way to compare their particle removal with a HEPA unit. They also add humidity and need frequent cleaning so the water does not grow mold and bacteria. For smoke, pollen and fine dust, a HEPA purifier with a published CADR is the evidence-based choice.' },
       { q: 'What should I look for when buying an air purifier?', a: 'Verified CADR suited to the room, true HEPA filtration, real carbon if odors matter, acceptable noise at useful speeds, low power use and affordable filters.' },
       { q: 'What is a good CADR?', a: 'Enough for about 5 air changes per hour: roughly 2/3 of the room’s floor area in square feet for 8-ft ceilings.' },
       { q: 'Are smart air purifiers worth it?', a: 'They are convenient, but sensors and auto modes are not always accurate; make sure you can set a minimum speed.' },
