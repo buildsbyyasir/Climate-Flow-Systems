@@ -181,7 +181,7 @@ export function ContactForm() {
           <option>Question about a guide</option><option>Correction or error report</option><option>Calculator problem</option><option>Suggest a topic</option><option>Advertising or partnership</option><option>Privacy request</option><option>Other</option>
         </select>
       </label>
-      <label className="field" htmlFor="cf-page">Page address <span className="help">optional</span><input id="cf-page" name="page" type="text" maxLength={200} placeholder="/indoor-air-quality/air-filters/merv-ratings" /></label>
+      <label className="field" htmlFor="cf-page">Page address <span className="help">optional</span><input id="cf-page" name="page" type="text" maxLength={200} placeholder="Paste the page link" /></label>
       <label className="field" htmlFor="cf-body">Message<textarea id="cf-body" name="body" rows={6} required minLength={10} maxLength={4000} /></label>
       <Honeypot />
       <div className="fb-actions">
