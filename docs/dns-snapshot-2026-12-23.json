@@ -1,0 +1,12 @@
+{
+  "domain": "climateflowsystems.com",
+  "taken": "2026-12-23, before the Vercel cutover (Hostinger had no saved DNS snapshots)",
+  "zone": [
+    {"name": "@", "type": "A", "ttl": 50, "records": ["2.57.91.91"]},
+    {"name": "www", "type": "CNAME", "ttl": 300, "records": ["climateflowsystems.com."]},
+    {"name": "@", "type": "MX", "ttl": 3600, "records": ["0 ."]},
+    {"name": "@", "type": "TXT", "ttl": 3600, "records": ["\"v=spf1 -all\""]},
+    {"name": "_dmarc", "type": "TXT", "ttl": 3600, "records": ["\"v=DMARC1; p=reject\""]}
+  ],
+  "rollback": "Set A @ back to 2.57.91.91 and CNAME www back to climateflowsystems.com. Only those two records change in the cutover."
+}
