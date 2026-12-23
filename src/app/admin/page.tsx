@@ -5,7 +5,7 @@ export const metadata: Metadata = { title: 'Inbox', robots: { index: false, foll
 
 export default function Page() {
   return (
-    <div className="container admin" style={{ padding: '32px 0 64px' }}>
+    <div className="container admin" style={{ paddingTop: 32, paddingBottom: 64 }}>
       <h1>Comments, messages and feedback</h1>
       <AdminInbox />
     </div>
