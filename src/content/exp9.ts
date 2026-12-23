@@ -70,7 +70,7 @@ export const EXP9: Record<string, Article> = {
       { type: 'h2', id: 'staging', text: 'Two-stage and variable-speed systems' },
       { type: 'p', text: 'Multi-stage and variable-speed systems change airflow along with compressor capacity. A two-stage unit might run at about 65–70 percent airflow on low stage; a variable-speed system can modulate continuously. Because airflow per ton of actual capacity stays roughly constant, these systems run long, quiet cycles that remove moisture well. Ducts should still be sized for full-capacity airflow, and installers set the blower’s high-stage airflow and any dehumidification reduction during commissioning.' },
       { type: 'h2', id: 'example', text: 'Worked example: humid-climate retune' },
-      { type: 'table', caption: 'Illustrative before-and-after of a 3-ton system in a humid climate. Numbers are typical of such adjustments, not a specific test.', head: ['Item', 'Before', 'After'], rows: [
+      { type: 'table', caption: 'Example before-and-after of a 3-ton system in a humid climate. Numbers are typical of such adjustments, not a specific test.', head: ['Item', 'Before', 'After'], rows: [
         ['Measured airflow', '1,380 CFM (460/ton)', '1,080 CFM (360/ton)'],
         ['Coil leaving-air temperature', '≈ 58°F', '≈ 54°F'],
         ['Indoor RH on humid days', '≈ 62%', '≈ 52%'],
@@ -261,7 +261,7 @@ export const EXP9: Record<string, Article> = {
         ['Above 0.8 in. w.c.', 'Seriously restricted; expect comfort, efficiency and equipment-life problems'],
       ] },
       { type: 'p', text: 'Industry sources report how common high static is. Contracting Business notes that the average US residential system rated at 0.50 in. w.c. actually measures about 0.82. measureQuick reports that more than 70 percent of tested systems exceed 0.5 in. w.c. National Comfort Institute instructors cited in ACHR News say problems such as reduced blower efficiency and shorter blower life become common at 0.8 in. w.c. or higher.' },
-      { type: 'bars', caption: 'Example static pressure budget for a 0.5 in. w.c. system compared with a restricted system.', unit: 'in. w.c.', items: [{ label: 'Target total', value: 0.5 }, { label: 'Measured: filter', value: 0.25 }, { label: 'Measured: coil', value: 0.3 }, { label: 'Measured: ducts', value: 0.27 }, { label: 'Measured total', value: 0.82 }], note: 'Illustrative breakdown of a restricted system; actual drops vary.' },
+      { type: 'bars', caption: 'Example static pressure budget for a 0.5 in. w.c. system compared with a restricted system.', unit: 'in. w.c.', items: [{ label: 'Target total', value: 0.5 }, { label: 'Measured: filter', value: 0.25 }, { label: 'Measured: coil', value: 0.3 }, { label: 'Measured: ducts', value: 0.27 }, { label: 'Measured total', value: 0.82 }], note: 'Example breakdown of a restricted system; actual drops vary.' },
       { type: 'ad' },
       { type: 'h2', id: 'measure', text: 'How to measure TESP' },
       { type: 'ol', items: [
@@ -325,7 +325,7 @@ export const EXP9: Record<string, Article> = {
         'Leaving test ports open afterward.',
       ] },
       { type: 'h2', id: 'example', text: 'Worked example' },
-      { type: 'table', caption: 'Illustrative readings from a 3-ton system rated for 0.5 in. w.c.', head: ['Reading', 'Value'], rows: [
+      { type: 'table', caption: 'Example readings from a 3-ton system rated for 0.5 in. w.c.', head: ['Reading', 'Value'], rows: [
         ['Return before filter', '−0.08 in. w.c.'], ['Return after filter (at blower)', '−0.36 in. w.c. → filter drop 0.28'], ['Supply before coil', '+0.52 in. w.c.'], ['Supply after coil', '+0.20 in. w.c. → coil drop 0.32'], ['TESP', '0.36 + 0.52 = 0.88 in. w.c.'],
       ] },
       { type: 'p', text: 'Here the filter uses 0.28 in. w.c., almost three times a typical budget, and the coil 0.32. Replacing the 1-inch high-MERV filter with a 4-inch media filter and cleaning the coil might bring TESP near 0.55; adding a second return would bring it within rating. measureQuick also applies a rule of thumb that external static should not exceed 140 percent of the equipment’s rated static pressure; 0.88 exceeds 0.70 (140 percent of 0.5) and needs correction.' },

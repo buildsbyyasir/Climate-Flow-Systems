@@ -6,7 +6,7 @@ const D = '2026-12-20';
  * Wave 2A — nine pages from the keyword inventory.
  * Facts that change or carry safety weight were checked on 2026-12-20 against the
  * primary sources listed in each page's references (NIOSH Pocket Guide, OSHA, ENERGY STAR,
- * US EPA, AHAM). Numbers marked "typical" are illustrative, not specifications.
+ * US EPA, AHAM). Numbers marked "typical" are examples, not specifications.
  */
 export const WAVE2A: Record<string, Article> = {
   '/heating-cooling/heat-pumps/air-source-heat-pump': {
@@ -38,7 +38,7 @@ export const WAVE2A: Record<string, Article> = {
         'Plot the heat pump’s maximum capacity from the manufacturer’s extended table.',
         'Where the two lines cross is the balance point. Backup must cover the gap at the design temperature.',
       ] },
-      { type: 'table', caption: 'Illustrative example only — a house with 36,000 Btu/h loss at 0°F and a cold-climate 3-ton unit. Use your own Manual J and the model’s published table.', head: ['Outdoor °F', 'House load (Btu/h)', 'Heat pump max capacity (Btu/h)', 'Backup needed'], rows: [
+      { type: 'table', caption: 'Worked example only — a house with 36,000 Btu/h loss at 0°F and a cold-climate 3-ton unit. Use your own Manual J and the model’s published table.', head: ['Outdoor °F', 'House load (Btu/h)', 'Heat pump max capacity (Btu/h)', 'Backup needed'], rows: [
         ['47', '9,400', '36,000', 'None'], ['17', '26,800', '33,000', 'None'], ['5', '33,800', '27,000', '~6,800 Btu/h (2 kW)'], ['0', '36,000', '24,000', '~12,000 Btu/h (3.5 kW)'],
       ] },
       { type: 'ad' },

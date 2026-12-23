@@ -15,12 +15,12 @@ export const metadata = pageMeta({ title: `${SITE.name}: HVAC, Airflow & Ventila
 /*
  * Layout follows the supplied homepage reference section by section.
  * Photos in /img/photos are original images generated for this site (FLUX 3.1 via Vercel AI Gateway)
- * and are labelled as illustrative; none is presented as a field or test photograph.
+ * and show typical equipment; none is presented as a field or test photograph.
  */
 const FEATURED = {
   url: '/airflow-ducts/duct-design/what-is-cfm',
   img: '/img/photos/hero-airflow-measurement.webp',
-  alt: 'Illustrative photo: a technician on a stepladder measures a ceiling supply register’s airflow with a capture hood and handheld meter',
+  alt: 'A technician on a stepladder measures a ceiling supply register’s airflow with a capture hood and handheld meter',
   summary: 'Learn what cubic feet per minute measures, how much airflow each room and each ton of cooling needs, and how technicians verify register CFM with a capture hood.',
 };
 const TRENDING = [
@@ -29,9 +29,9 @@ const TRENDING = [
   { url: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/thumb-erv-ducts.webp', alt: 'Energy recovery ventilator with insulated duct connections' },
 ];
 const COMPARE = [
-  { href: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/card-erv-basement.webp', alt: 'Illustrative photo: energy recovery ventilator suspended from basement joists with four insulated flexible ducts', title: 'ERV vs. HRV: Sensible vs. Latent Performance', tag: 'Climate-Zone Guide', text: 'Sensible vs. total heat recovery, ASHRAE 62.2 airflow, winter humidity, and frost control compared across US climates.' },
-  { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', img: '/img/photos/card-merv-filters.webp', alt: 'Illustrative photo: three pleated HVAC filters standing side by side', title: 'MERV 8 vs. 11 vs. 13: Filtration vs. Static Pressure', tag: 'Airflow & IAQ', text: 'Particle capture by size range, how filter depth changes pressure drop, and how to check whether your blower can handle MERV 13.' },
-  { href: '/heating-cooling/hvac-basics/efficiency-ratings', img: '/img/photos/card-heatpump-furnace.webp', alt: 'Illustrative photo: an outdoor heat pump unit beside a house, and a gas furnace with PVC vent pipes in a basement', title: 'Inverter Heat Pump vs. Gas Furnace Efficiency', tag: 'Operating Cost Study', text: 'Seasonal COP, SEER2, HSPF2 and AFUE explained, with cost-per-MMBtu math using your own utility rates.' },
+  { href: '/ventilation/erv-hrv/erv-vs-hrv', img: '/img/photos/card-erv-basement.webp', alt: 'Energy recovery ventilator suspended from basement joists with four insulated flexible ducts', title: 'ERV vs. HRV: Sensible vs. Latent Performance', tag: 'Climate-Zone Guide', text: 'Sensible vs. total heat recovery, ASHRAE 62.2 airflow, winter humidity, and frost control compared across US climates.' },
+  { href: '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13', img: '/img/photos/card-merv-filters.webp', alt: 'Three pleated HVAC filters standing side by side', title: 'MERV 8 vs. 11 vs. 13: Filtration vs. Static Pressure', tag: 'Airflow & IAQ', text: 'Particle capture by size range, how filter depth changes pressure drop, and how to check whether your blower can handle MERV 13.' },
+  { href: '/heating-cooling/hvac-basics/efficiency-ratings', img: '/img/photos/card-heatpump-furnace.webp', alt: 'An outdoor heat pump unit beside a house, and a gas furnace with PVC vent pipes in a basement', title: 'Inverter Heat Pump vs. Gas Furnace Efficiency', tag: 'Operating Cost Study', text: 'Seasonal COP, SEER2, HSPF2 and AFUE explained, with cost-per-MMBtu math using your own utility rates.' },
 ];
 const WALKTHROUGHS = [
   { href: '/tools/cfm-calculator', t: 'Room Airflow & CFM Sizing', lhs: 'CFM', num: 'Volume × ACH', den: '60', d: 'Step-by-step calculation of required room airflow from floor area, ceiling height and air changes per hour, or from the room’s sensible load.' },

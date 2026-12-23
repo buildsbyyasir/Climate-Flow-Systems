@@ -354,7 +354,7 @@ export const NEW3: Record<string, Article> = {
       { type: 'p', text: 'Some collectors exhaust outdoors, removing fine dust entirely but also removing conditioned air: a collector moving 800 CFM outdoors in winter pulls in the same volume of cold makeup air. Filtering and returning air indoors saves heating and cooling but depends on filter performance. Commercial shops may need to locate collectors outside under fire codes; home shops usually return filtered air.' },
       { type: 'formula', lines: ['Heat lost to exhausting outdoors (Btu/h) ≈ 1.08 × CFM × (indoor T − outdoor T)'], where: 'Example: 800 CFM exhausted with 68°F inside and 28°F outside loses about 1.08 × 800 × 40 ≈ 34,600 Btu/h while the collector runs.' },
       { type: 'h2', id: 'example', text: 'Worked example: a small shop' },
-      { type: 'table', caption: 'Illustrative design for a one-car-garage shop running one tool at a time.', head: ['Item', 'Choice', 'Reason'], rows: [
+      { type: 'table', caption: 'Example design for a one-car-garage shop running one tool at a time.', head: ['Item', 'Choice', 'Reason'], rows: [
         ['Largest airflow need', 'Planer, ≈ 600 CFM', 'Highest-volume tool'],
         ['Main duct', '6 in. smooth metal', '600 CFM in 6 in. is only ≈ 3,050 fpm, so size the collector for ≈ 785 CFM to keep ≈ 4,000 fpm'],
         ['Branches', '4–5 in. with blast gates', 'Match tool ports'],

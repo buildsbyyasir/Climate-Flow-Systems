@@ -70,7 +70,6 @@ export default async function ToolPage({ params }: P) {
           {PAGE_IMAGES[`/tools/${t.slug}`] && (
             <figure className="art-photo" style={{ margin: 0 }}>
               <img src={variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 800)} srcSet={`${variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 480)} 480w, ${variant(PAGE_IMAGES[`/tools/${t.slug}`].src, 800)} 800w`} sizes="(max-width: 820px) 100vw, 320px" width={PAGE_IMAGES[`/tools/${t.slug}`].width} height={PAGE_IMAGES[`/tools/${t.slug}`].height} alt={PAGE_IMAGES[`/tools/${t.slug}`].alt} loading="lazy" />
-              <figcaption>{PAGE_IMAGES[`/tools/${t.slug}`].caption}</figcaption>
             </figure>
           )}
           <RelatedBox links={t.related} />

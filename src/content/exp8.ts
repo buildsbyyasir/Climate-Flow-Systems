@@ -206,7 +206,7 @@ export const EXP8: Record<string, Article> = {
         'If the heat pump runs but the house cannot keep up, have refrigerant charge and airflow checked.',
       ] },
       { type: 'h2', id: 'example-day', text: 'An example winter day' },
-      { type: 'table', caption: 'Illustrative operation of a standard (non-cold-climate) heat pump with an aux lockout of 35°F.', head: ['Time', 'Outdoor temp', 'What runs'], rows: [
+      { type: 'table', caption: 'Example operation of a standard (non-cold-climate) heat pump with an aux lockout of 35°F.', head: ['Time', 'Outdoor temp', 'What runs'], rows: [
         ['3 a.m.', '18°F', 'Heat pump continuously, AUX staged in to hold setpoint'],
         ['6 a.m.', '20°F', 'Heat pump; brief AUX during a defrost cycle'],
         ['Noon', '38°F', 'Heat pump cycling; AUX locked out above 35°F'],
@@ -279,7 +279,7 @@ export const EXP8: Record<string, Article> = {
         ['Virus-carrying respiratory aerosols', 'Often under 1–5 µm', 'MERV 13'],
       ] },
       { type: 'h2', id: 'pressure', text: 'Pressure drop: the trade-off' },
-      { type: 'p', text: 'Denser media captures more particles but makes the blower work harder. Resistance is measured as pressure drop in inches of water column (in. w.c.). The data below, published by filter manufacturer Filterbuy from its own lab testing at 1,000 CFM, illustrates the pattern: each step up in MERV adds resistance, and deeper filters cut it sharply because they contain far more pleated media.' },
+      { type: 'p', text: 'Denser media captures more particles but makes the blower work harder. Resistance is measured as pressure drop in inches of water column (in. w.c.). The data below, published by filter manufacturer Filterbuy from its own lab testing at 1,000 CFM, shows the pattern: each step up in MERV adds resistance, and deeper filters cut it sharply because they contain far more pleated media.' },
       { type: 'table', caption: 'Initial pressure drop at 1,000 CFM (in. w.c.), as published by Filterbuy from its lab data. Other brands and designs differ; check the manufacturer’s data for your filter.', head: ['Filter size', 'MERV 8', 'MERV 11', 'MERV 13'], rows: [
         ['20 × 20 × 1', '0.12', '0.18', '0.25'], ['20 × 20 × 2', '0.08', '0.12', '0.17'], ['20 × 25 × 1', '0.10', '0.15', '0.22'], ['20 × 25 × 4', '0.05', '0.08', '0.11'],
       ] },

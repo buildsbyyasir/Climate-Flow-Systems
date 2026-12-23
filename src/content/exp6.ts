@@ -377,7 +377,7 @@ export const EXP6: Record<string, Article> = {
       { type: 'ad' },
       { type: 'h2', id: 'real-airflow', text: 'Why installed fans move less air than rated' },
       { type: 'p', text: 'Fan ratings are measured on a test stand at low static pressure. HVI certifies airflow at 0.1 in. w.c. and often at 0.25 in. w.c.; real duct systems with elbows, flexible duct and a wall or roof cap often impose more. As resistance rises, airflow falls along the fan curve. Field data collected by the National Comfort Institute found typical bathroom fans moving less than 13 CFM, about 20 percent of what they should. Some were not even connected to a duct.' },
-      { type: 'bars', caption: 'Illustrative airflow of a fan rated 80 CFM at 0.1 in. w.c. as duct resistance increases. Read the actual fan curve for your model.', unit: 'CFM', items: [{ label: '0.1 in. w.c.', value: 80 }, { label: '0.25 in. w.c.', value: 68 }, { label: '0.375 in. w.c.', value: 52 }, { label: '0.5 in. w.c.', value: 30 }], note: 'Illustrative shape of a typical bath-fan curve; values vary widely by model.' },
+      { type: 'bars', caption: 'Example airflow of a fan rated 80 CFM at 0.1 in. w.c. as duct resistance increases. Read the actual fan curve for your model.', unit: 'CFM', items: [{ label: '0.1 in. w.c.', value: 80 }, { label: '0.25 in. w.c.', value: 68 }, { label: '0.375 in. w.c.', value: 52 }, { label: '0.5 in. w.c.', value: 30 }], note: 'Example shape of a typical bath-fan curve; values vary widely by model.' },
       { type: 'h2', id: 'ducts', text: 'Duct size, length and material' },
       { type: 'ul', items: [
         'Match or exceed the fan’s outlet size; increasing from 4-inch to 6-inch duct greatly reduces resistance for fans above about 80 CFM.',
