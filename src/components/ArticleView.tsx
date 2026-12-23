@@ -45,7 +45,6 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
   return (
     <div className="layout">
       <article className="primary prose">
-        <span className="pill">{a.badge}</span>
         <h1>{a.title}</h1>
         {introParts(a.intro).map((t, i) => <p key={i} className="intro">{t}</p>)}
         <div className="meta">

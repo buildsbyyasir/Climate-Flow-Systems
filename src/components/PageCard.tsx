@@ -9,7 +9,6 @@ export function PageCard({ url, compact = false }: { url: string; compact?: bool
     <Link href={url} className={`card pcard${compact ? ' pcard-sm' : ''}`}>
       {s.img && <img src={variant(s.img.src, 480)} width={480} height={270} alt={s.img.alt} loading="lazy" decoding="async" />}
       <span className="pcard-body">
-        <span className="pcard-fmt">{s.format}</span>
         <span className="pcard-t">{s.title}</span>
         {!compact && <span className="pcard-d">{s.description}</span>}
         <span className="pcard-m">{s.readMin ? `${s.readMin} min read` : 'Interactive calculator'}</span>

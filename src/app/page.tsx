@@ -50,7 +50,6 @@ export default function Home() {
       <div className="home-top">
         <section className="container home-hero">
           <div className="feat">
-            <span className="pill caps">★ Featured Engineering Guide</span>
             <h1>{f.title}</h1>
             <p className="lede-lg">{f.description}</p>
             <p className="byline">By the ClimateFlowSystems Editorial Team · References: ASHRAE Handbook, ACCA Manual D · Updated {new Date(f.modified).toLocaleDateString('en-US', { month: 'long', year: 'numeric' })}</p>
@@ -101,7 +100,6 @@ export default function Home() {
               <img src={c.img} width={960} height={480} alt={c.alt} loading="lazy" />
               <div className="body">
                 <h3>{c.title}</h3>
-                <span className="pill">{c.tag}</span>
                 <p>{c.text}</p>
                 <Link className="more" href={c.href}>Read Comparison →</Link>
               </div>

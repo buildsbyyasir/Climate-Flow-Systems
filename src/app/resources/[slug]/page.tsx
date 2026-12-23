@@ -40,7 +40,6 @@ export default async function ResourcePage({ params }: P) {
       <JsonLd data={articleLd({ title: r.title, description: r.description, path, published: D, modified: D, image: PAGE_IMAGES[path]?.src })} />
       <Breadcrumbs crumbs={[{ name: 'Engineering Library', path: '/resources' }, { name: r.title.split(':')[0], path }]} />
       <article className="prose" style={{ maxWidth: 900, paddingBottom: 64 }}>
-        <span className="pill">Technical Resource</span>
         <h1>{r.title}</h1>
         <p className="intro">{r.intro}</p>
         <div className="table-wrap"><table>

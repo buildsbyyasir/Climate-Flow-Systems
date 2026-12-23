@@ -52,7 +52,6 @@ export default async function Search({ searchParams }: P) {
               <Link href={p.url} className="result">
                 {s?.img ? <img src={variant(s.img.src, 480)} width={160} height={90} alt="" loading="lazy" decoding="async" /> : <span className="result-ph" aria-hidden="true" />}
                 <span className="result-b">
-                  <span className="pcard-fmt">{p.format}</span>
                   <span className="result-t">{p.title}</span>
                   <span className="result-d">{s?.description}</span>
                 </span>
