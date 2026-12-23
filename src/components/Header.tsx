@@ -49,10 +49,7 @@ export function Header() {
         <div className="container">
           <Link href="/" className="brand">
             <LogoMark />
-            <span>
-              <span className="brand-name">{SITE.name}</span>
-              <span className="brand-tag">{SITE.tagline}</span>
-            </span>
+            <span className="brand-name">{SITE.name}</span>
           </Link>
           <form className="search" role="search" action="/search" method="get">
             <label htmlFor="q" className="sr-only">Search the site</label>
