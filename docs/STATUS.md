@@ -296,3 +296,15 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Media filter cabinet: now targets whole house air filters in title and SEO title, with a whole-house filter types table before the installation steps.
 - AC replacement cost: FAQs on what an aircon costs and what to check before buying; cleanroom: FAQs on cleanliness classes and the clean rooms spelling.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-23 — Batch 54 (keyword mapping: ten more page upgrades)
+- Vent covers: filters for air vents (why supply-vent filters restrict a branch; filter on the return instead) and furnace vent covers (register covers and maker-approved guards for high-efficiency vent terminations).
+- Smog: word origin from EPA’s London history (coined 1905, credited to Des Voeux, earlier printed uses), S.M.O.G spelling and the separate SMOG readability formula.
+- Residential heating and cooling: furnace air conditioner systems (A/C furnace unit pair, matched coil and blower, dual fuel).
+- Attic ventilation: attic fan replacement and attic fan motor guidance, with the case for removing and sealing instead.
+- AC brands: FAQs on the best brands and the best heating and air conditioning unit (no single best; sizing, matching, warranty, installer).
+- Laws of thermodynamics: FAQ on the "thermal dynamics" misspelling and the word origin.
+- Carbon monoxide sources: signs of CO in buildings and vehicles, CDC car, garage and generator advice, what to do (call 911), no medical advice.
+- Indoor air quality testing: seven-step routine for checking air quality at home (CO alarms, radon at 4 pCi/L, CO2, PM2.5, EPA humidity range, moisture, exhaust fans) and a no-monitor FAQ.
+- Space heaters: heater fans (fan-forced heaters) and why 1,500 W is about 5,100 Btu/h whatever the type; inline duct fans: heat register booster fans.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.

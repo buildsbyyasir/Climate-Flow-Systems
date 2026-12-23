@@ -47,6 +47,7 @@ export const RES7: Record<string, Article> = {
       { type: 'p', text: 'First-law efficiency compares useful output with energy input; a resistance heater scores 100%. Second-law (exergy) efficiency compares a device with the best possible device for the same job. Because a reversible heat pump could deliver several units of heat per unit of electricity, a resistance heater turning high-grade electricity into low-temperature room heat has a low second-law efficiency even though its first-law efficiency is 100%. That is the thermodynamic case for heat pumps and for matching energy quality to the task.' },
     ],
     faqs: [
+      { q: 'Is thermal dynamics the same as thermodynamics?', a: 'Yes. “Thermal dynamics” and “thermal dynamic” are common misspellings of thermodynamics, the branch of physics that deals with heat, work, energy and temperature. The word comes from the Greek for heat (thermē) and power (dynamis).' },
       { q: 'What is the first law of thermodynamics?', a: 'Energy is conserved: the change in a system’s internal energy equals heat added minus work done by the system (ΔU = Q − W).' },
       { q: 'What is the second law of thermodynamics?', a: 'Heat flows spontaneously only from hot to cold, the entropy of an isolated system never decreases, and no cycle can exceed the Carnot efficiency.' },
       { q: 'What is the zeroth law of thermodynamics?', a: 'If two objects are each in thermal equilibrium with a third, they are in equilibrium with each other, which defines temperature.' },

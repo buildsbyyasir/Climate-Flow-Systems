@@ -8,7 +8,7 @@ export const NEW2: Record<string, Article> = {
     seoTitle: 'Home Heating and Cooling Systems: Types, Costs, Choosing',
     title: 'Residential Heating and Cooling Systems: Every Common Type Compared, and How to Choose for Your Home',
     description: 'Home heating and cooling systems compared: furnaces, heat pumps, central AC, mini-splits, boilers and room units, how each works, US fuel shares, how to choose.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Most homes combine a heating system and a cooling system, sometimes in a single piece of equipment. The choices — furnace or heat pump, ducted or ductless, gas or electric — affect comfort, running costs, indoor air quality and how the house is renovated for decades. This guide explains each common residential system in plain engineering terms, shows how US homes actually heat and cool today, and gives a practical way to choose for a new home, a replacement or an addition.',
     keyPoints: [
       'Heating systems either burn fuel (furnaces, boilers), use electric resistance, or move heat (heat pumps); cooling systems almost all use the refrigeration cycle.',
@@ -43,6 +43,8 @@ export const NEW2: Record<string, Article> = {
         ['Packaged gas-electric or heat pump', 'Gas section or heat pump', 'Same cabinet', 'Homes without indoor equipment space; slab homes in the South'],
       ] },
       { type: 'ad' },
+      { type: 'h3', text: 'Furnace air conditioner systems: the A/C and furnace unit pair' },
+      { type: 'p', text: 'The most familiar ducted setup in US homes pairs a furnace with a central air conditioner. The furnace sits indoors and provides the blower and the heat; the air conditioner’s evaporator coil sits on top of or beside the furnace in the same airstream, and the outdoor condensing unit holds the compressor. People often call the whole thing an A/C furnace unit, but it is two pieces of equipment that share one blower, one filter and one duct system. Because the coil and outdoor unit are rated as a matched set (an AHRI-certified combination) and the furnace blower must deliver the airflow the coil needs, furnace air conditioner systems are usually sized together and often replaced together. A heat pump with an air handler, or a heat pump paired with a gas furnace as a dual-fuel system, uses the same ducts in the same way.' },
       { type: 'h2', id: 'ductless', text: 'Ductless and room-by-room systems' },
       { type: 'table', head: ['System', 'How it works', 'Pros', 'Cons'], rows: [
         ['Ductless mini-split heat pump', 'Outdoor unit feeds wall, ceiling or floor heads', 'Very efficient, zoned, no duct losses', 'Several indoor heads needed for whole homes; filters need frequent cleaning'],

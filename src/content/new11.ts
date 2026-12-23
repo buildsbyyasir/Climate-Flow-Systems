@@ -431,6 +431,7 @@ export const NEW11: Record<string, Article> = {
     ],
     blocks: [
       { type: 'h2', id: 'types', text: 'Types of booster fans: register vent booster fans and in line fans' },
+      { type: 'p', text: 'A heat register booster fan, also listed as an air register fan booster, is a small fan box that sits on top of a floor or wall register and pulls more air out of that duct branch. It can help a room at the end of a long run a little, but it cannot create airflow the main blower is not supplying, and it takes air from the other rooms on the same trunk.' },
       { type: 'table', head: ['Type', 'Where it goes', 'Notes'], rows: [
         ['Register booster fan', 'Sits on or replaces the floor or wall register', 'Easy to install; often noisy; limited effect'],
         ['Inline duct booster (round)', 'Installed in a round branch duct', 'More capable; needs access and wiring'],
