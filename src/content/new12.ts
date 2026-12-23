@@ -235,7 +235,7 @@ export const NEW12: Record<string, Article> = {
       { q: 'Should I clean my AC condenser?', a: 'Yes; gently rinse the coil with power off and keep debris away.' },
     ],
     references: ['ASHRAE Handbook — Refrigeration and HVAC Systems and Equipment', 'US DOE Energy Saver, central air conditioning maintenance', 'AHRI Standard 210/240', 'Manufacturer installation and service manuals'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
+    related: [{ href: '/hvac-equipment/refrigeration/commercial-ice-machine', label: 'Commercial Ice Machines' }, { href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
   },
 
   '/climate-moisture/humidity/home-climate-control': {

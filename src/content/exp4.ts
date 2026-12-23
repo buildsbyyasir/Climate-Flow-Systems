@@ -304,7 +304,7 @@ export const EXP4: Record<string, Article> = {
     seoTitle: 'Evaporator Coil (AC Coil): How It Works, Types & Problems',
     title: 'Evaporator Coils: How AC Coils Work, Types, Leaks, Freezing and Replacement',
     description: 'How an AC evaporator coil works: A-coil vs N-coil vs slab, cased vs uncased, formicary leaks, frozen and dirty coils, cleaning and replacement.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-22', readMin: 12, comments: true,
     intro: 'The evaporator coil is the indoor half of an air conditioner or heat pump. It sits on top of the furnace or inside the air handler, and as house air passes through its fins, cold refrigerant inside the tubes absorbs heat and the coil condenses moisture out of the air. A coil that is dirty, leaking, frozen or mismatched to the outdoor unit can cut cooling capacity and efficiency sharply. This guide explains how coils work, the main types, the most common failures and when cleaning, repair or replacement makes sense.',
     blocks: [
       { type: 'figure', diagram: 'refrigeration-cycle', caption: 'The evaporator is where refrigerant absorbs heat from indoor air. In a heat pump’s heating mode, the same coil acts as the condenser.' },
@@ -386,6 +386,6 @@ export const EXP4: Record<string, Article> = {
       { q: 'Does the coil have to match the outdoor unit?', a: 'Yes. Ratings and often warranties apply only to AHRI-listed combinations with compatible refrigerant.' },
     ],
     references: ['ASHRAE Handbook — HVAC Systems and Equipment, cooling coils', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'US EPA, Section 608 refrigerant management and Technology Transitions rule', 'Copper Development Association and industry research on formicary corrosion', 'Manufacturer installation and service manuals'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valve' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }],
+    related: [{ href: '/hvac-equipment/instruments/refrigerant-leak-detector', label: 'Refrigerant Leak Detectors' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valve' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }],
   },
 };

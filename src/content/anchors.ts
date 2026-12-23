@@ -421,4 +421,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/hvac-equipment/coils-refrigerant/r407c-refrigerant': ['R-407C', 'R407C'],
   '/hvac-equipment/coils-refrigerant/r32-vs-r454b': ['R-32 vs R-454B', 'R32 vs R454B', 'R-32 or R-454B'],
   '/hvac-equipment/coils-refrigerant/hfc-refrigerants': ['HFC refrigerant', 'HFC refrigerants', 'hydrofluorocarbon', 'hydrofluorocarbons', 'AIM Act', 'HFC phasedown'],
+  // Batch 45
+  '/hvac-equipment/coils-refrigerant/ozone-layer-depletion': ['ozone layer depletion', 'ozone depletion', 'ozone-depleting substances', 'ozone depletion potential', 'Montreal Protocol', 'CFC-12'],
+  '/hvac-equipment/instruments/refrigerant-leak-detector': ['refrigerant leak detector', 'refrigerant leak detectors', 'electronic leak detector', 'electronic leak detectors', 'AC leak detector', 'heated diode'],
+  '/hvac-equipment/refrigeration/commercial-refrigeration': ['commercial refrigeration', 'compressor rack', 'reach-in refrigerator', 'reach-in refrigerators', 'display cases'],
+  '/hvac-equipment/refrigeration/blast-chiller': ['blast chiller', 'blast chillers', 'blast chilling', 'cook-chill'],
+  '/hvac-equipment/refrigeration/commercial-ice-machine': ['ice machine', 'ice machines', 'ice maker', 'ice makers', 'commercial ice machine'],
+  '/hvac-equipment/refrigeration/cooling-tower': ['cooling tower', 'cooling towers', 'cycles of concentration'],
+  '/hvac-equipment/refrigeration/adiabatic-cooling': ['adiabatic cooling', 'adiabatic cooler', 'adiabatic coolers', 'evaporative pre-cooling'],
+  '/indoor-air-quality/air-filters/cleanroom': ['cleanroom', 'cleanrooms', 'laminar flow cabinet', 'clean bench', 'ISO 14644-1'],
+  '/heating-cooling/hvac-basics/data-center-cooling': ['data center', 'data centers', 'CRAC unit', 'CRAC units', 'CRAH', 'server room', 'PUE'],
+  '/hvac-equipment/controls/ddc-controls': ['DDC controls', 'DDC controller', 'DDC controllers', 'direct digital control', 'pneumatic thermostat', 'pneumatic thermostats', 'pneumatic controls'],
 };

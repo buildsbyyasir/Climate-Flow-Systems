@@ -767,3 +767,17 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 | /hvac-equipment/coils-refrigerant/r407c-refrigerant | Added computed bubble/dew chart, glide chart, superheat and subcooling method, computed R-22 comparison, retrofit and fractionation | 407c refrigerant, r407c freon, r407c |
 | /hvac-equipment/coils-refrigerant/r32-vs-r454b | Added computed pressures plus cooling and heating cycles, UL 60335-2-40 detection rules, brand table, 2025 price history | r32 vs r454b, r454b refrigerant price, r - 32 |
 | /hvac-equipment/coils-refrigerant/hfc-refrigerants | Added EPA GWP table, AIM Act schedule chart, sector limits after the 2026 rule, ER&R leak thresholds, reclaim and myths | hfc refrigerant, hfc's |
+
+## Batch 45 — December 2026 keyword plan, batch 5
+| Page | Gap filled versus typical ranking pages | Keywords targeted |
+|---|---|---|
+| /hvac-equipment/coils-refrigerant/ozone-layer-depletion | Science pages skip HVAC; added ODP table, R-12 history, phaseout timeline, 2025/2026 ozone hole data and recovery chart | ozone layer depletion, r-12 refrigerant, where is the ozone layer located |
+| /hvac-equipment/instruments/refrigerant-leak-detector | Product roundups only; added detector physics, sensitivity standards, EPA inspection rules and thresholds, leak-finding procedure | refrigerant leak detector, ac leak detector, freon leak detector, hvac leak detector |
+| /hvac-equipment/refrigeration/commercial-refrigeration | Service-company pages are thin; added system types, Food Code temperatures, CBECS energy data, defrost, refrigerant rules, maintenance | commercial refrigeration, commercial refrigeration repair, maintenance, installation |
+| /hvac-equipment/refrigeration/blast-chiller | Added FDA vs cook-chill limits chart, cycle types, heat-load sizing math, loading rules, comparison with other cooling methods | blast chiller, blast chiller commercial kitchen |
+| /hvac-equipment/refrigeration/commercial-ice-machine | Added AHRI rating conditions, DOE/ENERGY STAR rules, heat-of-freezing math, Food Code cleaning, installation and troubleshooting | ice machine commercial, commercial ice machine maker |
+| /hvac-equipment/refrigeration/cooling-tower | Added range/approach/ton definitions, computed evaporation and make-up by cycles, Legionella program steps, winter operation | what is a cooling tower, how does a cooling tower work, cooling tower diagram, hvac cooling tower |
+| /hvac-equipment/refrigeration/adiabatic-cooling | Vendor pages lack math; added psychrometric outlet temperatures, water use, warehouse airflow example, climate limits | mechanical vs adiabatic cooling, adiabatic cooling warehouse centers |
+| /indoor-air-quality/air-filters/cleanroom | Added ISO table and formula, ACH and pressure cascades with USP 797/800, certification tests, clean bench vs BSC | cleanroom, cleanroom ventilation, laminar flow cabinet |
+| /heating-cooling/hvac-basics/data-center-cooling | Added CRAC vs CRAH, ASHRAE ranges, rack airflow and PUE calculations, containment, liquid cooling, energy data | crac units, crah unit, data center air conditioning, rack airflow management |
+| /hvac-equipment/controls/ddc-controls | Added point types, PID, pneumatic pressures, upgrade paths with GSA cost data, Guideline 36 savings, architecture | ddc controls, ddc controller, pneumatic thermostats, ddc meaning |
