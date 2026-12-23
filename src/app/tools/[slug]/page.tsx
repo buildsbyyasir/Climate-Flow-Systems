@@ -8,7 +8,6 @@ import { Breadcrumbs } from '@/components/Breadcrumbs';
 import { JsonLd } from '@/components/JsonLd';
 import { ToolForm } from '@/components/ToolForm';
 import { TOOLS, toolBySlug } from '@/lib/calc/tools';
-import { category } from '@/lib/site';
 import { faqLd, pageMeta, toolLd } from '@/lib/seo';
 
 export const dynamicParams = false;
@@ -31,7 +30,6 @@ export default async function ToolPage({ params }: P) {
       <Breadcrumbs crumbs={[{ name: 'Tools', path: '/tools' }, { name: t.h1.split(':')[0], path }]} />
       <div className="layout">
         <article className="primary prose">
-          <span className="pill">Calculator · {category(t.category)?.name}</span>
           <h1>{t.h1}</h1>
           <p className="intro">{t.description}</p>
           {/* No ad units inside or adjacent to the calculator. */}

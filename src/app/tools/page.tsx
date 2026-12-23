@@ -32,7 +32,6 @@ export default function Tools() {
                 <Link key={t.slug} href={`/tools/${t.slug}`} className="card pcard">
                   {img && <img src={variant(img.src, 480)} width={480} height={270} alt={img.alt} loading="lazy" decoding="async" />}
                   <span className="pcard-body">
-                    <span className="pcard-fmt">Calculator</span>
                     <span className="pcard-t">{t.h1}</span>
                     <span className="pcard-d">{t.description}</span>
                     <span className="card-eq"><MathText t={t.formula[0]} /></span>
