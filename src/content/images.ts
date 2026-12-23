@@ -200,7 +200,7 @@ export const PAGE_IMAGES: Record<string, PageImage> = {
   '/resources/air-filter-sizes': img('/img/pages/resources--air-filter-sizes.webp', 'Pleated HVAC air filters of different depths, including a thick 4-inch media filter, beside a tape measure'),
   '/resources/ideal-gas-law': img('/img/pages/resources--ideal-gas-law.webp', 'High-altitude mountain town with a rooftop vent in the foreground, where thinner air lowers air density'),
   '/resources/refrigerant-pt-chart': img('/img/pages/resources--refrigerant-pt-chart.webp', 'Pipe clamp temperature probe on bare copper suction line next to a refrigerant hose at an outdoor unit\'s service valves'),
-  '/resources/properties-of-air': img('/img/pages/resources--properties-of-air.webp', 'Conceptual image of cool air visualized with fog flowing from a ceiling supply register into a living room'),
+  '/resources/properties-of-air': img('/img/pages/resources--properties-of-air.webp', 'Cool air visualized with fog flowing from a ceiling supply register into a living room'),
   '/resources/ashrae-62.2-ventilation-table': img('/img/pages/resources--ashrae-62.2-ventilation-table.webp', 'Bathroom ceiling exhaust fan grille with shower steam drifting toward it'),
   '/resources/vapor-pressure-of-water': img('/img/pages/resources--vapor-pressure-of-water.webp', 'Condensation forming on a glass of ice water next to a steaming cup of tea'),
   '/resources/refrigerant-types': img('/img/pages/resources--refrigerant-types.webp', 'Refrigerant recovery machine connected to a dual-valve recovery cylinder beside an outdoor AC unit'),

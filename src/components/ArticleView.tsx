@@ -55,7 +55,6 @@ export function ArticleView({ a, path }: { a: Article; path: string }) {
         {PAGE_IMAGES[path] && (
           <figure className="art-photo">
             <img src={PAGE_IMAGES[path].src} srcSet={`${variant(PAGE_IMAGES[path].src, 800)} 800w, ${PAGE_IMAGES[path].src} 1536w`} sizes="(max-width: 820px) 100vw, 780px" width={PAGE_IMAGES[path].width} height={PAGE_IMAGES[path].height} alt={PAGE_IMAGES[path].alt} fetchPriority="high" />
-            <figcaption>{PAGE_IMAGES[path].caption}</figcaption>
           </figure>
         )}
         {a.keyPoints && a.keyPoints.length > 0 && (
