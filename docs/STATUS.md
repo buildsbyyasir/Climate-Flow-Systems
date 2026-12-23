@@ -326,3 +326,11 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Air ionizers: "ionizators" FAQ; chiller: HVAC chiller wording; energy efficient ACs: FAQ on what counts as a high efficiency HVAC system (ENERGY STAR floor).
 - Warehouse cooling: section renamed for OSHA heat regulations, with the mid-2026 status (supplemental proposal expected; check OSHA for current status) and new references.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-23 — Batch 57 (keyword mapping: ten more page upgrades)
+- Duct size calculator: "HVAC duct calculator" wording; refrigerants: who may buy R-12 under EPA rules (Section 609 small containers, Section 608, illegal online small cans).
+- Oscillating fan with remote; ideal gas law and gaseous properties; air movers sold as floor fan ventilators; mold page: what indoor air quality testing for mold can and cannot show.
+- Industrial air purifier: industrial air filtration framing; PM10: "particulate matter 10".
+- Fan laws: new section on fan curves, fan characteristics by wheel type, a five-step fan selection procedure and variable speed fans.
+- HFC refrigerants: global warming potential of refrigerants and the direct vs indirect refrigerant environmental impact.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
