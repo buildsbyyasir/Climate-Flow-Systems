@@ -440,7 +440,7 @@ export const NEW14: Record<string, Article> = {
     seoTitle: 'Ductwork Replacement Cost (2026): Per Foot, Per Run, Whole House',
     title: 'Ductwork Replacement Cost in 2026: Published Per-Foot Ranges, Costs by Material, Whole-House Estimates, and When to Replace vs Seal',
     description: 'What ductwork replacement costs in 2026: published per-foot and per-run prices, material costs, whole-house ranges, insulation and permits, and replace vs seal.',
-    badge: 'Cost Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Cost Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'Ductwork replacement is priced very differently by different contractors and cost guides — per linear foot, per run, or as a whole-house project — and published ranges vary widely. That makes quotes hard to compare. This guide gathers current published figures from major cost guides, explains why they differ, breaks costs down by material and scope, shows how to estimate a whole-house job, and helps you decide when replacing ducts makes sense versus repairing, sealing or redesigning only the problem runs.',
     keyPoints: [
       'This Old House puts replacement at about $16–$19 per linear foot, around $3,100–$3,700 for 200 feet.',
@@ -558,6 +558,6 @@ export const NEW14: Record<string, Article> = {
       { q: 'Do I need a permit to replace ducts?', a: 'Often yes; check with your local building department.' },
     ],
     references: ['This Old House, Air duct replacement cost (2026)', 'Angi, Air duct replacement cost', 'HomeAdvisor, Ductwork installation cost', 'HomeGuide, Cost to replace ductwork', 'Fixr, Ductwork cost', 'ENERGY STAR, Duct sealing'],
-    related: [{ href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/airflow-ducts/duct-care/mold-in-air-ducts', label: 'Mold in Air Ducts' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
+    related: [{ href: '/airflow-ducts/duct-care/duct-repair', label: 'HVAC Duct Repair' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/airflow-ducts/duct-care/mold-in-air-ducts', label: 'Mold in Air Ducts' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }],
   },
 };

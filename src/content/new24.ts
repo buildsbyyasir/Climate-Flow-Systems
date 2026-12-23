@@ -146,7 +146,7 @@ export const NEW24: Record<string, Article> = {
     seoTitle: 'Thermostat Wiring Explained: R, C, W, Y, G and O/B Terminals',
     title: 'Thermostat Wiring Explained: What R, C, W, Y, G, O/B and AUX Do, Wire Colors, Common Configurations and Safe Replacement Steps',
     description: 'Thermostat terminals explained: R, Rc, Rh, C, W, Y, G, O/B, W2, Y2 and AUX, common wire colors, furnace, AC and heat pump setups, C-wire options and mistakes.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Behind every wall thermostat is a small bundle of low-voltage wires that tell the furnace, air conditioner or heat pump what to do. Each terminal letter has a job: R brings 24-volt power, W calls for heat, Y calls for cooling, G runs the fan, C completes the circuit, and O/B switches a heat pump’s reversing valve. Colors usually follow a convention, but not always. This guide explains each terminal, shows common configurations for furnaces with AC, heat pumps and multi-stage systems, covers the C-wire question for smart thermostats, and lists the mistakes that cause most problems after a thermostat swap.',
     keyPoints: ['R (or Rc/Rh) is 24 VAC from the equipment transformer; the thermostat switches it to other terminals to make calls.', 'W calls for heat, Y for the compressor, G for the blower; C is the common return many smart thermostats need.', 'Heat pumps use O/B to control the reversing valve; auxiliary heat uses W1/AUX, not W in heat-pump mode.', 'Wire colors are conventions, not rules; always identify wires by the terminal they connect to at the equipment.', 'Terminals labeled 1, 2, 3 or A, B, C usually mean a communicating system that needs a compatible thermostat.'],
     blocks: [
@@ -204,7 +204,7 @@ export const NEW24: Record<string, Article> = {
       { q: 'Can I wire a thermostat myself?', a: 'Many homeowners can for simple low-voltage systems with power off; communicating or unclear systems need a professional.' },
     ],
     references: ['Honeywell Home, How do I wire my thermostat?', 'Google Nest Help, Identify a thermostat wire', 'AC Direct, Thermostat Wiring Chart', 'Filterbuy, Thermostat Wiring Colors Explained', 'RSI, Introduction to Thermostat Wiring', 'National Electrical Code, Class 2 circuits'],
-    related: [{ href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }, { href: '/hvac-troubleshooting/ac-problems/ac-short-cycling', label: 'AC Short Cycling' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-equipment/controls/humidity-temperature-sensors', label: 'Humidity and Temperature Sensors' }],
+    related: [{ href: '/heating-cooling/air-conditioners/two-stage-ac', label: '2 Stage Air Conditioners' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }, { href: '/hvac-troubleshooting/ac-problems/ac-short-cycling', label: 'AC Short Cycling' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-equipment/controls/humidity-temperature-sensors', label: 'Humidity and Temperature Sensors' }],
   },
   '/hvac-equipment/controls/ac-capacitor-failure': {
     seoTitle: 'AC Capacitor Failure: Symptoms, Testing and Replacement',

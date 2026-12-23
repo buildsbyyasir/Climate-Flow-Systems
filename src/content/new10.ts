@@ -429,7 +429,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'Duct Insulation: R-Values, Code Rules, Faced vs Unfaced',
     title: 'HVAC Duct Insulation: Required R-Values, Faced vs Unfaced Wrap, Condensation Control, Buried Ducts and How to Insulate Properly',
     description: 'Duct insulation explained: IECC R-8 and R-6 rules, heat gain math, faced vs unfaced wrap, sweating ducts, buried attic ducts, sealing first and install tips.',
-    badge: 'Installation Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Installation Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'Ducts that run through attics, crawl spaces and garages lose heat in winter and gain heat in summer before the air reaches your rooms. In a summer attic that can exceed 130°F, an uninsulated or poorly insulated supply duct carrying 55°F air can warm that air substantially and sweat water onto ceilings. Insulating ducts — after sealing them — is one of the most cost-effective HVAC improvements. This guide explains the code requirements, how much heat insulation saves, why the vapor retarder facing matters on cooling ducts, how buried ducts work, and how to install duct wrap correctly.',
     keyPoints: [
       'The 2024 IECC requires R-8 on supply and return ducts 3 inches or larger outside conditioned space (R-6 if smaller); 2015–2021 editions allowed R-6 outside attics.',
@@ -514,6 +514,6 @@ export const NEW10: Record<string, Article> = {
       { q: 'What are buried ducts?', a: 'Ducts laid on attic joists and covered with attic insulation; code may credit them with a high effective R-value.' },
     ],
     references: ['International Energy Conservation Code, Section R403.3 (Ducts)', 'Building America Solution Center, sealed and insulated metal ducts; buried ducts', 'Fine Homebuilding, Insulating Ductwork (2026)', 'ASHRAE Handbook — Fundamentals, heat transfer', 'NAIMA duct insulation installation guidance'],
-    related: [{ href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/r-value-calculator', label: 'R-Value Calculator' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/climate-moisture/crawl-basement/crawl-space-encapsulation', label: 'Crawl Space Encapsulation' }],
+    related: [{ href: '/airflow-ducts/duct-design/insulated-flex-duct', label: 'Insulated Flex Duct' }, { href: '/airflow-ducts/duct-care/duct-repair', label: 'HVAC Duct Repair' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/ventilation/attic-whole-house/attic-ventilation', label: 'Attic Ventilation' }, { href: '/tools/r-value-calculator', label: 'R-Value Calculator' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/climate-moisture/crawl-basement/crawl-space-encapsulation', label: 'Crawl Space Encapsulation' }],
   },
 };

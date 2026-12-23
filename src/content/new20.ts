@@ -142,7 +142,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'Furnace Maintenance Checklist: DIY Tasks and Annual Tune-Up',
     title: 'Furnace Maintenance Checklist: Homeowner Tasks, What a Professional Tune-Up Includes, Safety Checks, Filters, Condensate and Venting',
     description: 'Furnace maintenance checklist: monthly homeowner tasks, what an annual professional tune-up should include, safety and CO checks, filters, drains and vents.',
-    badge: 'Maintenance Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Maintenance Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A furnace that is maintained runs more safely, more reliably and often more efficiently. Maintenance has two halves: simple tasks a homeowner can do — mainly filter changes and keeping vents and drains clear — and an annual professional inspection that checks combustion, safety controls, airflow and venting. This guide gives a clear checklist for both, explains why each item matters, highlights carbon monoxide safety, and covers the specific needs of high-efficiency condensing furnaces.',
     keyPoints: [
       'ENERGY STAR advises changing a dirty filter, or at least every three months, and having a contractor do annual pre-season check-ups.',
@@ -262,7 +262,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'Are furnace tune-ups worth it?', a: 'Energy savings may be small on newer furnaces, but safety and reliability checks are valuable.' },
     ],
     references: ['ENERGY STAR, Maintenance Checklist', 'ENERGY STAR, Guide to Energy-Efficient Heating and Cooling', 'Natural Resources Canada, Maintaining your home heating and cooling system', 'Green Building Advisor, Time to tune up your heating system', 'Manufacturer furnace maintenance guides'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }],
+    related: [{ href: '/hvac-troubleshooting/maintenance/hvac-maintenance-plan', label: 'HVAC Maintenance Plans' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-error-codes': {

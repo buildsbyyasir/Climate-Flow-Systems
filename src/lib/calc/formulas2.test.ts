@@ -29,3 +29,8 @@ test('grille: 400 CFM at 400 fpm → 144 in² free; 70% ratio → 205.7 in² gro
 test('target superheat: WB 63, OD 85 → 12 °F', () => assert.equal(f.targetSuperheat(63, 85), 12));
 test('superheat and subcooling arithmetic', () => { assert.equal(f.superheat(55, 45), 10); assert.equal(f.subcooling(110, 100), 10); });
 test('attic NFA: 1,500 ft² at 1/150 = 1,440 in², split 720/720', () => { const a = f.atticNfa(1500, 150)!; near(a.totalIn2, 1440, 1e-9); near(a.intakeIn2, 720, 1e-9); });
+test('cubic feet: 10 × 10 × 8 ft box = 800 ft³ = 29.63 yd³', () => { const c = f.cubicFeet('box', 'ft', 10, 10, 8, 0)!; near(c.ft3, 800, 1e-9); near(c.yd3, 29.63, 0.01); near(c.in3, 1382400, 1e-6); near(c.gal, 5984.4, 0.1); });
+test('cubic feet: 12 in diameter × 36 in cylinder = 2.356 ft³', () => near(f.cubicFeet('cylinder', 'in', 0, 0, 36, 12)!.ft3, 2.356, 0.001));
+test('cubic feet: 1 m cube = 35.31 ft³; quantity multiplies', () => { near(f.cubicFeet('box', 'm', 1, 1, 1, 0)!.ft3, 35.3147, 0.0001); near(f.cubicFeet('box', 'ft', 1, 1, 2, 0, 3)!.ft3, 6, 1e-9); });
+test('cubic feet rejects bad input', () => { assert.equal(f.cubicFeet('box', 'ft', 0, 1, 1, 0), null); assert.equal(f.cubicFeet('box', 'furlong', 1, 1, 1, 0), null); });
+test('EER: 36,000 Btu/h at 3,000 W = 12.0, COP 3.52, 1.0 kW/ton', () => { const e = f.eerFrom(36000, 3000)!; near(e.eer, 12, 1e-9); near(e.cop, 3.517, 0.001); near(e.kwPerTon, 1, 1e-9); });

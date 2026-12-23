@@ -407,7 +407,7 @@ export const NEW2: Record<string, Article> = {
     seoTitle: 'Heat Pump Cost in 2026: Installation Prices by System Type',
     title: 'Heat Pump Cost in 2026: Installation Prices for Ducted, Ductless, Dual-Fuel and Geothermal Systems',
     description: 'What a heat pump costs to install in 2026: prices by type, cold-climate premiums, what drives quotes, rebates after 25C ended, running costs and a quote checklist.',
-    badge: 'Cost Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Cost Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Heat pump prices span a wider range than almost any other home system — from about $5,000 for a basic replacement to $25,000 or more for a whole-home cold-climate installation, and far more for geothermal. The spread reflects real differences: ducted or ductless, standard or cold-climate equipment, how many zones, electrical upgrades, and whether the heat pump replaces a furnace and air conditioner or only one of them. This guide brings together 2026 price data, explains each cost driver, and shows how to estimate running costs before you decide.',
     keyPoints: [
       'EnergySage’s 2026 quotes average about $15,400 before incentives; an NREL/LBNL study put ducted systems at about $9,000 (basic) to $24,000 (cold-climate).',
@@ -528,6 +528,6 @@ export const NEW2: Record<string, Article> = {
       { q: 'How long does a heat pump last?', a: 'Commonly 12–20 years with maintenance.' },
     ],
     references: ['EnergySage, How much does a heat pump cost in 2026?', 'Stacker / EnergySage state data; NREL and LBNL 2024 heat pump cost study as reported', 'Bryant, Heat Pump Cost (2026)', 'Fixr, How Much Does a Heat Pump Cost? (2026)', 'Massachusetts Energy Efficiency Advisory Council, Mass Save installation cost analysis (2026), as reported', 'IRS, FAQs on section 25C under Public Law 119-21'],
-    related: [{ href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/heating-cooling/sizing-costs/furnace-replacement-cost', label: 'Furnace Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }],
+    related: [{ href: '/heating-cooling/sizing-costs/hvac-financing', label: 'New HVAC System Financing' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/sizing-costs/ac-replacement-cost', label: 'AC Replacement Cost' }, { href: '/heating-cooling/sizing-costs/furnace-replacement-cost', label: 'Furnace Replacement Cost' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }],
   },
 };

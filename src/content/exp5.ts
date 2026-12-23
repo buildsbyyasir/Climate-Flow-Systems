@@ -211,7 +211,7 @@ export const EXP5: Record<string, Article> = {
     seoTitle: 'How Does Central Air Conditioning Work? Parts & Cycle',
     title: 'How Central Air Conditioning Works: The Refrigeration Cycle, Parts, Real Operating Numbers and Costs',
     description: 'How central air works step by step: refrigerant cycle, indoor and outdoor parts, split vs packaged, normal temperatures, electricity use and SEER2 minimums.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Central air conditioning does not create cold. It moves heat: a refrigerant absorbs heat from indoor air at a cold coil inside the house, carries it outdoors, and releases it through a hot coil in the outdoor unit. Ducts distribute the cooled, dehumidified air to every room. This guide walks through the cycle, the parts, and — unlike most explanations — the real numbers a working system should show, what it costs to run, the federal efficiency minimums, and what you can check yourself.',
     keyPoints: [
       'Central AC moves heat from inside to outside using a refrigerant loop: evaporator coil indoors, compressor and condenser outdoors, metering device between them.',
@@ -321,7 +321,7 @@ export const EXP5: Record<string, Article> = {
       { q: 'How long does central air last?', a: 'Commonly 15–20 years with regular maintenance.' },
     ],
     references: ['US DOE Energy Saver, central air conditioning', 'US DOE, 2023 energy conservation standards for central air conditioners and heat pumps (10 CFR 430.32)', 'ENERGY STAR, duct sealing guidance', 'ASHRAE Handbook — HVAC Systems and Equipment', 'ACCA Manual J, Manual S and Manual D'],
-    related: [{ href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }, { href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }],
+    related: [{ href: '/heating-cooling/air-conditioners/two-stage-ac', label: '2 Stage Air Conditioners' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage Explained' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }, { href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }],
   },
 
   '/heating-cooling/heat-pumps/how-does-a-heat-pump-work': {

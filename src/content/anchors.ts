@@ -465,4 +465,15 @@ export const ANCHORS: Record<string, string[]> = {
   '/heating-cooling/air-conditioners/mobile-home-ac': ['mobile home air conditioner', 'mobile home air conditioners', 'mobile home AC', 'manufactured home air conditioning'],
   '/heating-cooling/air-conditioners/spot-cooler': ['spot cooler', 'spot coolers', 'industrial portable air conditioner', 'commercial portable air conditioner'],
   '/hvac-troubleshooting/maintenance/ac-lifespan': ['AC lifespan', 'air conditioner lifespan', 'how long an air conditioner lasts', 'median service life'],
+  // Batch 49
+  '/airflow-ducts/duct-care/duct-repair': ['duct repair', 'HVAC duct repair', 'air duct repair', 'ductwork repair', 'duct mastic', 'seal duct leaks', 'sealing duct leaks'],
+  '/airflow-ducts/duct-design/insulated-flex-duct': ['insulated flex duct', 'insulated flexible duct', 'flexible air duct', 'flexible ducting', 'compressed flex duct', 'sagging flex duct'],
+  '/heating-cooling/sizing-costs/hvac-financing': ['HVAC financing', 'financing a new HVAC system', 'AC financing', 'deferred interest', 'deferred-interest'],
+  '/hvac-troubleshooting/maintenance/commercial-preventive-maintenance': ['preventive maintenance', 'preventative maintenance', 'Standard 180', 'commercial HVAC maintenance'],
+  '/hvac-troubleshooting/maintenance/hvac-maintenance-plan': ['maintenance plan', 'maintenance plans', 'maintenance agreement', 'service agreement', 'maintenance contract', 'ACCA 4 QM'],
+  '/heating-cooling/air-conditioners/two-stage-ac': ['two-stage air conditioner', 'two-stage air conditioners', 'two-stage AC', '2 stage air conditioner', 'two-stage compressor', 'two-stage compressors', 'two-stage cooling'],
+  '/heating-cooling/air-conditioners/ac-heater-combo': ['PTAC', 'PTACs', 'PTHP', 'PTHPs', 'packaged terminal air conditioner', 'packaged terminal heat pump', 'air conditioner and heater combo'],
+  '/heating-cooling/hvac-basics/energy-efficient-building-design': ['energy-efficient design', 'energy efficient design', 'passive solar', 'energy efficient buildings', 'energy-efficient buildings'],
+  '/tools/cubic-feet-calculator': ['cubic feet calculator', 'calculate cubic feet', 'cubic footage'],
+  '/tools/eer-calculator': ['EER calculator', 'kW per ton'],
 };

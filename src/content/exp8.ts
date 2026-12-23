@@ -8,7 +8,7 @@ export const EXP8: Record<string, Article> = {
     seoTitle: 'SEER2, EER2, HSPF2 & AFUE Explained: HVAC Efficiency',
     title: 'HVAC Efficiency Ratings Explained: SEER2, EER2, HSPF2, AFUE and COP — What They Mean and How to Compare',
     description: 'What SEER2, EER2, HSPF2, AFUE and COP mean, how the 2023 test changes affect ratings, SEER-to-SEER2 conversion, federal minimums, and how to estimate savings.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Every air conditioner, heat pump and furnace carries an efficiency rating, and each rating measures something different under different test conditions. Most explanations stop at “higher is better”. This guide explains what each number actually divides by what, why SEER2 and HSPF2 numbers are lower than the SEER and HSPF numbers they replaced, how to convert between them, the current federal minimums, and how to turn a rating difference into an estimate of real savings.',
     keyPoints: [
       'SEER2 and EER2 rate cooling efficiency, HSPF2 rates heat pump heating, AFUE rates furnaces and boilers, and COP is a unitless ratio of heat out to energy in.',
@@ -107,7 +107,7 @@ export const EXP8: Record<string, Article> = {
       { q: 'What is COP?', a: 'The ratio of heat output to energy input, in the same units. A heat pump with COP 3 delivers three units of heat per unit of electricity.' },
     ],
     references: ['10 CFR 430.32 and Appendix M1 to Subpart B of Part 430 (DOE test procedure)', 'US DOE, 2023 central air conditioner and heat pump standards', 'RESNET MINHERS Addendum 71f, SEER2/HSPF2 conversion factors', 'AHRI Standard 210/240 and AHRI Directory of Certified Product Performance', 'FTC EnergyGuide labeling rule, 16 CFR Part 305'],
-    related: [{ href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/heating-cooling/air-conditioners/energy-efficient-air-conditioners', label: 'Energy-Efficient Air Conditioners' }],
+    related: [{ href: '/tools/eer-calculator', label: 'EER Calculator' }, { href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/heating-cooling/air-conditioners/energy-efficient-air-conditioners', label: 'Energy-Efficient Air Conditioners' }],
   },
 
   '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat': {

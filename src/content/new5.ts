@@ -382,7 +382,7 @@ export const NEW5: Record<string, Article> = {
     seoTitle: 'Window & Wall AC Units: Types, Sizing, Sleeves and Ratings',
     title: 'Window and Through-the-Wall Air Conditioners: Types, Sizing by Room, Sleeves, Electrical Needs and Efficiency Ratings',
     description: 'Window and wall AC units compared: standard, U-shaped and through-the-wall types, sizing by room, wall sleeves, 115 V vs 230 V, CEER and the 2026 DOE rule.',
-    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'Room air conditioners remain the simplest way to cool a single room: no ductwork, no refrigerant work, and often no contractor. Window units sit in a window opening; through-the-wall units sit in a permanent sleeve in an exterior wall. This guide explains the types, how to size one for a room, the difference between window and wall chassis, electrical requirements, efficiency ratings including the new federal standard that took effect in 2026, and installation and maintenance tips.',
     keyPoints: [
       'Window units mount in a window; through-the-wall units slide into a permanent wall sleeve and vent only out the back.',
@@ -502,7 +502,7 @@ export const NEW5: Record<string, Article> = {
       { q: 'Did room AC efficiency standards change in 2026?', a: 'Yes; DOE’s amended standards apply to room ACs manufactured on or after May 26, 2026.' },
     ],
     references: ['ENERGY STAR, room air conditioner sizing guide', 'US DOE, Energy Conservation Standards for Room Air Conditioners (final rule, 2023)', 'US DOE, test procedure for room air conditioners (Appendix F)', 'Appliance Standards Awareness Project, room air conditioners', 'Manufacturer installation manuals'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/window-ac-not-cooling', label: 'Window AC Not Cooling' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/ac-without-outdoor-unit', label: 'AC Without an Outdoor Unit' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
+    related: [{ href: '/heating-cooling/air-conditioners/ac-heater-combo', label: 'Air Conditioner and Heater Combo Units' }, { href: '/hvac-troubleshooting/ac-problems/window-ac-not-cooling', label: 'Window AC Not Cooling' }, { href: '/heating-cooling/air-conditioners/portable-air-conditioner', label: 'Portable Air Conditioners' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/ac-tonnage', label: 'AC Tonnage' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }, { href: '/heating-cooling/air-conditioners/ac-without-outdoor-unit', label: 'AC Without an Outdoor Unit' }, { href: '/heating-cooling/air-conditioners/rv-air-conditioner', label: 'RV Air Conditioners' }],
   },
 
   '/hvac-equipment/air-handlers/air-handler': {

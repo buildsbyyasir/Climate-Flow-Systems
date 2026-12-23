@@ -125,7 +125,7 @@ export const EXP9: Record<string, Article> = {
     seoTitle: 'What Is CFM in HVAC? Meaning, Formulas and Measurement',
     title: 'What Is CFM? Airflow in HVAC Explained, With Formulas, Typical Values and How It Is Measured',
     description: 'What CFM means in HVAC, how to calculate it from velocity, tons, heat load or air changes, typical CFM for common equipment, and how airflow is measured.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'CFM — cubic feet per minute — is the unit used across North American HVAC to describe how much air moves. It sizes furnaces, air conditioners, ducts, registers, bathroom fans, range hoods and ventilation systems. Most short explanations give the definition and a rule of thumb. This guide shows the four formulas engineers actually use to calculate CFM, typical values for common equipment, the difference between CFM and air velocity, how airflow is measured in the field, and what affects it.',
     keyPoints: [
       'CFM is a volume flow rate: how many cubic feet of air pass a point each minute. 1 CFM ≈ 1.7 cubic meters per hour ≈ 0.47 liters per second.',
@@ -230,7 +230,7 @@ export const EXP9: Record<string, Article> = {
       { q: 'What is the difference between CFM and CMH?', a: 'CFM is cubic feet per minute; CMH is cubic meters per hour. 1 CFM ≈ 1.7 CMH.' },
     ],
     references: ['ASHRAE Handbook — Fundamentals, duct design and psychrometrics', 'ACCA Manual D, Residential Duct Systems', 'International Residential Code, exhaust and makeup air requirements', 'ASHRAE Standard 62.2', 'Manufacturer fan and blower performance data'],
-    related: [{ href: '/tools/cfm-calculator', label: 'CFM Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],
+    related: [{ href: '/tools/cubic-feet-calculator', label: 'Cubic Feet Calculator' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }, { href: '/airflow-ducts/duct-design/cfm-per-ton', label: 'CFM per Ton' }, { href: '/tools/duct-size-calculator', label: 'Duct Size Calculator' }, { href: '/tools/air-velocity-calculator', label: 'Air Velocity Calculator' }, { href: '/tools/fan-law-calculator', label: 'Fan Law Calculator' }],
   },
 
   '/airflow-ducts/static-pressure/external-static-pressure': {

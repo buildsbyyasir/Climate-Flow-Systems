@@ -94,3 +94,32 @@ export function atticNfa(atticFloorFt2: number, ratio: 150 | 300) {
   const totalIn2 = (atticFloorFt2 / ratio) * 144;
   return { totalIn2, intakeIn2: totalIn2 / 2, exhaustIn2: totalIn2 / 2 };
 }
+
+/** Length units to feet. */
+export const LEN_TO_FT: Record<string, number> = { ft: 1, in: 1 / 12, yd: 3, m: 3.280839895, cm: 0.03280839895 };
+
+/**
+ * Volume in cubic feet of a box (L × W × H) or cylinder (π × (d/2)² × h), times a quantity,
+ * with conversions: 1 ft³ = 1,728 in³ = 1/27 yd³ = 0.028316846592 m³ = 7.48051948 US gal = 28.316846592 L.
+ */
+export function cubicFeet(shape: string, unit: string, length: number, width: number, height: number, diameter: number, qty = 1) {
+  const k = LEN_TO_FT[unit];
+  if (!k || !pos(qty)) return null;
+  let ft3: number;
+  if (shape === 'cylinder') {
+    if (!pos(diameter, height)) return null;
+    ft3 = Math.PI * ((diameter * k) / 2) ** 2 * (height * k);
+  } else {
+    if (!pos(length, width, height)) return null;
+    ft3 = length * k * width * k * height * k;
+  }
+  ft3 *= qty;
+  return { ft3, in3: ft3 * 1728, yd3: ft3 / 27, m3: ft3 * 0.028316846592, gal: ft3 * 7.48051948, liters: ft3 * 28.316846592 };
+}
+
+/** EER = Btu/h ÷ W; COP = EER ÷ 3.412142; kW per ton = 12 ÷ EER; annual kWh = W × hours ÷ 1000. */
+export function eerFrom(capacityBtuh: number, watts: number) {
+  if (!pos(capacityBtuh, watts)) return null;
+  const eer = capacityBtuh / watts;
+  return { eer, cop: eer / 3.412142, kwPerTon: 12 / eer };
+}

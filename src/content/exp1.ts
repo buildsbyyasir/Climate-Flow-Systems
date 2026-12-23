@@ -1,14 +1,12 @@
 import type { Article } from './types';
 
-const D = '2026-12-21';
-
 /** Expansion batch 1 — full rewrites to the 1,800-word engineering standard. */
 export const EXP1: Record<string, Article> = {
   '/heating-cooling/mini-splits/ductless-mini-split': {
     seoTitle: 'Ductless Mini Split AC & Heat Pump Systems: Complete Guide',
     title: 'Ductless Mini-Split Systems: How They Work, Sizing, Zoning & Installation',
     description: 'Mini split AC and heat pump guide: how ductless systems work, indoor unit types, sizing BTUs per room, single vs multi-zone, line sets, efficiency and installation.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'A ductless mini-split is a split-system air conditioner or heat pump that carries heat through small refrigerant lines to an indoor unit mounted in the room, instead of pushing air through ductwork. Because each indoor unit serves its own zone and most systems use an inverter-driven compressor, mini-splits can be some of the most efficient and quietest ways to heat and cool a home — when they are sized and installed correctly. This guide explains how they work, which indoor unit fits which room, how to size each zone, and what separates a good installation from a troublesome one.',
     blocks: [
       { type: 'h2', id: 'how', text: 'How a mini-split system works' },
@@ -101,7 +99,7 @@ export const EXP1: Record<string, Article> = {
       { q: 'Do I need a condensate pump?', a: 'Only if the condensate line cannot run downhill to a drain or outdoors. Ceiling cassettes and heads on interior walls often need one.' },
     ],
     references: ['ACCA Manual J (residential load calculation) and Manual S (equipment selection)', '10 CFR Part 430 — energy conservation standards for central air conditioners and heat pumps (SEER2/HSPF2, effective 2023)', 'ENERGY STAR, Air Source Heat Pump and Cold Climate criteria', 'AHRI Directory of Certified Product Performance', 'US EPA, Section 608 technician certification', 'Manufacturer installation manuals for line set length, flare torque and evacuation'],
-    related: [{ href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pump Guide' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Does a Heat Pump Work?' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }],
+    related: [{ href: '/heating-cooling/air-conditioners/ac-heater-combo', label: 'Air Conditioner and Heater Combo Units' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pump Guide' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Does a Heat Pump Work?' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/tools/btu-calculator', label: 'BTU Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'SEER2, HSPF2 & AFUE' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-not-working': {

@@ -368,6 +368,75 @@ export const TOOLS2: Tool[] = [
     ],
     faqs: [{ q: 'Do R-values add for multiple layers?', a: 'Yes, for layers in series along the heat-flow path. Parallel paths (studs beside insulation) are combined by area-weighting their U-factors.' }],
   },
+  {
+    slug: 'cubic-feet-calculator', keyword: 'how to calculate cubic feet', category: 'airflow-ducts',
+    title: 'Cubic Feet Calculator: How to Calculate Cubic Feet', h1: 'Cubic Feet Calculator (Boxes, Rooms and Cylinders)',
+    description: 'Calculate cubic feet for a box, room or cylinder from feet, inches, yards or metres, with cubic yards, cubic inches, gallons, litres and the CFM for one air change.',
+    inputs: [
+      { id: 'shape', label: 'Shape', kind: 'select', default: 'box', options: [{ value: 'box', label: 'Box or room (L × W × H)' }, { value: 'cylinder', label: 'Cylinder (diameter × height)' }] },
+      { id: 'unit', label: 'Measurement unit', kind: 'select', default: 'ft', options: [{ value: 'ft', label: 'Feet' }, { value: 'in', label: 'Inches' }, { value: 'yd', label: 'Yards' }, { value: 'm', label: 'Metres' }, { value: 'cm', label: 'Centimetres' }] },
+      { id: 'L', label: 'Length', kind: 'number', default: 12, step: 0.1, help: 'Box or room' },
+      { id: 'W', label: 'Width', kind: 'number', default: 10, step: 0.1, help: 'Box or room' },
+      { id: 'H', label: 'Height (or depth)', kind: 'number', default: 8, step: 0.1, help: 'Both shapes' },
+      { id: 'D', label: 'Diameter', kind: 'number', default: 2, step: 0.1, help: 'Cylinder' },
+      { id: 'qty', label: 'Quantity', kind: 'number', default: 1, step: 1, min: 1 },
+    ],
+    compute: (v) => {
+      const c = G.cubicFeet(String(v.shape), String(v.unit), n(v, 'L'), n(v, 'W'), n(v, 'H'), n(v, 'D'), n(v, 'qty'));
+      if (c === null) return bad;
+      return {
+        primary: { label: 'Volume', value: fmt(c.ft3, c.ft3 < 10 ? 3 : 2), unit: 'ft³' },
+        rows: [
+          { label: 'Cubic yards', value: `${fmt(c.yd3, 3)} yd³` },
+          { label: 'Cubic inches', value: `${fmt(c.in3, 0)} in³` },
+          { label: 'Cubic metres', value: `${fmt(c.m3, 3)} m³` },
+          { label: 'US gallons', value: `${fmt(c.gal, 1)} gal` },
+          { label: 'Litres', value: `${fmt(c.liters, 1)} L` },
+          { label: 'Airflow for 1 air change per hour', value: `${fmt(c.ft3 / 60, 1)} CFM` },
+        ],
+        note: 'Measurements are converted to feet first, then multiplied. For irregular spaces, split into boxes and add the volumes.',
+      };
+    },
+    formula: ['Box: V = L × W × H', 'Cylinder: V = π × (D ÷ 2)² × H', '1 ft³ = 1,728 in³ = 1/27 yd³ = 7.48 US gal = 28.32 L'],
+    explanation: 'Volume in cubic feet is length × width × height with every dimension in feet. Measure in any unit; the calculator converts each dimension to feet before multiplying, so inches are divided by 12 and metres multiplied by 3.2808.',
+    example: 'A room 12 ft × 10 ft × 8 ft = 960 ft³ = 35.6 yd³. One air change per hour needs 960 ÷ 60 = 16 CFM.',
+    assumptions: ['Shapes are treated as perfect boxes or cylinders; measure inside dimensions for capacity.', 'Gallons are US liquid gallons.'],
+    references: ['NIST Handbook 44, Appendix C: General Tables of Units of Measurement', 'NIST Special Publication 811, Guide for the Use of the International System of Units'],
+    related: [{ href: '/tools/air-changes-per-hour-calculator', label: 'Air Changes per Hour Calculator' }, { href: '/tools/cfm-calculator', label: 'CFM Calculator' }],
+  },
+  {
+    slug: 'eer-calculator', keyword: 'eer calculator', category: 'heating-cooling',
+    title: 'EER Calculator: Energy Efficiency Ratio, COP and kW per Ton', h1: 'EER Calculator (Energy Efficiency Ratio)',
+    description: 'Calculate an air conditioner’s energy efficiency ratio (EER) from cooling capacity and power input, with COP, kW per ton, yearly kWh and running cost.',
+    inputs: [
+      { id: 'cap', label: 'Cooling capacity', kind: 'number', unit: 'Btu/h', default: 36000, step: 500 },
+      { id: 'w', label: 'Power input', kind: 'number', unit: 'W', default: 3000, step: 10, help: 'From the AHRI certificate or measured volts × amps × power factor' },
+      { id: 'hrs', label: 'Cooling hours per year', kind: 'number', unit: 'h', default: 1000, step: 50 },
+      { id: 'rate', label: 'Electricity price', kind: 'number', unit: '$/kWh', default: 0.17, step: 0.01 },
+    ],
+    compute: (v) => {
+      const e = G.eerFrom(n(v, 'cap'), n(v, 'w'));
+      if (e === null) return bad;
+      const hrs = n(v, 'hrs'), rate = n(v, 'rate');
+      const kwh = (n(v, 'w') * hrs) / 1000;
+      return {
+        primary: { label: 'Energy efficiency ratio', value: fmt(e.eer, 2), unit: 'EER' },
+        rows: [
+          { label: 'Coefficient of performance', value: fmt(e.cop, 2) },
+          { label: 'Power per ton of cooling', value: `${fmt(e.kwPerTon, 3)} kW/ton` },
+          ...(hrs >= 0 && Number.isFinite(hrs) ? [{ label: 'Energy per year at full load', value: `${fmt(kwh, 0)} kWh` }] : []),
+          ...(rate >= 0 && Number.isFinite(rate) && hrs >= 0 ? [{ label: 'Running cost per year', value: `$${fmt(kwh * rate, 0)}` }] : []),
+        ],
+        note: 'EER is a full-load rating at one condition (95 °F outdoors). Real seasonal use is better described by SEER2, so yearly kWh here is a full-load estimate.',
+      };
+    },
+    formula: ['EER = cooling capacity (Btu/h) ÷ power input (W)', 'COP = EER ÷ 3.412', 'kW/ton = 12 ÷ EER', 'kWh per year = W × hours ÷ 1,000'],
+    explanation: 'EER compares cooling output with electrical input at a single rating condition. Dividing by 3.412 converts it to the unitless COP, and 12 ÷ EER gives the kilowatts used per ton of cooling.',
+    example: 'A 36,000 Btu/h unit drawing 3,000 W has EER 12.0, COP 3.52 and uses 1.0 kW per ton. Running 1,000 hours at full load uses 3,000 kWh, about $510 at $0.17/kWh.',
+    assumptions: ['Capacity and power at the same operating condition.', 'Full-load hours are an estimate; actual use depends on climate and cycling.'],
+    references: ['AHRI Standard 210/240, Performance Rating of Unitary Air-Conditioning and Air-Source Heat Pump Equipment', 'US DOE, 2023 Central Air Conditioner and Heat Pump Standards FAQ'],
+    related: [{ href: '/tools/seer-savings-calculator', label: 'SEER Savings Calculator' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings Explained' }],
+  },
 ];
 
 export type { Values, Result };

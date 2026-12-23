@@ -8,7 +8,7 @@ export const NEW25: Record<string, Article> = {
     seoTitle: 'Flex Duct vs Metal Duct: Airflow, Installation, Cost, Life',
     title: 'Flex Duct vs Metal Duct: Friction, Installation Quality, Leakage, Cost and Lifespan Compared, With Manual D and ADC Rules',
     description: 'Flex duct vs sheet-metal duct: friction, sag and compression effects, Manual D and ADC install rules, leakage, noise, cost, durability and when to use each.',
-    badge: 'Comparison', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Comparison', published: D, modified: '2026-12-23', readMin: 13, comments: true,
     intro: 'Most new homes use a mix of sheet-metal and flexible duct. Metal duct is rigid, smooth and durable; flex duct is fast and cheap to install and comes pre-insulated. Neither is automatically better. Installed to ACCA Manual D and the Air Diffusion Council (ADC) standards, flex duct performs well; installed with sag, kinks and excess length, it can choke airflow far more than its nominal size suggests. This guide compares the two on friction, installation quality, leakage, noise, cost and life, explains the installation rules that matter most, and shows where each material is the better choice.',
     keyPoints: ['Flex duct has higher friction than smooth metal duct of the same diameter, even when installed well.', 'ADC data show 15% longitudinal compression doubles flex duct friction and 30% compression quadruples it.', 'ADC recommends supports no more than 4 feet apart with no more than 1/2 inch of sag per foot.', 'Metal duct resists crushing and lasts longer but must be sealed with mastic and insulated outside conditioned space.', 'Many good systems use metal trunks and short, straight, well-supported flex branches.'],
     blocks: [
@@ -71,7 +71,7 @@ export const NEW25: Record<string, Article> = {
       { q: 'Is metal duct noisier?', a: 'It can transmit blower noise; flex absorbs some sound.' },
     ],
     references: ['Air Diffusion Council, Flexible Duct Performance and Installation Standards, 5th ed.', 'ACCA, Manual D Residential Duct Systems', 'Building America Solution Center, flex duct installation guides', 'Green Building Advisor, How to Install Flex Duct Properly', 'Energy Vanguard, The Science of Sag', 'FSEC, flex duct compression research (FSEC-PF-1274)'],
-    related: [{ href: '/airflow-ducts/duct-design/total-effective-length', label: 'Total Effective Length' }, { href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/airflow-ducts/duct-care/duct-leakage-test', label: 'Duct Leakage Test' }, { href: '/airflow-ducts/duct-care/ductwork-replacement-cost', label: 'Ductwork Replacement Cost' }],
+    related: [{ href: '/airflow-ducts/duct-design/insulated-flex-duct', label: 'Insulated Flex Duct' }, { href: '/airflow-ducts/duct-design/total-effective-length', label: 'Total Effective Length' }, { href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }, { href: '/airflow-ducts/duct-care/duct-leakage-test', label: 'Duct Leakage Test' }, { href: '/airflow-ducts/duct-care/ductwork-replacement-cost', label: 'Ductwork Replacement Cost' }],
   },
   '/airflow-ducts/static-pressure/available-static-pressure': {
     seoTitle: 'Available Static Pressure (ASP): Manual D Calculation Guide',
@@ -145,7 +145,7 @@ export const NEW25: Record<string, Article> = {
     seoTitle: 'Total Effective Length (TEL) in Duct Design: How to Calculate',
     title: 'Total Effective Length (TEL) in Manual D: Equivalent Lengths of Fittings, Finding the Critical Run and Calculating Friction Rate',
     description: 'What total effective length is in Manual D, how fitting equivalent lengths add up, finding the most restrictive run, a worked example and reducing TEL.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
     intro: 'A duct run’s resistance is not just its straight length. Every elbow, takeoff, boot and transition adds resistance that Manual D expresses as an equivalent length of straight duct. Adding the straight lengths and equivalent lengths along the most restrictive supply path and the most restrictive return path gives the total effective length, or TEL. Divided into the available static pressure, TEL sets the design friction rate. This guide explains equivalent lengths, how to find the critical run, a worked example, and design moves that cut TEL so ducts can be smaller and quieter.',
     keyPoints: ['TEL is the sum of straight duct lengths and fitting equivalent lengths along the most restrictive supply run plus the most restrictive return run.', 'Equivalent lengths come from Manual D (Appendix 3); fittings often add far more effective length than the straight duct.', 'The critical run is the one with the highest TEL, not necessarily the physically longest.', 'Friction rate = available static pressure × 100 ÷ TEL.', 'Better fittings, a compact layout and central equipment location reduce TEL.'],
     blocks: [
@@ -208,7 +208,7 @@ export const NEW25: Record<string, Article> = {
       { q: 'Does TEL include the return side?', a: 'Yes; Manual D adds the critical return path to the critical supply path.' },
     ],
     references: ['ACCA, Manual D Residential Duct Systems, Appendix 3', 'ACCA HVAC Blog, Calculating Friction Rate: It’s Not a Constant', 'Energy Vanguard, Duct Design 4: Calculating Friction Rate', 'Snips, What friction rate should we use when designing a residential duct system?', 'Building America Solution Center, flex duct and duct design guides'],
-    related: [{ href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/airflow-ducts/duct-design/flex-duct-vs-metal-duct', label: 'Flex vs Metal Duct' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM' }],
+    related: [{ href: '/airflow-ducts/duct-design/insulated-flex-duct', label: 'Insulated Flex Duct' }, { href: '/airflow-ducts/static-pressure/available-static-pressure', label: 'Available Static Pressure' }, { href: '/airflow-ducts/duct-design/flex-duct-vs-metal-duct', label: 'Flex vs Metal Duct' }, { href: '/airflow-ducts/duct-design/velocity-pressure', label: 'Velocity Pressure' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/duct-design/what-is-cfm', label: 'What Is CFM' }],
   },
   '/airflow-ducts/air-distribution/return-air-sizing': {
     seoTitle: 'Return Air Sizing: Grilles, Filter Grilles and Return Ducts',
