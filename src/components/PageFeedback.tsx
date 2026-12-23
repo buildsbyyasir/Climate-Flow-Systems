@@ -139,7 +139,7 @@ function FeedbackBlock({ path }: { path: string }) {
             <label className="field" htmlFor="fb-body">{mode === 'public' ? 'Your comment' : 'Your message'}<textarea id="fb-body" name="body" rows={4} required minLength={10} maxLength={mode === 'public' ? 3000 : 4000} /></label>
             <div className="fb-row">
               <label className="field" htmlFor="fb-name">Name<input id="fb-name" name="name" type="text" required maxLength={60} autoComplete="name" /></label>
-              <label className="field" htmlFor="fb-email">Email <span className="help">never published</span><input id="fb-email" name="email" type="email" required maxLength={120} autoComplete="email" /></label>
+              <label className="field" htmlFor="fb-email">Email (never published)<input id="fb-email" name="email" type="email" required maxLength={120} autoComplete="email" /></label>
             </div>
             <Honeypot />
             <div className="fb-actions">
