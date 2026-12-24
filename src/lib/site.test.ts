@@ -76,3 +76,13 @@ test('calculators with a long-form guide meet the 1,800-word and diagram standar
     assert.ok((t!.keyPoints ?? []).length >= 3 && (t!.keyPoints ?? []).length <= 6, `${slug}: key points`);
   }
 });
+
+test('no page shows "illustrative", "illustration" or "placeholder" wording (owner rule, Dec 23 2026)', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs');
+  const dir = new URL('../content/', import.meta.url);
+  const hits = readdirSync(dir).filter((f) => f.endsWith('.ts')).flatMap((f) => {
+    const text = readFileSync(new URL(f, dir), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
+    return [...text.matchAll(/.{0,40}\b(illustrat\w*|placeholder\w*)\b.{0,20}/gi)].map((m) => `${f}: ${m[0]}`);
+  });
+  assert.deepEqual(hits, [], 'Use "example" or "worked example" instead');
+});
