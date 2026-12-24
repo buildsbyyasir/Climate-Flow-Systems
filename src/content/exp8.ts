@@ -243,7 +243,7 @@ export const EXP8: Record<string, Article> = {
       { q: 'Is it bad if auxiliary heat comes on?', a: 'Not in cold weather or during defrost; constant aux heat in mild weather points to a problem or a thermostat setting.' },
     ],
     references: ['Manufacturer thermostat and heat pump installation manuals (Honeywell, Trane, Lennox, Carrier)', 'ACCA Manual S, heat pump and supplemental heat selection', 'US DOE Energy Saver, air-source heat pumps', 'ASHRAE Handbook — HVAC Systems and Equipment, applied heat pumps'],
-    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/hvac-troubleshooting/maintenance/ac-unit-cover', label: 'Outdoor Unit Winter Care' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-strips', label: 'Heat Strips' }, { href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/hvac-troubleshooting/maintenance/ac-unit-cover', label: 'Outdoor Unit Winter Care' }],
   },
 
   '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13': {

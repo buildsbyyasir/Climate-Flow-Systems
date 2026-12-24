@@ -8,7 +8,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'Hard Start Kit for AC: What It Does, When to Use One',
     title: 'Hard Start Kits for Air Conditioners and Heat Pumps: How Start Capacitors and Potential Relays Help a Compressor Start, PTC vs Relay Kits, and When a Kit Is the Wrong Fix',
     description: 'What an AC hard start kit does, how start capacitors with potential relays or PTC devices work, when TXV systems need one and when hard starting means failure.',
-    badge: 'Equipment Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A compressor needs a lot of torque in the first fraction of a second, especially if refrigerant pressures have not equalised since the last cycle. When it cannot get that torque, it hums, struggles, draws locked-rotor current, trips its overload or the breaker, and dims the lights. A hard start kit adds a start capacitor and a switch that removes it once the motor is running, giving the compressor a short boost of starting torque. Used for the right reason it extends equipment life; used to mask a failing compressor it only delays the inevitable. This guide explains how hard start kits work, the types, when they make sense and how to size and install them.',
     keyPoints: [
       'A hard start kit is a start capacitor plus a device that switches it out once the compressor starts: usually a potential relay, sometimes a PTC element.',
@@ -79,7 +79,7 @@ export const NEW60: Record<string, Article> = {
       { q: 'Do scroll compressors need hard start kits?', a: 'Normally not, according to Nu-Calgon, though the equipment manufacturer’s instructions decide.' },
     ],
     references: ['ACHR News, Hard start devices: insurance for the compressor; Mismatched kits cause failures', 'Supco, hard start technical literature (TXV systems and potential relays)', 'HVACR School, The potential for good and evil: hard start and potential relay', 'Nu-Calgon, NuStart white paper', 'InspectAPedia, Air conditioner compressor hard starting'],
-    related: [{ href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-compressor-not-turning-on', label: 'AC Compressor Not Turning On' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-smells': {
@@ -230,7 +230,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'Mini Split Not Cooling: Causes and Step-by-Step Fixes',
     title: 'Mini Split Not Cooling? Mode and Remote Settings, Dirty Filters and Coils, Outdoor Unit Problems, Mode Conflicts, Refrigerant Leaks and Error Codes Explained',
     description: 'Why a ductless mini split blows air but will not cool: wrong mode, dirty filters and coils, blocked outdoor unit, mode conflicts, refrigerant leaks and codes.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Ductless mini-splits are reliable, but when one stops cooling the cause is often surprisingly simple: the remote is in the wrong mode, the filters are clogged, or the outdoor unit cannot breathe. Other causes, such as a refrigerant leak at a flare joint or a failed outdoor board, need a technician. This guide walks through mini-split cooling problems in the order that finds the cause fastest, from remote settings and filters to outdoor unit checks, multi-zone mode conflicts, sizing, refrigerant problems and error codes.',
     keyPoints: [
       'Check the remote first: batteries, Cool mode (not Fan, Dry, Auto or Heat) and a setpoint below room temperature.',
@@ -303,7 +303,7 @@ export const NEW60: Record<string, Article> = {
       { q: 'Can a mini split be low on refrigerant?', a: 'Only if it has leaked, often at a flare joint. A certified technician must find and fix the leak before recharging.' },
     ],
     references: ['Carrier, Ductless mini split repair and troubleshooting guide', 'Trane, Ductless systems troubleshooting and mini-split not cooling', 'MRCOOL, Mini split troubleshooting guide and common error codes', 'HVAC.com, Mitsubishi mini-split troubleshooting', 'ACHR News, Diagnosing ductless HVAC systems'],
-    related: [{ href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/heating-cooling/mini-splits/mini-split-size-chart', label: 'Mini-Split Size Chart' }, { href: '/hvac-troubleshooting/ac-problems/ac-refrigerant-leak', label: 'AC Refrigerant Leak' }, { href: '/heating-cooling/mini-splits/mini-split-installation-guide', label: 'Mini-Split Installation' }],
+    related: [{ href: '/hvac-troubleshooting/maintenance/mini-split-cleaning', label: 'Mini Split Cleaning' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/heating-cooling/mini-splits/mini-split-size-chart', label: 'Mini-Split Size Chart' }, { href: '/hvac-troubleshooting/ac-problems/ac-refrigerant-leak', label: 'AC Refrigerant Leak' }, { href: '/heating-cooling/mini-splits/mini-split-installation-guide', label: 'Mini-Split Installation' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-leaking-water': {

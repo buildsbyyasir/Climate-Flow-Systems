@@ -361,7 +361,7 @@ export const NEW62: Record<string, Article> = {
     seoTitle: 'AC Not Turning On: Step-by-Step Checks Before You Call',
     title: 'AC Not Turning On: A Step-by-Step Diagnosis From Thermostat to Compressor, With the Voltages to Expect, Safety Switches That Stop a System and When to Call',
     description: 'Why an AC won’t turn on: thermostat, breakers, disconnect, float switch, door switch, board fuse, contactor, capacitor and lockouts, with the checks in order.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'When an air conditioner won’t turn on, the cause is usually something that stops the system on purpose: a thermostat setting, a tripped breaker, a pulled disconnect, a safety switch that has opened, a blown low-voltage fuse or a compressor delay. Less often a part has failed, such as a capacitor, a contactor or the compressor itself. Working through the possibilities in the order that electricity and control signals flow finds the fault quickly and keeps you away from the dangerous parts. This guide explains how to tell which part of the system is not starting, gives the checks in order with the voltages a technician expects, and shows which steps are safe for a homeowner and which need a professional.',
     keyPoints: [
       'Note what runs and what does not: nothing at all, indoor fan only, or outdoor unit humming without starting. Each points to a different part.',
@@ -443,6 +443,6 @@ export const NEW62: Record<string, Article> = {
       { q: 'Why did my AC stop working after a service visit?', a: 'Check that the disconnect block is seated in the ON orientation, the blower door is closed and the furnace switch is on.' },
     ],
     references: ['Manufacturer installation manuals and nameplates for condensing units (voltage range, MCA and MOCP)', 'Honeywell Home T-series thermostat documentation on compressor protection delay', 'NFPA 70 National Electrical Code, Article 440', 'Furnace and air handler wiring diagrams (door interlock, transformer and fuse)', 'RectorSeal Safe-T-Switch installation literature'],
-    related: [{ href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/ac-disconnect', label: 'AC Disconnect Box' }, { href: '/hvac-equipment/controls/ac-float-switch', label: 'AC Float Switch' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-compressor-not-turning-on', label: 'AC Compressor Not Turning On' }, { href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/ac-disconnect', label: 'AC Disconnect Box' }, { href: '/hvac-equipment/controls/ac-float-switch', label: 'AC Float Switch' }],
   },
 };

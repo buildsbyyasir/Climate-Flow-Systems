@@ -67,7 +67,7 @@ export const NEW59: Record<string, Article> = {
       { q: 'How much does a furnace pressure switch cost?', a: 'The switch is a modest part, but the visit should include finding why it opened. Most faults are caused by venting, hoses or condensate, not the switch.' },
     ],
     references: ['Ferguson, Furnace pressure switch troubleshooting guide', 'HVACR School, Properly diagnosing a gas furnace pressure switch', 'InspectandTest, Furnace pressure switch guide', 'Carrier 58MVP service manual, pressure switch troubleshooting chart', 'Bryant 355MAV installation manual, pressure switch make and break points', 'AC Direct, Furnace pressure switch'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }, { href: '/hvac-troubleshooting/heating-problems/furnace-inducer-motor', label: 'Furnace Inducer Motor' }, { href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }],
+    related: [{ href: '/heating-cooling/furnaces/furnace-vent-pipe', label: 'Furnace Vent Pipe' }, { href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }, { href: '/hvac-troubleshooting/heating-problems/furnace-inducer-motor', label: 'Furnace Inducer Motor' }, { href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }],
   },
 
   '/hvac-equipment/controls/furnace-gas-valve': {
@@ -215,7 +215,7 @@ export const NEW59: Record<string, Article> = {
     seoTitle: 'Furnace Blower Won’t Turn Off: Causes and Fixes',
     title: 'Furnace Blower Won’t Turn Off? Fan Settings, Normal Fan Delays, Limit Switches, Stuck Relays, Thermostat Wiring and How to Find Which One You Have',
     description: 'Why a furnace fan keeps running: fan set to On, normal fan delays, an open limit, a stuck blower relay, a fan limit switch on manual or a thermostat wiring short.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 11, comments: true,
     intro: 'When the furnace fan keeps running after the heat is off and the blower will not stop, it is annoying, wastes electricity and sometimes signals a safety condition. The cause can be as simple as a thermostat fan setting or as specific as a welded relay on the control board. The quickest way to find it is to ask two questions: is the furnace still making heat while the fan runs, and does the fan stop when the thermostat is removed from the circuit? This guide explains normal blower timing, the main reasons a blower runs on, how to narrow them down safely, and what to leave to a technician.',
     keyPoints: [
       'Check the thermostat first: with the fan set to On, the blower runs all the time. Trane says the fan should be on Auto.',
@@ -272,7 +272,7 @@ export const NEW59: Record<string, Article> = {
       { q: 'How do I turn off a furnace fan that won’t stop?', a: 'Set the thermostat to Off and fan to Auto. If it keeps running, switch off the furnace at its service switch and call a technician.' },
     ],
     references: ['Trane, Furnace blower not working and furnace won’t shut off troubleshooting', 'InspectAPedia, Furnace or A/C blower fan won’t stop', 'HVAC.com, Why won’t my furnace turn off?', 'Furnace manufacturers’ control board documentation (heat-on and heat-off delays)'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/thermostat-settings', label: 'Thermostat Settings' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }],
+    related: [{ href: '/hvac-equipment/controls/thermostat-fan-on-vs-auto', label: 'Fan On vs Auto' }, { href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/thermostat-settings', label: 'Thermostat Settings' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }],
   },
 
   '/hvac-troubleshooting/heating-problems/furnace-blinking-light': {

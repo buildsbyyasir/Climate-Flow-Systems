@@ -382,3 +382,12 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Anchors: "float switch" moved from the clogged drain page and "C wire"/"common wire" moved from the thermostat wiring page to the new dedicated pages.
 - Inbound related links added on 24 existing pages.
 - Regression: 75 tests, typecheck, lint, build; 541 pages crawled, 0 non-200, 0 broken links; registry has no keyword on two pages; every new keyword appears on its page; mobile width 390 on all new pages.
+
+## 2026-12-24 — Batch 62 (10 new controls, maintenance, venting and airflow pages, competitor-gap topics)
+- New pages: HVAC transformer, thermostat fan On vs Auto, heat pump thermostat wiring, thermostat placement (controls); AC compressor not turning on (AC problems); mini split cleaning, blower wheel cleaning (maintenance); furnace vent pipe (furnaces); heat strips (heat pumps); HVAC plenum (duct design).
+- Topic source: competitor-gap review; search volume and KD not measured (registry volume 0, kd null, source "gap").
+- Each page 1,800+ words with a process or bar diagram, tables, callouts, FAQs, references and an engineering photo (10 FLUX images).
+- Notable content: transformer VA = I × 24 V with sealed/inrush sizing (Schneider, Elliott) and a load audit; FSEC re-evaporation data and Energy Vanguard humidity test for fan On, with blower cost and filtration-pass math; Copeland, Goodman/Daikin and Manitowoc compressor tests (overload 3–4 h reset, C–S + C–R = S–R) and start-voltage drop math; Mitsubishi/Bryant/Trane mini-split filter intervals and condensate rate; IFGC 503.4.1/503.8/503.10.8 venting rules and clearance table; heat kit kW/amps/MCA, 208 V derating (×0.75) and running cost vs COP; IRC M1601.1.1 cavity plenum rules, PNNL leakage warning and velocity/velocity-pressure tables; fan-law ECM power penalty for dirty wheels; Honeywell/Emerson/Carrier/LUX/GE O vs B guidance; Bryant/Aprilaire/Honeywell/Lennox placement rules, ADA reach and load-offset math.
+- Anchors: "heat strips" moved from the aux heat page to the new heat strips page.
+- Inbound related links added on 21 existing pages.
+- Regression: 75 tests, typecheck, lint, build; 551 pages crawled, 0 non-200, 0 broken links; no keyword on two pages; every new keyword appears on its page; mobile width 390 on all new pages.

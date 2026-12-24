@@ -239,7 +239,7 @@ export const NEW61: Record<string, Article> = {
     seoTitle: 'Thermostat C Wire: What It Is, Do You Need One, How to Add It',
     title: 'Thermostat C Wire Explained: What the Common Wire Does, Why Smart Thermostats Need It, How to Tell If You Have One and Five Ways to Add One',
     description: 'What the thermostat C wire does, why Wi-Fi thermostats need constant 24 V power, how to find a spare wire, and the safe ways to add a C wire or adapter.',
-    badge: 'Wiring Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Wiring Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'The C wire is the most asked-about conductor in a thermostat cable. Older thermostats did not need one: a mercury bulb or a battery-powered display only had to connect R to W or Y. A Wi-Fi thermostat is a small computer with a radio and a lit screen, and it needs power all the time. The C, or common, wire provides that power by completing the 24-volt circuit back to the transformer. This guide explains what the C wire is electrically, how power stealing works when there is no C wire, how to tell whether you already have a usable conductor, and the options for adding one, from a spare wire in the wall to an adapter kit, with the transformer and wire arithmetic behind each choice.',
     keyPoints: [
       'R is the 24 V supply from the transformer; C is the other side of the transformer. With R and C, a thermostat has constant power.',
@@ -328,7 +328,7 @@ export const NEW61: Record<string, Article> = {
       { q: 'Why does my thermostat say it needs a C wire when it worked before?', a: 'Power sharing may not supply enough current for features like Wi-Fi and sensors on your system. Adding a C wire or an approved adapter fixes it.' },
     ],
     references: ['Google Nest Help, Learn about the common or C wire', 'Google Nest Help, Nest Power Connector', 'Google Store, Nest Power Connector product page and requirements', 'Google Nest Help, Nest thermostat technical specifications and compatibility', 'Lennox, Thermostat C wire', 'Resideo, AT140A1000 40 VA transformer product page'],
-    related: [{ href: '/hvac-equipment/controls/thermostat-wiring', label: 'Thermostat Wiring' }, { href: '/hvac-equipment/controls/smart-thermostat', label: 'Smart Thermostats' }, { href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/thermostat-replacement', label: 'Thermostat Replacement' }, { href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }],
+    related: [{ href: '/hvac-equipment/controls/hvac-transformer', label: 'HVAC Transformer' }, { href: '/hvac-equipment/controls/thermostat-wiring', label: 'Thermostat Wiring' }, { href: '/hvac-equipment/controls/smart-thermostat', label: 'Smart Thermostats' }, { href: '/hvac-equipment/controls/thermostat-not-working', label: 'Thermostat Not Working' }, { href: '/hvac-equipment/controls/thermostat-replacement', label: 'Thermostat Replacement' }, { href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }],
   },
 
   '/heating-cooling/heat-pumps/heat-pump-making-noise': {

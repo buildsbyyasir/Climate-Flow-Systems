@@ -149,7 +149,7 @@ export const NEW57: Record<string, Article> = {
     seoTitle: 'Furnace Limit Switch: High Limit, Rollout and Why They Trip',
     title: 'Furnace Limit Switch Explained: High Limit, Auxiliary and Rollout Switches, Why a Limit Trips, Temperature Rise Checks and What Not to Do',
     description: 'What a furnace high limit switch does, how it differs from rollout limits, why it trips from low airflow and how temperature rise is checked.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A furnace limit switch is a heat-sensing safety switch that shuts the burners off if the furnace gets too hot. When it trips, the burners go out but the blower keeps running to cool the heat exchanger, and the furnace lights again once the switch cools and resets. A limit that trips over and over is almost never a bad switch: it is telling you the furnace is not moving enough air across its heat exchanger. This guide explains the different limit switches in a furnace, what makes them open, how technicians measure temperature rise to find the cause, and why limits must never be bypassed.',
     keyPoints: [
       'The high limit opens when air or metal near the heat exchanger gets too hot, and closes again when it cools: burners off, blower on.',
@@ -217,7 +217,7 @@ export const NEW57: Record<string, Article> = {
       { q: 'How much does it cost to replace a furnace limit switch?', a: 'The switch itself is an inexpensive part, but the visit should include finding why it tripped. Replacing a switch without fixing low airflow just leads to more trips.' },
     ],
     references: ['Lennox, residential furnace installation instructions (limits, rollout switches and temperature rise)', 'Carrier and ICP, furnace service manuals: checking the primary limit and flame rollout switches', 'York, furnace installation manual: auxiliary limit settings', 'Resideo (Honeywell), L4029E,F limit controls installation instructions', 'ACCA Manual D and ASHRAE Handbook, sensible heat equation for airflow'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-short-cycling', label: 'Furnace Short Cycling' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-troubleshooting/heating-problems/cracked-heat-exchanger', label: 'Cracked Heat Exchanger' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }],
+    related: [{ href: '/hvac-troubleshooting/maintenance/blower-wheel-cleaning', label: 'Blower Wheel Cleaning' }, { href: '/hvac-troubleshooting/heating-problems/furnace-short-cycling', label: 'Furnace Short Cycling' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-troubleshooting/heating-problems/cracked-heat-exchanger', label: 'Cracked Heat Exchanger' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }],
   },
 
   '/hvac-troubleshooting/heating-problems/furnace-short-cycling': {

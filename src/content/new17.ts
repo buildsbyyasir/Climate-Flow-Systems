@@ -350,7 +350,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'Heat Pump Reversing Valve: How It Works and Common Problems',
     title: 'The Heat Pump Reversing Valve: How It Switches Heating and Cooling, O vs B Settings, Symptoms of Failure, Diagnosis and Replacement',
     description: 'How a heat pump reversing valve works, O vs B thermostat settings, symptoms of a stuck or leaking valve, how technicians diagnose it, and replacement.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 11, comments: true,
     intro: 'The reversing valve is what makes a heat pump a heat pump. This four-way valve changes the direction refrigerant flows, so the outdoor coil can act as the condenser in summer and the evaporator in winter. When it sticks, leaks internally or is commanded wrong by the thermostat, the system may heat when you want cooling, cool when you want heat, or perform weakly. This guide explains how the valve works, how thermostats control it, the symptoms of problems, how technicians diagnose it, and what replacement involves.',
     keyPoints: [
       'A four-way reversing valve redirects compressor discharge to the outdoor coil (cooling) or indoor coil (heating).',
@@ -465,7 +465,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'Is replacing a reversing valve expensive?', a: 'It requires refrigerant recovery and brazing, so labor is significant.' },
     ],
     references: ['US DOE Energy Saver, Air-source heat pumps', 'ASHRAE Handbook — HVAC Systems and Equipment, Heat pumps', 'Manufacturer heat pump service manuals', 'ACCA Standard 4, Maintenance of Residential HVAC Systems'],
-    related: [{ href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }],
+    related: [{ href: '/hvac-equipment/controls/heat-pump-thermostat-wiring', label: 'Heat Pump Thermostat Wiring' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }],
   },
 
   '/heating-cooling/heat-pumps/heat-pump-vs-furnace': {
