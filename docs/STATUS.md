@@ -343,3 +343,9 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - "what is dust made of - ai" is the same intent as the page's primary keyword and is not added as a separate registry phrase.
 - With this batch every "upgrade existing page" row in the keyword map has been worked.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new keyword appears on its page; new tables checked at 390 px.
+
+## 2026-12-24 — Cannibalization fix (the two High rows in the keyword map)
+- "will an air purifier help with smell" now belongs only to /indoor-air-quality/air-purifiers/air-purifier-for-odors (primary). Removed from the supporting list of do-air-purifiers-work; that page now hands the smell question over in one paragraph with a contextual link and a related link. Merged the two near-identical "help with smell(s)" FAQs on the odors page into one.
+- "erv installation" now belongs only to /ventilation/erv-hrv/erv-installation (primary). Removed from the supporting list of energy-recovery-ventilator; that page's SEO title is now "Energy Recovery Ventilator (ERV): How It Works, Sizing, Costs", its H1 says "Ducting Options, Costs and Maintenance", the "Installation configurations" H2 is now "Ducting configurations" (anchor id unchanged) and it links to the installation guide.
+- Note: a registry scan still finds 23 other keywords listed on two pages (13 of them are one page's primary keyword), mostly brand serial-lookup pages vs the general lookup page and portable AC variants. Not changed; left for the owner to decide.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links.

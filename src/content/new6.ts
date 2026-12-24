@@ -231,10 +231,10 @@ export const NEW6: Record<string, Article> = {
   },
 
   '/ventilation/erv-hrv/energy-recovery-ventilator': {
-    seoTitle: 'Energy Recovery Ventilator (ERV): How It Works & Install',
-    title: 'Energy Recovery Ventilators (ERVs): How They Work, How Much Air You Need, Installation Options and Maintenance',
+    seoTitle: 'Energy Recovery Ventilator (ERV): How It Works, Sizing, Costs',
+    title: 'Energy Recovery Ventilators (ERVs): How They Work, How Much Air You Need, Ducting Options, Costs and Maintenance',
     description: 'How an energy recovery ventilator works: enthalpy cores, ASHRAE 62.2 ventilation rates, recovery ratings, ducting options, balancing, frost control and upkeep.',
-    badge: 'Engineering Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'Modern homes are built tightly to save energy, which means they need mechanical ventilation to bring in fresh air and remove moisture, odors and pollutants. An energy recovery ventilator (ERV) does that while transferring heat — and some moisture — between the outgoing and incoming air streams, so the fresh air arrives closer to indoor conditions. This guide explains how ERVs work, how much ventilation a home needs, how efficiency is rated, the main installation configurations, balancing and frost control, and maintenance.',
     keyPoints: [
       'An ERV exchanges stale indoor air for fresh outdoor air through a core that transfers heat and some moisture between the streams.',
@@ -269,7 +269,8 @@ export const NEW6: Record<string, Article> = {
       { type: 'p', text: 'Home Ventilating Institute (HVI) certified ratings list these values at several airflows. Choose a unit whose rated airflow at the duct system’s static pressure meets the required ventilation rate, ideally running at a moderate speed rather than flat out.' },
       { type: 'formula', lines: ['Heat recovered (Btu/h) ≈ 1.08 × cfm × (indoor T − outdoor T) × sensible effectiveness'], where: 'Example: 90 cfm with 70°F inside and 20°F outside carries 1.08 × 90 × 50 ≈ 4,860 Btu/h of heating load; at 70% effectiveness, the ERV recovers about 3,400 Btu/h of it.' },
       { type: 'ad' },
-      { type: 'h2', id: 'install', text: 'Installation configurations' },
+      { type: 'h2', id: 'install', text: 'Ducting configurations' },
+      { type: 'p', text: 'This section covers how an ERV connects to the house and its ducts. For the whole job, from choosing the unit location and hood positions to duct insulation, airflow balancing and startup checks, see the step-by-step ERV installation guide.' },
       { type: 'table', head: ['Configuration', 'Description', 'Pros', 'Cons'], rows: [
         ['Fully ducted (dedicated)', 'Separate ducts exhaust from baths/kitchen and supply bedrooms/living areas', 'Best distribution; independent of HVAC', 'Most ductwork'],
         ['Exhaust-ducted, supply to HVAC', 'Dedicated exhaust ducts; fresh air into the air handler return', 'Less ducting', 'Air handler must run to distribute'],
@@ -351,7 +352,7 @@ export const NEW6: Record<string, Article> = {
       { q: 'ERV or HRV?', a: 'ERVs suit humid summers and dry winters; HRVs suit cold climates with high indoor humidity.' },
     ],
     references: ['ASHRAE Standard 62.2, Ventilation and Acceptable Indoor Air Quality in Residential Buildings', 'Home Ventilating Institute (HVI) certified product directory and rating methods', 'US DOE Energy Saver, Whole-house ventilation', 'Building America Solution Center, balanced ventilation guides', 'Manufacturer installation manuals'],
-    related: [{ href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }],
+    related: [{ href: '/ventilation/erv-hrv/erv-installation', label: 'ERV Installation' }, { href: '/ventilation/erv-hrv/erv-vs-hrv', label: 'ERV vs HRV' }, { href: '/tools/ventilation-rate-calculator', label: 'Ventilation Rate Calculator' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }, { href: '/climate-moisture/dehumidifiers/whole-house-dehumidifier', label: 'Whole-House Dehumidifiers' }],
   },
 
   '/indoor-air-quality/gas-safety/gas-leak-detectors': {
