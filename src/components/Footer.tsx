@@ -15,7 +15,7 @@ export function Footer() {
       <div className="container">
         <div className="cols">
           <div>
-            <span className="footer-brand"><LogoMark size={44} uid="-footer" />CLIMATE FLOW<br />SYSTEMS</span>
+            <span className="footer-brand"><LogoMark light size={44} uid="-footer" />CLIMATE FLOW<br />SYSTEMS</span>
             <p className="footer-about">Technical building-systems, HVAC, airflow and ventilation reference guides, calculators and engineering explanations.</p>
           </div>
           <FooterCol title="Topics" links={topics} />
