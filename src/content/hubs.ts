@@ -195,7 +195,7 @@ export const SUB_HUBS: Record<string, HubCopy> = {
   'airflow-ducts/duct-design': {
     title: 'Duct Design & Sizing: CFM, Friction Rate, Duct Charts',
     description: 'What CFM is, CFM per ton, duct size charts and calculators, friction rate and total effective length, flex vs metal duct, and the fluid mechanics behind them.',
-    intro: 'Residential duct design under ACCA Manual D divides the blower’s available static pressure by the total effective length of the longest run to get a friction rate, then sizes each duct for its CFM at that rate. These guides explain CFM and CFM per ton, duct size charts, equivalent lengths of fittings, flex versus metal duct and velocity pressure, with the fluid mechanics references (Reynolds number, Moody chart, Bernoulli) behind the calculators.',
+    intro: 'A few duct design principles do most of the work: size each duct for the airflow its rooms need, keep the friction rate within what the blower can deliver, keep velocities low enough to be quiet, and seal and insulate what you build. Residential duct design under ACCA Manual D divides the blower’s available static pressure by the total effective length of the longest run to get a friction rate, then sizes each duct for its CFM at that rate. These guides explain CFM and CFM per ton, duct size charts, equivalent lengths of fittings, flex versus metal duct and velocity pressure, with the fluid mechanics references (Reynolds number, Moody chart, Bernoulli) behind the calculators.',
   },
   'airflow-ducts/duct-care': {
     title: 'Duct Leakage, Insulation, Mold & Replacement Cost',
@@ -203,9 +203,9 @@ export const SUB_HUBS: Record<string, HubCopy> = {
     intro: 'Ducts in attics and crawl spaces lose energy two ways: conduction through thin insulation and leakage at seams and connections. Energy codes now cap duct leakage at a measured CFM per 100 ft² of floor area at 25 Pa, and the IECC requires R-8 insulation on attic supply ducts 3 in. and larger. These guides cover leakage testing, insulation, mold in ducts and when replacement makes sense.',
   },
   'airflow-ducts/air-distribution': {
-    title: 'Grilles, Diffusers, Returns & HVAC Zoning',
-    description: 'Supply diffusers and return grilles, return air and transfer grille sizing, inline duct fans, VAV boxes and how HVAC zoning systems work.',
-    intro: 'The terminals decide where air ends up. Supply diffusers set throw and mixing, return grilles set face velocity and noise, and closed bedroom doors need transfer grilles or jumper ducts so air can get back to the return. These guides size returns and transfer grilles, explain diffuser selection, inline booster fans, VAV boxes and residential zoning with dampers.',
+    title: 'Air Distribution Systems: Grilles, Diffusers, Returns, Zoning',
+    description: 'Air distribution systems explained: supply diffusers and return grilles, return and transfer grille sizing, inline duct fans, VAV boxes and HVAC zoning.',
+    intro: 'Air distribution systems are the parts of an HVAC system that deliver conditioned air into rooms and bring it back: supply ducts and diffusers, return grilles and ducts, transfer grilles, dampers, booster fans and zoning controls. The terminals decide where air ends up. Supply diffusers set throw and mixing, return grilles set face velocity and noise, and closed bedroom doors need transfer grilles or jumper ducts so air can get back to the return. These guides size returns and transfer grilles, explain diffuser selection, inline booster fans, VAV boxes and residential zoning with dampers.',
   },
   'airflow-ducts/static-pressure': {
     title: 'Static Pressure & Air Balancing: Measure and Fix',

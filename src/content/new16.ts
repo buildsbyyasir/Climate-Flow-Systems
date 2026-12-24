@@ -362,7 +362,7 @@ export const NEW16: Record<string, Article> = {
     seoTitle: 'Indoor CO2 Levels: What PPM Is Normal, High or Unsafe?',
     title: 'Indoor CO2 Levels Explained: Typical PPM Indoors and Outdoors, What CO2 Says About Ventilation, the 1,000 ppm Myth and Exposure Limits',
     description: 'What indoor CO2 levels mean: outdoor ~420 ppm, typical indoor ranges, the 1,000 ppm myth, occupational limits, using CO2 to judge ventilation, and monitors.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Carbon dioxide (CO2) monitors have become popular as a quick way to judge indoor air. Because people exhale CO2, its concentration rises in rooms with many occupants and little fresh air. That makes CO2 a useful indicator of ventilation — but it is often misunderstood. CO2 at typical indoor levels is not the same as carbon monoxide, and a single number such as 1,000 ppm is not a health limit from ASHRAE. This guide explains typical indoor and outdoor CO2 levels, what CO2 does and does not tell you, how to estimate ventilation from CO2, exposure limits, and how to choose and use a CO2 monitor.',
     keyPoints: [
       'Outdoor CO2 is about 420 ppm today; indoor levels are higher because people exhale CO2.',
@@ -373,7 +373,7 @@ export const NEW16: Record<string, Article> = {
     ],
     blocks: [
       { type: 'h2', id: 'levels', text: 'Typical CO2 levels' },
-      { type: 'p', text: 'ASHRAE summarizes typical CO2 levels as about 420 ppm outdoors, indoor levels that can reach up to 5,000 ppm but are usually below 2,000 ppm, and exhaled breath containing roughly 40,000–56,000 ppm. The Minnesota Department of Health notes that indoor CO2 can range from several hundred ppm to over 1,000 ppm where many people are present for long periods and ventilation is limited. ASTM guidance describes indoor concentrations on the order of 1,000 ppm in non-industrial spaces with excursions up to about 3,000 ppm when ventilation is low relative to occupancy.' },
+      { type: 'p', text: 'Carbon dioxide in indoor air comes mostly from people breathing, plus any unvented combustion, so its level tracks occupancy and ventilation. ASHRAE summarizes typical CO2 levels as about 420 ppm outdoors, indoor levels that can reach up to 5,000 ppm but are usually below 2,000 ppm, and exhaled breath containing roughly 40,000–56,000 ppm. The Minnesota Department of Health notes that indoor CO2 can range from several hundred ppm to over 1,000 ppm where many people are present for long periods and ventilation is limited. ASTM guidance describes indoor concentrations on the order of 1,000 ppm in non-industrial spaces with excursions up to about 3,000 ppm when ventilation is low relative to occupancy.' },
       { type: 'table', head: ['Situation', 'Typical CO2 (ppm)'], rows: [
         ['Outdoor air', 'About 420'],
         ['Well-ventilated home or office', 'Roughly 500–800'],

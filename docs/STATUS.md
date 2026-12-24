@@ -334,3 +334,12 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Fan laws: new section on fan curves, fan characteristics by wheel type, a five-step fan selection procedure and variable speed fans.
 - HFC refrigerants: global warming potential of refrigerants and the direct vs indirect refrigerant environmental impact.
 - Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new upgrade keyword appears on its page.
+
+## 2026-12-24 — Batch 58 (keyword mapping: last eight page upgrades)
+- Types of air pollutants: new section on air pollution chemistry (NO2 photolysis and ozone, titration, sulfate, nitrate, secondary organic aerosol, PAN, indoor ozone-terpene reactions per EPA), with table, process diagram and callout.
+- HVAC glossary: new section on HVAC engineering standards (ACCA, ASHRAE, SMACNA, NFPA, AHRI) and HVAC design specifications (CSI MasterFormat Division 23), plus two FAQs.
+- Manual S: "HVAC equipment selection"; radon: "radon in indoor air" plus EPA average indoor and outdoor levels FAQ; indoor CO2: "carbon dioxide in indoor air"; dust: short-answer FAQ for the AI-style "what is dust made of" query.
+- Hubs: Air Distribution hub retitled "Air Distribution Systems: Grilles, Diffusers, Returns, Zoning" with an intro defining air distribution systems; Duct Design hub intro opens with the core duct design principles.
+- "what is dust made of - ai" is the same intent as the page's primary keyword and is not added as a separate registry phrase.
+- With this batch every "upgrade existing page" row in the keyword map has been worked.
+- Regression: 75 tests, typecheck, lint, build; 511 sitemap pages 200, no broken links; every new keyword appears on its page; new tables checked at 390 px.
