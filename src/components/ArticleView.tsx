@@ -11,7 +11,7 @@ import { PageCard } from './PageCard';
 
 /** Section ids, made unique so two sections with the same id never break anchors. */
 export function headingIds(blocks: Block[]): Map<number, string> {
-  const used = new Set<string>(['faq', 'key-takeaways', 'references', 'comments-h', 'formula', 'example', 'assumptions', 'keep-h', 'top', 'main']);
+  const used = new Set<string>(['faq', 'key-takeaways', 'references', 'comments-h', 'formula', 'example', 'assumptions', 'keep-h', 'top', 'main', 'how-to-use', 'by-hand', 'related-tools']);
   const out = new Map<number, string>();
   blocks.forEach((b, i) => {
     if (b.type !== 'h2') return;

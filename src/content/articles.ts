@@ -1,3 +1,4 @@
+import { EXTRA_SECTIONS } from './mistakes';
 import type { Article } from './types';
 import { WAVE1A } from './wave1a';
 import { WAVE1B } from './wave1b';
@@ -379,5 +380,8 @@ const MERGED: Record<string, Article> = { ...CORE, ...WAVE1A, ...WAVE1B, ...WAVE
 
 /** All articles, with key takeaways attached where they are kept separately. */
 export const ARTICLES: Record<string, Article> = Object.fromEntries(
-  Object.entries(MERGED).map(([u, a]) => [u, a.keyPoints || !KEY_POINTS[u] ? a : { ...a, keyPoints: KEY_POINTS[u] }]),
+  Object.entries(MERGED).map(([u, a]) => {
+    const withKeys = a.keyPoints || !KEY_POINTS[u] ? a : { ...a, keyPoints: KEY_POINTS[u] };
+    return [u, EXTRA_SECTIONS[u] ? { ...withKeys, blocks: [...withKeys.blocks, ...EXTRA_SECTIONS[u]] } : withKeys];
+  }),
 );

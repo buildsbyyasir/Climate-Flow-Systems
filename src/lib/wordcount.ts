@@ -24,9 +24,11 @@ export function blockWords(blocks: Block[]): number {
   return n;
 }
 
-/** Visible words on a calculator page: heading, description, formula, explanation, example, assumptions, guide and FAQs. */
-export function toolWordCount(t: { h1: string; description: string; formula: string[]; explanation: string; example: string; assumptions: string[]; keyPoints?: string[]; guide?: Block[]; faqs?: { q: string; a: string }[] }): number {
-  return w(t.h1) + w(t.description) + w(t.formula.join(' ')) + w(t.explanation) + w(t.example) + t.assumptions.reduce((s, x) => s + w(x), 0) + (t.keyPoints ?? []).reduce((s, x) => s + w(x), 0) + blockWords(t.guide ?? []) + (t.faqs ?? []).reduce((s, f) => s + w(f.q) + w(f.a), 0);
+/** Visible words on a calculator page: heading, description, steps, formula and legend, hand method, examples, assumptions, limits, guide and FAQs. */
+export function toolWordCount(t: { h1: string; description: string; formula: string[]; explanation: string; example: string; assumptions: string[]; keyPoints?: string[]; guide?: Block[]; faqs?: { q: string; a: string }[]; where?: string; steps?: string[]; handSteps?: string[]; limitations?: string[]; examples?: { title: string; scenario: string }[] }): number {
+  const all = (xs?: string[]) => (xs ?? []).reduce((s, x) => s + w(x), 0);
+  const ex = t.examples?.length ? t.examples.reduce((s, e) => s + w(e.title) + w(e.scenario), 0) : w(t.example);
+  return w(t.h1) + w(t.description) + w(t.formula.join(' ')) + w(t.where) + w(t.explanation) + ex + all(t.assumptions) + all(t.limitations) + all(t.steps) + all(t.handSteps) + all(t.keyPoints) + blockWords(t.guide ?? []) + (t.faqs ?? []).reduce((s, f) => s + w(f.q) + w(f.a), 0);
 }
 
 export const blocksHaveDiagram = (blocks: Block[]) => blocks.some((b) => b.type === 'figure' || b.type === 'process' || b.type === 'bars');

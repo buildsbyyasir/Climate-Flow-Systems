@@ -64,7 +64,7 @@ export const articleLd = (a: { title: string; short?: string; description: strin
 });
 
 /** Calculators are free browser tools: WebApplication, no ratings or offers invented. */
-export const toolLd = (t: { title: string; description: string; path: string }) => ({
+export const toolLd = (t: { title: string; description: string; path: string; reviewed?: string }) => ({
   '@context': 'https://schema.org',
   '@type': 'WebApplication',
   name: t.title,
@@ -73,6 +73,7 @@ export const toolLd = (t: { title: string; description: string; path: string }) 
   applicationCategory: 'EngineeringApplication',
   operatingSystem: 'Any (web browser)',
   isAccessibleForFree: true,
+  ...(t.reviewed ? { dateModified: t.reviewed } : {}),
 });
 
 export const faqLd = (faqs: { q: string; a: string }[]) => ({

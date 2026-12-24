@@ -3,7 +3,7 @@ import type { Block } from '@/content/types';
 import { TOOLS2 } from './tools2';
 
 export type Input =
-  | { id: string; label: string; kind: 'number'; unit?: string; default: number; min?: number; step?: number; help?: string }
+  | { id: string; label: string; kind: 'number'; unit?: string; default: number; min?: number; max?: number; step?: number; help?: string }
   | { id: string; label: string; kind: 'select'; default: string; options: { value: string; label: string }[]; help?: string }
   | { id: string; label: string; kind: 'checkbox'; default: boolean; help?: string };
 
@@ -30,6 +30,13 @@ export type Tool = {
   /** Key takeaways shown under the calculator. */
   keyPoints?: string[];
   faqs?: { q: string; a: string }[];
+  /** Server-only page extras merged in tools.ts from content/tool-extras.ts (see the page standards). */
+  where?: string;
+  handSteps?: string[];
+  steps?: string[];
+  limitations?: string[];
+  reviewed?: string;
+  examples?: { title: string; scenario: string; values: Values; inputs: string[]; result: Result }[];
 };
 
 const n = (v: Values, k: string) => Number(v[k]);
@@ -350,3 +357,51 @@ const BASE_TOOLS: Tool[] = [
 export const CALC_TOOLS: Tool[] = [...BASE_TOOLS, ...TOOLS2];
 export const calcBySlug = (slug: string) => CALC_TOOLS.find((t) => t.slug === slug);
 export const defaults = (t: Tool): Values => Object.fromEntries(t.inputs.map((i) => [i.id, i.default]));
+
+/** Help text that names a method or shape doubles as a visibility rule: the field shows only for that choice. */
+const SHOW_WHEN: Record<string, [string, string]> = {
+  'ACH method': ['method', 'ach'], 'Load method': ['method', 'load'], 'Box or room': ['shape', 'box'], Cylinder: ['shape', 'cylinder'],
+};
+export const isRuleHelp = (help?: string) => Boolean(help && SHOW_WHEN[help]);
+export const visibleInputs = (t: Tool, v: Values) => t.inputs.filter((i) => {
+  const rule = i.help ? SHOW_WHEN[i.help] : undefined;
+  return !rule || !(rule[0] in v) || v[rule[0]] === rule[1];
+});
+
+/** Optional fields say so in their label and may be left blank. */
+export const isOptional = (i: Input) => /\(optional\)/i.test(i.label);
+
+/**
+ * Field-level validation shown next to each input. Quantities that cannot be zero or negative (areas, lengths,
+ * airflow, ratings, prices) must be above zero; temperatures and static pressures may be negative.
+ */
+export function fieldError(i: Input, raw: number | string | boolean | undefined): string | null {
+  if (i.kind !== 'number') return null;
+  const x = Number(raw);
+  if (raw === '' || raw === undefined || Number.isNaN(x)) return isOptional(i) ? null : 'Enter a number.';
+  if (!Number.isFinite(x)) return 'Enter a finite number.';
+  if (i.min !== undefined && x < i.min) return `Must be ${i.min.toLocaleString('en-US')} or more.`;
+  if (i.max !== undefined && x > i.max) return `Must be ${i.max.toLocaleString('en-US')} or less.`;
+  const canBeNegative = /°|in\. w\.c\.$/.test(i.unit ?? '') || i.default <= 0;
+  if (i.min === undefined && !canBeNegative && x <= 0) return 'Must be greater than zero.';
+  return null;
+}
+
+export function validate(t: Tool, v: Values): Record<string, string> {
+  const out: Record<string, string> = {};
+  for (const i of visibleInputs(t, v)) { const e = fieldError(i, v[i.id]); if (e) out[i.id] = e; }
+  return out;
+}
+
+/** Plain-text summary of one calculation: inputs used and every result line. Used by Copy, Print and PDF. */
+export function resultLines(t: Tool, v: Values, r: Result): { inputs: string[]; results: string[] } {
+  const inputs = visibleInputs(t, v).map((i) => {
+    const val = v[i.id];
+    if (i.kind === 'select') return `${i.label}: ${i.options.find((o) => o.value === val)?.label ?? String(val)}`;
+    if (i.kind === 'checkbox') return `${i.label}: ${val ? 'Yes' : 'No'}`;
+    const num = Number(val);
+    return `${i.label}: ${Number.isFinite(num) ? num.toLocaleString('en-US', { maximumFractionDigits: 6 }) : '(blank)'}${i.unit && Number.isFinite(num) ? ` ${i.unit}` : ''}`;
+  });
+  if ('error' in r) return { inputs, results: [r.error] };
+  return { inputs, results: [`${r.primary.label}: ${r.primary.value}${r.primary.unit ? ` ${r.primary.unit}` : ''}`, ...(r.rows ?? []).map((x) => `${x.label}: ${x.value}`), ...(r.note ? [`Note: ${r.note}`] : [])] };
+}

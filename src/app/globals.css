@@ -215,6 +215,22 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 .calc-out dt { color: #c9d5e3; }
 .calc-out dd { margin: 0; font-weight: 600; }
 .calc-out .note { color: #e3eaf2; font-size: 14px; margin: 12px 0 0; }
+.calc-out .calc-inputs-used { color: #c9d5e3; font-size: 12.5px; margin: 14px 0 0; line-height: 1.5; }
+.calc-out .calc-inputs-used span { font-weight: 600; color: #e3eaf2; }
+.calc-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 14px 24px; background: var(--band); border-top: 1px solid var(--line); }
+.calc-btn { font: inherit; font-size: 14px; font-weight: 600; padding: 8px 14px; min-height: 40px; border-radius: 6px; border: 1px solid #b9c4d2; background: #fff; color: var(--navy); cursor: pointer; }
+.calc-btn:hover:not(:disabled) { border-color: var(--teal); color: var(--teal-dark); }
+.calc-btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
+.calc-btn:disabled { opacity: .55; cursor: not-allowed; }
+.calc-status { font-size: 13.5px; color: var(--teal-dark); min-height: 1em; }
+.field.invalid .unit-input { border-color: #b42318; box-shadow: 0 0 0 1px #b42318; }
+.field-err { display: block; color: #b42318; font-size: 13px; font-weight: 600; margin-top: 4px; }
+.ex-table td, .ex-table th { vertical-align: top; }
+.ex-card { border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 18px; margin: 14px 0; background: #fff; }
+.ex-card h3 { margin-top: 0; }
+.ex-card dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 20px; margin: 8px 0; font-size: 14.5px; }
+.ex-card dt { color: var(--muted); } .ex-card dd { margin: 0; font-weight: 600; }
+.reviewed { font-size: 14px; color: var(--muted); }
 
 /* comments */
 .comments { border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; margin-top: 40px; }
@@ -618,6 +634,10 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
   h2, h3 { break-after: avoid; }
   table, figure, .formula, .callout { break-inside: avoid; }
   details { border: 0; } details > summary::after { display: none; }
+  .calc-actions { display: none !important; }
+  .calc-out { background: none !important; color: #000 !important; border-top: 2px solid #000; }
+  .calc-out .label, .calc-out dt, .calc-out .note, .calc-out .calc-inputs-used, .calc-out .calc-inputs-used span { color: #000 !important; }
+  .calc-fields input, .calc-fields select { border: 1px solid #666; }
 }
 .sidebox .here { font-weight: 600; color: var(--ink); }
 /* Links inside running text are underlined, not told apart by color alone (WCAG 1.4.1). */
