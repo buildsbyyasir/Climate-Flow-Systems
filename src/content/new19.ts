@@ -221,7 +221,7 @@ export const NEW19: Record<string, Article> = {
     seoTitle: 'HVAC Air Balancing: How It Works, Steps, Tools and Costs',
     title: 'HVAC Air Balancing: Measuring and Adjusting Room Airflow, Dampers, Tools, Step-by-Step Process, TAB Certification and When You Need It',
     description: 'How HVAC air balancing works: design airflow by room, measuring with flow hoods, adjusting dampers, static pressure, return paths, TAB standards and when to do it.',
-    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Air balancing is the process of measuring how much air each room actually receives from the HVAC system and adjusting it to match what each room needs. Unbalanced systems cause the familiar complaints: hot upstairs bedrooms, cold rooms over garages, drafty registers and whistling returns. In commercial buildings, test-and-balance (TAB) is a formal part of commissioning. In homes, balancing is often skipped but can be one of the most cost-effective comfort fixes. This guide explains design airflow, the tools and steps used to balance a system, the role of static pressure and return paths, and when balancing helps or when the ducts need redesign.',
     keyPoints: [
       'Each room needs airflow in proportion to its heating and cooling load, from a Manual J/Manual D design.',
@@ -334,7 +334,7 @@ export const NEW19: Record<string, Article> = {
       { q: 'How much does air balancing cost?', a: 'Usually a few hours of skilled labor; costs vary by region and system size.' },
     ],
     references: ['ACCA Manual D, Residential Duct Systems', 'ACCA Standard 5, HVAC Quality Installation Specification', 'NEBB Procedural Standards for TAB', 'AABC National Standards for Total System Balance', 'ASHRAE Handbook — HVAC Applications, Testing, Adjusting and Balancing'],
-    related: [{ href: '/airflow-ducts/air-distribution/hvac-registers', label: 'Floor Registers and HVAC Registers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
+    related: [{ href: '/airflow-ducts/air-distribution/hvac-dampers', label: 'HVAC Dampers' }, { href: '/airflow-ducts/air-distribution/hvac-registers', label: 'Floor Registers and HVAC Registers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/airflow-ducts/air-distribution/inline-duct-fans', label: 'Inline Duct Fans' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/ventilation/fundamentals/why-does-hot-air-rise', label: 'Why Does Warm Air Rise?' }],
   },
 
   '/heating-cooling/air-conditioners/evaporative-cooler': {

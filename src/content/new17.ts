@@ -104,7 +104,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'HVAC Zoning Systems: How They Work, Costs, Pros and Cons',
     title: 'HVAC Zoning Systems: Dampers, Thermostats and Control Panels, When Zoning Helps, Design Pitfalls, Energy Savings and Alternatives',
     description: 'How HVAC zoning works: motorized dampers, zone thermostats and control panels, bypass and static pressure, variable-speed equipment, savings and alternatives.',
-    badge: 'Engineering Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A single thermostat controlling a whole house assumes every room needs the same heating or cooling at the same time. In real homes, upstairs bedrooms overheat in summer, sunny rooms warm up in the afternoon, and basements stay cool. Zoning divides one ducted system into areas, each with its own thermostat, using motorized dampers to send air where it is needed. Done well, zoning improves comfort and can save energy; done poorly, it creates noise, high static pressure and equipment problems. This guide explains how zoning works, which homes benefit, design rules for dampers and airflow, the role of variable-speed equipment, realistic savings and alternatives.',
     keyPoints: [
       'Zoning uses motorized dampers, zone thermostats and a control panel to send air to the areas calling for heating or cooling.',
@@ -217,7 +217,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'Is a mini-split better than zoning?', a: 'For one problem room, often; for whole-house control with good ducts, zoning can work well.' },
     ],
     references: ['Center for Energy and Environment, Energy Savings from Residential Zoned Air Distribution Systems', 'ACCA Manual Zr, Residential Zoning', 'US DOE, Guide to Home Heating and Cooling (zoning section)', 'Manufacturer zoning installation guides'],
-    related: [{ href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }, { href: '/heating-cooling/boilers-radiant/zone-valves', label: 'Boiler Zone Valves' }],
+    related: [{ href: '/airflow-ducts/air-distribution/hvac-dampers', label: 'HVAC Dampers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }, { href: '/heating-cooling/boilers-radiant/zone-valves', label: 'Boiler Zone Valves' }],
   },
 
   '/heating-cooling/hvac-basics/types-of-hvac-systems': {

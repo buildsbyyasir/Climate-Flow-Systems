@@ -315,7 +315,7 @@ export const NEW13: Record<string, Article> = {
     seoTitle: 'AC Blowing Warm or Hot Air? 12 Causes and How to Fix Them',
     title: 'AC Blowing Warm or Hot Air: Causes From Thermostat Settings to Refrigerant Leaks, Step-by-Step Checks and When to Call a Technician',
     description: 'Why your AC is blowing warm air: thermostat and fan settings, dirty filters, tripped breakers, outdoor unit faults, frozen coils, refrigerant leaks and duct leaks.',
-    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Warm air from the vents when the air conditioner is supposed to be cooling is one of the most common summer complaints. Sometimes the fix is as simple as a thermostat set to “fan on” or a tripped breaker for the outdoor unit. Other times it points to a dirty coil, a failed capacitor, a frozen evaporator or a refrigerant leak that needs a technician. This guide walks through the causes in a logical order, explains what you can safely check yourself, how to measure the temperature drop across the system, and which symptoms mean you should turn the system off and call a professional.',
     keyPoints: [
       'Start with the thermostat: Cool mode, setpoint below room temperature, and fan set to Auto rather than On.',
@@ -410,7 +410,7 @@ export const NEW13: Record<string, Article> = {
       { q: 'Is it normal for the AC to blow warm air right after it turns on?', a: 'For the first minute or two, yes: air that sat in ducts in a hot attic or garage comes out first, and the indoor coil needs a moment to get cold. If the air is still warm after about 10 minutes of running, work through the checks above.' },
     ],
     references: ['US DOE Energy Saver, Maintaining your air conditioner', 'ENERGY STAR, HVAC maintenance checklist', 'US EPA, Section 608 refrigerant management', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer service literature'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-wont-turn-off', label: 'AC Won’t Turn Off' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condensers' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }],
   },
 
   '/indoor-air-quality/air-purifiers/cadr-room-size': {

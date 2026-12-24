@@ -515,7 +515,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'Can low refrigerant stop a heat pump from heating?', a: 'Yes; it reduces capacity and can cause icing.' },
     ],
     references: ['US DOE Energy Saver, Air-Source Heat Pumps', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer heat pump service manuals'],
-    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valves' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/heating-cooling/heat-pumps/coefficient-of-performance', label: 'Coefficient of Performance' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-making-noise', label: 'Heat Pump Making Noise' }, { href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valves' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/heating-cooling/heat-pumps/coefficient-of-performance', label: 'Coefficient of Performance' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }],
   },
 
   '/heating-cooling/mini-splits/mini-split-installation-guide': {

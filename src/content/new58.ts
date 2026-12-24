@@ -8,7 +8,7 @@ export const NEW58: Record<string, Article> = {
     seoTitle: 'Condensate Pump: How It Works, Sizing, Code Rules and Fixes',
     title: 'Condensate Pumps for AC, Furnaces and Mini-Splits: How They Work, Choosing Lift and Flow, Safety Switches and Code Rules, and Fixing a Pump That Fails',
     description: 'How an HVAC condensate pump works, when one is needed, choosing lift and flow, safety switch and code rules for attics and crawl spaces, and troubleshooting.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'An air conditioner, heat pump, dehumidifier or high-efficiency furnace makes water, and that water has to go somewhere. Where a drain line can slope downhill to a floor drain or outdoors, gravity does the job. Where it cannot, for example a furnace in a basement below the sewer line or an air handler with no route to fall, a condensate pump collects the water in a small reservoir and pushes it up and out. This guide explains how condensate pumps work, how to choose one by lift and flow, the safety switch that codes require in attics and crawl spaces, and how to fix the usual failures before they flood a ceiling.',
     keyPoints: [
       'A condensate pump is used when a gravity drain is impractical: a float in a small tank starts the pump and stops it when the water is gone.',
@@ -71,14 +71,14 @@ export const NEW58: Record<string, Article> = {
       { q: 'Can a furnace and air conditioner share a condensate pump?', a: 'Often yes, if the pump is listed for acidic condensing-furnace water and has enough capacity. Follow both manufacturers’ instructions and local code.' },
     ],
     references: ['International Code Council, Plumbing Code Essentials: condensate pumps in uninhabitable spaces', 'International Mechanical Code (2021/2024), Section 307 Condensate Disposal', 'North Carolina Office of State Fire Marshal, code interpretation on condensate pumps in crawl spaces', 'US DOE Building America Solution Center, Condensing HVAC has corrosion-resistant condensate drain pan', 'Family Handyman, Condensate Pump Installation and Repair', 'Manufacturer and retailer data for Little Giant and EZ-FLO condensate pumps'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/maintenance/drain-pans', label: 'Drain Pans' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }],
+    related: [{ href: '/hvac-equipment/controls/ac-float-switch', label: 'AC Float Switch' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/maintenance/drain-pans', label: 'Drain Pans' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }],
   },
 
   '/hvac-equipment/controls/ac-contactor': {
     seoTitle: 'AC Contactor: How It Works, Signs It Is Bad, Testing, Replacing',
     title: 'AC Contactor Explained: How the 24-Volt Coil Switches the Compressor and Fan, Single- vs Double-Pole Contactors, Signs of Failure, Testing and Replacement',
     description: 'How an AC contactor uses a 24-volt coil to switch the compressor and fan, single- vs double-pole designs, pitted contacts, chattering, testing and safe replacement.',
-    badge: 'Equipment Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'The contactor is the heavy-duty switch inside an air conditioner or heat pump outdoor unit. When the thermostat calls for cooling, a small 24-volt signal energises the contactor’s coil, which pulls its contacts closed and sends 240 volts to the compressor and condenser fan. It opens and closes on every cycle, and each time its contacts carry a large starting current. That makes the contactor one of the most common outdoor unit failures. This guide explains how a contactor works, the single- and double-pole types, what failure looks like, how technicians test one, and how it is replaced safely.',
     keyPoints: [
       'A contactor is an electrically operated switch: a 24 V coil, powered by the thermostat’s cooling call, closes contacts that switch 240 V to the compressor and fan.',
@@ -147,14 +147,14 @@ export const NEW58: Record<string, Article> = {
       { q: 'What is the difference between single-pole and double-pole contactors?', a: 'A single-pole contactor switches one leg of the 240-volt supply and leaves the other connected; a double-pole contactor switches both. Replace with the same type the equipment uses.' },
     ],
     references: ['ABB, HVAC contactor application notes (chattering and arcing)', 'Contactor (electrical switch) general reference', 'InspectandTest, AC Contactor: Pitted Contacts, Buzzing and Replacement', 'High Performance HVAC, Compressor contactors for air conditioners', 'Equipment manufacturers’ wiring diagrams and service literature'],
-    related: [{ href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/hvac-wiring-diagram', label: 'HVAC Wiring Diagrams' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-wont-turn-off', label: 'AC Won’t Turn Off' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/hvac-wiring-diagram', label: 'HVAC Wiring Diagrams' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-making-noise': {
     seoTitle: 'AC Making Noise: What Buzzing, Banging and Hissing Mean',
     title: 'AC Unit Making Noise? What Buzzing, Humming, Clicking, Hissing, Banging, Rattling, Squealing and Whistling Mean, Which Are Normal and Which Need a Technician',
     description: 'What each air conditioner noise means: buzzing, humming, clicking, hissing, bubbling, banging, rattling, squealing, screaming and whistling, and when to shut it off.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Air conditioners are never silent. A compressor hums, fans whoosh, relays click and refrigerant gurgles as pressures settle. The skill is telling normal sounds from the ones that warn of a failing part. A new buzz, bang or squeal is often the first and cheapest warning you get. This guide goes through the common air conditioner noises, where each one usually comes from, which ones are normal, which you can check yourself and which mean you should shut the system off and call a technician.',
     keyPoints: [
       'Normal: a steady hum, airflow, a click at start and stop, a brief whoosh or gurgle as pressures equalise.',
@@ -213,14 +213,14 @@ export const NEW58: Record<string, Article> = {
       { q: 'How can I make my AC quieter?', a: 'Keep it maintained, choose a variable-speed or two-stage unit with a low AHRI 270 sound rating when replacing, place it away from windows, and use a solid pad and vibration isolation.' },
     ],
     references: ['HVAC.com, Common Causes and Solutions for a Loud AC', 'One Hour Heating & Air Conditioning, why your AC is making noise', 'Aire Serv, AC sounds to be aware of', 'American Home Shield, What AC noises mean', 'InspectAPedia, HVAC noise descriptions', 'AHRI Standard 270, Sound Performance Rating of Outdoor Unitary Equipment'],
-    related: [{ href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/hvac-equipment/instruments/refrigerant-leak-detector', label: 'Refrigerant Leak Detectors' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-making-noise', label: 'Heat Pump Making Noise' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/coils-refrigerant/condenser-fan-motor', label: 'Condenser Fan Motor' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/hvac-equipment/instruments/refrigerant-leak-detector', label: 'Refrigerant Leak Detectors' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-breaker-tripping': {
     seoTitle: 'AC Breaker Keeps Tripping: Causes, Safe Checks and Fixes',
     title: 'AC Breaker Keeps Tripping: Why Air Conditioners Trip Breakers, What the Nameplate Says About Breaker Size, Safe Checks and When to Call an Electrician or Technician',
     description: 'Why an air conditioner trips its breaker: dirty filters and coils, failing capacitors, hard-starting or grounded compressors, loose wiring and wrong breaker sizes.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A circuit breaker trips when it senses more current than the circuit is designed to carry, or a fault to ground. When the breaker for an air conditioner or heat pump keeps tripping, the breaker is usually doing its job and something in the system is drawing too much current. Resetting it over and over can turn a repairable problem into a burnt compressor or a fire. This guide explains how air conditioner circuits are sized, the common reasons they trip, how to tell an instant trip from a delayed one, what you can safely check, and what to leave to professionals.',
     keyPoints: [
       'A breaker that trips repeatedly is warning of excess current or a fault. Reset it once; if it trips again, leave it off and call for service.',
@@ -280,14 +280,14 @@ export const NEW58: Record<string, Article> = {
       { q: 'What size breaker does my AC need?', a: 'The nameplate on the outdoor unit lists the minimum circuit ampacity for the wire and the maximum fuse or breaker size. An electrician sizes the circuit from those numbers under NEC Article 440.' },
     ],
     references: ['NFPA 70, National Electrical Code, Article 440 (air-conditioning and refrigerating equipment)', 'IAEI Magazine, Overcurrent protection for air conditioning and refrigeration equipment and Air conditioning equipment installations', 'North Carolina Office of State Fire Marshal, code interpretation on NEC 440.6 nameplate ratings', 'EC&M, Properly sizing conductors and protective devices for A/C and refrigeration equipment', 'HVAC.com, Why does my AC circuit breaker keep tripping?'],
-    related: [{ href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }],
+    related: [{ href: '/hvac-equipment/controls/ac-disconnect', label: 'AC Disconnect Box' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }],
   },
 
   '/hvac-equipment/controls/thermostat-not-working': {
     seoTitle: 'Thermostat Not Working: Blank Screen, No Heat or AC, Fixes',
     title: 'Thermostat Not Working? How to Fix a Blank Screen, a Thermostat That Will Not Turn On the Heat or AC, Wrong Temperature Readings and Short Cycling',
     description: 'Fix a thermostat that is blank or not working: batteries, breaker, furnace door switch, float switch, blown board fuse, C wire, settings, delays and wrong readings.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'When the heat or air conditioning stops, the thermostat is the first thing people look at, and it is often where the clue is. A blank screen usually means the thermostat has lost its 24-volt power, which points to the furnace or air handler rather than the thermostat itself. A thermostat that is on but will not start the system usually has a setting, delay or wiring problem. This guide walks through each kind of thermostat failure in the order a technician would check it, from batteries and breakers to float switches, control board fuses, C wires, configuration and placement.',
     keyPoints: [
       'Most hardwired and smart thermostats run on 24 V AC from the furnace or air handler transformer, between the R and C wires.',
@@ -341,6 +341,6 @@ export const NEW58: Record<string, Article> = {
       { q: 'Do smart thermostats need a C wire?', a: 'Most work best with one. Without it some models power steal, which can cause clicking, cycling or blank screens on some systems.' },
     ],
     references: ['Lennox, No power to thermostat', 'Honeywell Home (Resideo), cycle rate support articles and TH-series installation guides', 'Trane, Thermostat not working troubleshooting', 'HVAC.com, Why is my thermostat’s screen blank?', 'ecobee support guidance as summarised by Asurion, ecobee thermostat not turning on'],
-    related: [{ href: '/hvac-equipment/controls/thermostat-wiring', label: 'Thermostat Wiring' }, { href: '/hvac-equipment/controls/smart-thermostat', label: 'Smart Thermostats' }, { href: '/hvac-equipment/controls/thermostat-settings', label: 'Thermostat Settings' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-equipment/controls/thermostat-replacement', label: 'Thermostat Replacement' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-not-turning-on', label: 'AC Not Turning On' }, { href: '/hvac-equipment/controls/thermostat-wiring', label: 'Thermostat Wiring' }, { href: '/hvac-equipment/controls/smart-thermostat', label: 'Smart Thermostats' }, { href: '/hvac-equipment/controls/thermostat-settings', label: 'Thermostat Settings' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-equipment/controls/thermostat-replacement', label: 'Thermostat Replacement' }],
   },
 };

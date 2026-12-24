@@ -86,7 +86,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'Why Does My AC Smell? Musty, Burning, Rotten Egg and More',
     title: 'Why Does My AC Smell? What Musty, Dirty Sock, Burning, Rotten Egg, Sewage, Exhaust and Chemical Smells Mean, and Which Ones Mean Turn It Off Now',
     description: 'What AC smells mean: musty and dirty sock smells from coil bacteria, burning dust or electrical odours, rotten egg gas leaks, sewer gas, exhaust and chemical smells.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'An air conditioner moves a lot of air past a cold, wet coil, through a drain pan and along ducts, so it can pick up and spread odours from inside the system or from elsewhere in the house. Most AC smells are unpleasant but harmless and come from moisture and microbial growth. A few are warnings: a burning electrical smell can come before a fire, and a rotten egg smell in a home with gas appliances can mean a gas leak. This guide explains the common AC smells, their usual sources, what you can safely do and when to turn the system off and call for help.',
     keyPoints: [
       'Carrier says the most common cause of AC smells is mold, mildew or bacteria on the evaporator coil or in the condensate drain line.',
@@ -141,7 +141,7 @@ export const NEW60: Record<string, Article> = {
       { q: 'Does refrigerant have a smell?', a: 'Modern refrigerants have little odour, so smell is not a reliable leak test. Some leaks are described as producing a sweet or chemical smell; a technician should check.' },
     ],
     references: ['Carrier, Why does my AC smell?', 'Trane, Does your air conditioner smell? Here’s what it means', 'Lennox, Mini-split smells', 'Daikin, Why your AC smells bad when you first turn it on', 'HVAC.com, What is dirty sock syndrome? and identifying common AC smells', 'ACHR News, Maintenance kicks dirty sock syndrome'],
-    related: [{ href: '/indoor-air-quality/pollutants/musty-smell', label: 'Musty Smell' }, { href: '/hvac-troubleshooting/ac-problems/mold-in-ac-unit', label: 'Mold in AC Unit' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-burning-smell', label: 'Furnace Burning Smell' }, { href: '/indoor-air-quality/pollutants/musty-smell', label: 'Musty Smell' }, { href: '/hvac-troubleshooting/ac-problems/mold-in-ac-unit', label: 'Mold in AC Unit' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/indoor-air-quality/gas-safety/gas-leak-detectors', label: 'Gas Leak Detectors' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-refrigerant-leak': {
@@ -310,7 +310,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'AC Leaking Water Inside: Causes, Fixes and Prevention',
     title: 'AC Leaking Water Inside the House? Clogged Drains, Frozen Coils, Cracked Pans, Dry Traps, Condensate Pumps and Sweating Ducts, and How to Stop Each Leak',
     description: 'Why an air conditioner leaks water indoors: clogged drain lines, frozen coils, cracked pans, missing traps, failed pumps, sweating ducts and mini-split drains.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'An air conditioner removes water from the air every hour it runs: a typical 3-ton system can condense roughly a gallon an hour on a humid day, and many gallons over a day. That water is supposed to drip into a drain pan and leave through a drain line, sometimes with a pump. When any part of that path fails, water ends up on the floor, in the ceiling or inside the furnace. An air conditioner leaking water indoors is one of the most common summer service calls, and the causes range from a slime-clogged drain line to a frozen coil from low refrigerant. This guide explains how condensate is handled, each common cause of indoor leaks, what you can check and fix safely, and how codes protect ceilings from overflow.',
     keyPoints: [
       'Indoor AC leaks are almost always condensate: water the coil removes from the air that is not draining away.',
@@ -374,6 +374,6 @@ export const NEW60: Record<string, Article> = {
       { q: 'Why is my mini split leaking water?', a: 'Usually a clogged or kinked drain hose, a head that is not level, or dirty filters and coil causing icing.' },
     ],
     references: ['International Code Council, Plumbing Code Essentials: auxiliary drain pans and condensate pumps', 'International Mechanical Code and International Residential Code, condensate disposal provisions', 'Carrier, How to fix a refrigerant leak (frozen coils)', 'Manufacturers’ air handler installation instructions (trap requirements)'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/maintenance/drain-pans', label: 'Drain Pans' }, { href: '/hvac-equipment/pumps-piping/condensate-pump', label: 'Condensate Pumps' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }],
+    related: [{ href: '/hvac-equipment/controls/ac-float-switch', label: 'AC Float Switch' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/maintenance/drain-pans', label: 'Drain Pans' }, { href: '/hvac-equipment/pumps-piping/condensate-pump', label: 'Condensate Pumps' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/airflow-ducts/duct-care/duct-insulation', label: 'Duct Insulation' }],
   },
 };

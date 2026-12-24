@@ -373,3 +373,12 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Also corrected the condensate pump page’s water-volume sentence to a computed figure (about 8.5 lb, roughly one gallon, per hour for a 3-ton system at 9,000 Btu/h latent load).
 - Inbound related links added on 15 existing pages; new anchor phrases (the existing "start capacitor" anchor stays with the capacitor page).
 - Regression: 75 tests, typecheck, lint, build; registry has no keyword on two pages; every new keyword appears on its page.
+
+## 2026-12-24 — Batch 61 (10 new troubleshooting, controls and airflow pages, competitor-gap topics)
+- New pages: AC float switch, thermostat C wire, AC disconnect (controls); furnace control board, furnace burning smell, furnace pilot light (heating problems); AC won’t turn off, AC not turning on (AC problems); heat pump making noise (heat pumps); HVAC dampers (air distribution).
+- Topic source: competitor-gap review (manufacturer, code and major HVAC sites cover each; this site did not have a dedicated page). Search volume and KD not measured (registry volume 0, kd null, source "gap").
+- Each page 1,800+ words with a process or bar diagram, tables, key-point and safety callouts, FAQs, references and an engineering photo (10 FLUX images).
+- Notable content: IMC 307.2.3 / IRC M1411.3.1 overflow-protection methods and a computed pan fill-time table; Bryant and White-Rodgers board timings and the 40 VA ÷ 24 V fuse arithmetic; Google Nest C-wire and Power Connector requirements with 18 AWG voltage-drop math; AHRI 270 sound power vs pressure with a computed distance chart; furnace temperature-rise vs airflow table; Manual S runtime illustration and daily running cost at 18.2 ¢/kWh; thermocouple millivolt tests and HUD pilot gas use (72 therms/yr); AMCA 511 leakage classes, WA/IECC damper limits, UL 555/555S and NFPA 80/105 test intervals; NEC 440.14 within-sight rule and MCA/MOCP/115% disconnect sizing example.
+- Anchors: "float switch" moved from the clogged drain page and "C wire"/"common wire" moved from the thermostat wiring page to the new dedicated pages.
+- Inbound related links added on 24 existing pages.
+- Regression: 75 tests, typecheck, lint, build; 541 pages crawled, 0 non-200, 0 broken links; registry has no keyword on two pages; every new keyword appears on its page; mobile width 390 on all new pages.

@@ -8,7 +8,7 @@ export const NEW59: Record<string, Article> = {
     seoTitle: 'Furnace Pressure Switch: How It Works, Why It Trips, Testing',
     title: 'Furnace Pressure Switch Explained: How It Proves Draft, Why It Stays Open or Opens During a Run, Manometer Testing and the Condensate Problems Behind Most Faults',
     description: 'How a furnace pressure switch proves the inducer’s draft, why it stays open or trips mid-cycle, how technicians test it with a manometer and what to fix first.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'Before a gas furnace with a draft inducer is allowed to light, it has to prove that combustion gases have a clear path out of the house. That proof comes from the pressure switch: a small round switch connected by a rubber hose to the inducer or the heat exchanger’s collector box. If the switch does not see enough suction, the furnace will not light. A pressure switch fault is one of the most common furnace error codes, and in most cases the switch is reporting a real problem rather than failing itself. This guide explains how the switch works, what makes it stay open or open during a run, how it is tested, and the order in which technicians check the vent, inducer, hoses and condensate system.',
     keyPoints: [
       'The pressure switch proves the draft inducer is moving enough air to vent combustion gases; without that proof the furnace will not light.',
@@ -67,14 +67,14 @@ export const NEW59: Record<string, Article> = {
       { q: 'How much does a furnace pressure switch cost?', a: 'The switch is a modest part, but the visit should include finding why it opened. Most faults are caused by venting, hoses or condensate, not the switch.' },
     ],
     references: ['Ferguson, Furnace pressure switch troubleshooting guide', 'HVACR School, Properly diagnosing a gas furnace pressure switch', 'InspectandTest, Furnace pressure switch guide', 'Carrier 58MVP service manual, pressure switch troubleshooting chart', 'Bryant 355MAV installation manual, pressure switch make and break points', 'AC Direct, Furnace pressure switch'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-inducer-motor', label: 'Furnace Inducer Motor' }, { href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }, { href: '/hvac-troubleshooting/heating-problems/furnace-inducer-motor', label: 'Furnace Inducer Motor' }, { href: '/hvac-equipment/controls/ac-pressure-switch', label: 'AC Pressure Switches' }, { href: '/heating-cooling/furnaces/high-efficiency-furnace', label: 'High-Efficiency Furnaces' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }],
   },
 
   '/hvac-equipment/controls/furnace-gas-valve': {
     seoTitle: 'Furnace Gas Valve: How It Works, Pressures, Testing, Replacement',
     title: 'Furnace Gas Valve Explained: How the 24-Volt Valve and Regulator Work, Single- and Two-Stage Valves, Inlet and Manifold Pressures, Signs of Failure and Safe Replacement',
     description: 'How a furnace gas valve opens on 24 V and regulates manifold pressure, typical natural gas and propane pressures, signs of failure and why only pros adjust it.',
-    badge: 'Equipment Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'The gas valve is the part of a furnace that lets gas flow to the burners, and only when every safety check has been passed. It is both a switch and a pressure regulator: a 24-volt signal from the control board opens it, and an internal regulator holds the gas pressure at the burners steady so the furnace fires at its rated input. Because it controls fuel, the gas valve is one of the few furnace parts homeowners should never adjust. This guide explains how gas valves work, the single-stage, two-stage and modulating types, the inlet and manifold pressures technicians measure, what a failing valve looks like and what a replacement involves.',
     keyPoints: [
       'The gas valve opens on a 24 V signal from the control board after the safeties and ignition steps, and closes the instant the signal stops.',
@@ -130,7 +130,7 @@ export const NEW59: Record<string, Article> = {
       { q: 'Why does my furnace go bang when it lights?', a: 'Delayed ignition: gas collects before lighting. Causes include dirty burners, a poorly positioned igniter, low gas pressure or a slow valve. Turn it off and call a technician.' },
     ],
     references: ['Rheem, two-stage gas valve set-up instructions', 'Trane Support, gas pressures for staged gas units; how to set the gas pressure on a gas valve', 'York, furnace installation manuals (manifold pressures by altitude, LP conversion)', 'Lennox, two-stage gas valve adjustment', 'Amana and Goodman installation manuals (inlet pressure minimums, modulating ignition rate)', 'Bryant installation manual (maximum inlet pressure)', 'Montana State University Extension, weatherization heating worksheet (typical gas pressures)'],
-    related: [{ href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/hvac-equipment/pumps-piping/gas-sediment-trap', label: 'Gas Sediment Traps' }, { href: '/hvac-troubleshooting/heating-problems/furnace-igniter', label: 'Furnace Igniter' }, { href: '/hvac-equipment/instruments/combustion-analysis', label: 'Combustion Analysis' }, { href: '/hvac-troubleshooting/heating-problems/furnace-making-noise', label: 'Furnace Making Noise' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-pilot-light', label: 'Furnace Pilot Light' }, { href: '/hvac-equipment/instruments/manometer', label: 'Manometers' }, { href: '/hvac-equipment/pumps-piping/gas-sediment-trap', label: 'Gas Sediment Traps' }, { href: '/hvac-troubleshooting/heating-problems/furnace-igniter', label: 'Furnace Igniter' }, { href: '/hvac-equipment/instruments/combustion-analysis', label: 'Combustion Analysis' }, { href: '/hvac-troubleshooting/heating-problems/furnace-making-noise', label: 'Furnace Making Noise' }],
   },
 
   '/hvac-troubleshooting/heating-problems/furnace-making-noise': {
@@ -279,7 +279,7 @@ export const NEW59: Record<string, Article> = {
     seoTitle: 'Furnace Blinking Light Codes: How to Read and Fix Them',
     title: 'Furnace Blinking Light Codes: How to Read the Status LED, What Common Codes Mean on Carrier, Goodman and Other Furnaces, Lockouts and Safe Resets',
     description: 'How to read a furnace’s blinking status light, what common codes mean (limit, pressure switch, ignition, flame sense), lockout timers and when a reset is safe.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Most gas furnaces built in the last few decades have a small LED on the control board that blinks to report what the furnace is doing, and why it stopped. The light shows through a small window in the blower door. Reading these furnace error codes correctly can save a service call or at least tell the technician exactly where to start. The catch is that codes are not universal: four flashes mean one thing on one brand and something else on another. This guide explains how to read status codes, the families of faults they report, examples from common brands, how lockouts and resets work, and when not to reset.',
     keyPoints: [
       'Count the flashes between pauses and match the count to the chart on the inside of the furnace door; codes differ by brand and model.',
@@ -347,6 +347,6 @@ export const NEW59: Record<string, Article> = {
       { q: 'Should I keep resetting my furnace?', a: 'No. Repeated faults mean the cause is still there. Repeated resets add wear and can be unsafe, especially with limit, rollout or ignition codes.' },
     ],
     references: ['Carrier and Bryant furnace service manuals (status codes 13, 14, 33, 34 and status code recall)', 'InspectAPedia, Amana and Goodman status light flash fault codes', 'Filterbuy, Furnace blinking light codes by brand (cross-brand comparison)', 'Furnace manufacturers’ door labels and installation manuals'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/hvac-troubleshooting/heating-problems/furnace-pressure-switch', label: 'Furnace Pressure Switch' }, { href: '/hvac-troubleshooting/heating-problems/furnace-flame-sensor', label: 'Furnace Flame Sensor' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-control-board', label: 'Furnace Control Board' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/hvac-troubleshooting/heating-problems/furnace-pressure-switch', label: 'Furnace Pressure Switch' }, { href: '/hvac-troubleshooting/heating-problems/furnace-flame-sensor', label: 'Furnace Flame Sensor' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }],
   },
 };

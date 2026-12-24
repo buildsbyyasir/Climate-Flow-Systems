@@ -301,7 +301,7 @@ export const NEW57: Record<string, Article> = {
     seoTitle: 'Heat Pump Defrost Cycle: How It Works and When Ice Is a Problem',
     title: 'Heat Pump Defrost Cycle Explained: Why Outdoor Coils Frost, How Demand and Time-Temperature Defrost Work, What Is Normal and When Ice Means a Problem',
     description: 'Why a heat pump’s outdoor coil frosts, how demand and time-temperature defrost work, normal defrost timing and steam, and when ice needs a technician.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'In winter, a heat pump’s outdoor coil runs colder than the outdoor air, and moisture from that air freezes onto the fins. Frost is normal; it is simply what happens when you pull heat out of cold, damp air. To keep the coil working, the heat pump periodically runs a defrost cycle: it briefly reverses into cooling mode, sends hot refrigerant to the outdoor coil and melts the ice. This guide explains why frost forms, how time-temperature and demand defrost controls decide when to defrost, what a normal defrost looks and sounds like, and the signs that ice means something is wrong.',
     keyPoints: [
       'Frost forms because the outdoor coil runs colder than the air and often below 32°F, even when the air is above freezing.',
@@ -363,6 +363,6 @@ export const NEW57: Record<string, Article> = {
       { q: 'Should I pour hot water on a frozen heat pump?', a: 'Do not use tools or very hot water. Turn the system to emergency heat and call a technician. Some sources suggest running a garden hose over the unit to melt ice temporarily, but the underlying fault still needs repair.' },
     ],
     references: ['Lennox, Defrost cycle on my heat pump', 'Trane, What is a heat pump defrost cycle?', 'Trane Support, Odyssey Symbio 700 Demand Defrost', 'HVACR School, Heat pump defrost troubleshooting tips', 'HVAC.com, What is heat pump defrost mode?', 'InterNACHI, Defrost cycle on a heat pump', 'ACHR News, BTU Buddy 178: Frozen heat pump', 'Amana ASXC16 service manual (defrost timing)'],
-    related: [{ href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valve' }, { href: '/heating-cooling/heat-pumps/cold-climate-heat-pump', label: 'Cold-Climate Heat Pumps' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-making-noise', label: 'Heat Pump Making Noise' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valve' }, { href: '/heating-cooling/heat-pumps/cold-climate-heat-pump', label: 'Cold-Climate Heat Pumps' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }],
   },
 };
