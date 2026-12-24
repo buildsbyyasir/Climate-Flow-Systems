@@ -8,7 +8,7 @@ export const NEW2: Record<string, Article> = {
     seoTitle: 'Home Heating and Cooling Systems: Types, Costs, Choosing',
     title: 'Residential Heating and Cooling Systems: Every Common Type Compared, and How to Choose for Your Home',
     description: 'Home heating and cooling systems compared: furnaces, heat pumps, central AC, mini-splits, boilers and room units, how each works, US fuel shares, how to choose.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 13, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'Most homes combine a heating system and a cooling system, sometimes in a single piece of equipment. The choices — furnace or heat pump, ducted or ductless, gas or electric — affect comfort, running costs, indoor air quality and how the house is renovated for decades. This guide explains each common residential system in plain engineering terms, shows how US homes actually heat and cool today, and gives a practical way to choose for a new home, a replacement or an addition.',
     keyPoints: [
       'Heating systems either burn fuel (furnaces, boilers), use electric resistance, or move heat (heat pumps); cooling systems almost all use the refrigeration cycle.',
@@ -128,7 +128,7 @@ export const NEW2: Record<string, Article> = {
       { q: 'What size system do I need?', a: 'One sized from a Manual J load calculation, not from square footage or the old unit’s size.' },
     ],
     references: ['US EIA, 2020 Residential Energy Consumption Survey (RECS) state space heating fuels and housing characteristics', 'US EIA, Today in Energy: electricity share of main heating fuel (American Community Survey data)', 'US DOE Energy Saver, heating and cooling', 'ACCA Manual J, S and D', 'ASHRAE Standard 62.2'],
-    related: [{ href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
+    related: [{ href: '/heating-cooling/boilers-radiant/hydronic-heating', label: 'Hydronic Heating' }, { href: '/heating-cooling/hvac-basics/what-is-hvac', label: 'What Is HVAC?' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
   },
 
   '/heating-cooling/sizing-costs/furnace-replacement-cost': {
