@@ -374,7 +374,7 @@ export const NEW4: Record<string, Article> = {
     seoTitle: 'Furnace Not Working? Step-by-Step Troubleshooting Guide',
     title: 'Furnace Not Working: A Safe, Step-by-Step Diagnosis From Thermostat to Flame Sensor, With Blink Codes Explained',
     description: 'Furnace not heating? Safe step-by-step checks: thermostat, power, filter, blink codes, pressure switch, igniter, flame sensor, limit switch and when to call a pro.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 13, comments: true,
     intro: 'When a furnace stops heating, the cause is often simple: a thermostat setting, a tripped switch, a clogged filter or a blocked vent. Modern gas furnaces run a fixed sequence of checks before they light, and the control board usually reports where that sequence stopped with a blinking light. This guide walks through the sequence, the safe checks a homeowner can make, how to read blink codes, and the faults — gas, combustion and electrical — that belong to a licensed technician.',
     keyPoints: [
       'If you smell gas, leave the house and call the gas utility or 911 from outside; if a CO alarm sounds, get out and call for help.',
@@ -491,6 +491,6 @@ export const NEW4: Record<string, Article> = {
       { q: 'How do I reset my furnace?', a: 'Turn power off for about 30 seconds and back on; if it locks out again, the cause still needs fixing.' },
     ],
     references: ['Manufacturer service manuals and diagnostic code charts (e.g., Goodman/Amana, Rheem, Trane)', 'Trane, Furnace Light Blinking — What It Means', 'US DOE Energy Saver, Furnaces and Boilers', 'US CPSC, carbon monoxide safety guidance', 'National Fuel Gas Code (NFPA 54) for venting requirements'],
-    related: [{ href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/heating-cooling/sizing-costs/furnace-replacement-cost', label: 'Furnace Replacement Cost' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-flame-sensor', label: 'Furnace Flame Sensor' }, { href: '/hvac-troubleshooting/heating-problems/furnace-igniter', label: 'Furnace Igniter' }, { href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/heating-cooling/furnaces/furnace-types', label: 'Furnace Types' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-detectors', label: 'Carbon Monoxide Detectors' }, { href: '/heating-cooling/sizing-costs/furnace-replacement-cost', label: 'Furnace Replacement Cost' }, { href: '/hvac-troubleshooting/maintenance/how-to-change-air-filter', label: 'How to Change an Air Filter' }, { href: '/hvac-troubleshooting/heating-problems/furnace-leaking-water', label: 'Furnace Leaking Water' }],
   },
 };

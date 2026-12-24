@@ -403,7 +403,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'Heat Pump Not Heating? Causes and Step-by-Step Fixes',
     title: 'Heat Pump Not Heating: Thermostat Settings, Defrost, Frozen Coils, Reversing Valve, Low Refrigerant, Backup Heat and When to Call',
     description: 'Why a heat pump is not heating: thermostat and O/B settings, normal defrost, ice buildup, reversing valve, low refrigerant, backup heat, airflow and cold weather.',
-    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A heat pump that blows cool air or cannot keep the house warm can be alarming in winter. Sometimes what feels like a problem is normal heat pump behavior — air that feels cooler than furnace air, or a defrost cycle. Other times the cause is a thermostat setting, a frozen outdoor coil, a stuck reversing valve, low refrigerant or failed backup heat. This guide explains normal operation, then walks through causes in order, with safe homeowner checks and clear signs that a technician is needed.',
     keyPoints: [
       'Heat pump supply air often feels cooler than furnace air even when working correctly.',
@@ -515,7 +515,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'Can low refrigerant stop a heat pump from heating?', a: 'Yes; it reduces capacity and can cause icing.' },
     ],
     references: ['US DOE Energy Saver, Air-Source Heat Pumps', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer heat pump service manuals'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valves' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/heating-cooling/heat-pumps/coefficient-of-performance', label: 'Coefficient of Performance' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/hvac-troubleshooting/heating-problems/reversing-valve', label: 'Reversing Valves' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/heating-cooling/heat-pumps/coefficient-of-performance', label: 'Coefficient of Performance' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }],
   },
 
   '/heating-cooling/mini-splits/mini-split-installation-guide': {

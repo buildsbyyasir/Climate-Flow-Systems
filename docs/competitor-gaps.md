@@ -857,3 +857,7 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Blowers: fan makers (Hartzell and others) explain the ASME fan/blower/compressor split; the fan comparison page now has it with computed pressures and the point that HVAC "blowers" are fans.
 - Dust bags: Rockler, Grizzly and woodworking forums compare 30 micron bags, felt bags and canisters; the dust collection page now has a sourced comparison.
 - Volume formulas and BTU per square foot: math and AC sizing sites rank with formula tables and per-square-foot charts; both calculators now include them.
+
+## Batch 59 (2026-12-24)
+- Gap: the site had no dedicated pages for furnace flame sensors, igniters, limit switches, furnace short cycling, heat pump defrost, condensate pumps, contactors, AC noises, AC breaker trips or thermostat failures, while Carrier, Lennox, Trane, Bryant, HVAC.com and inspection sites each cover them.
+- Filled with depth competitors mostly skip: microamp test ranges and meter resolution; igniter resistance ranges by material and the low-voltage (102 V) ignition issue; the ICP limit-switch field test and temperature-rise airflow math; cycle-rate arithmetic; defrost initiate and terminate logic from service manuals; the code interlock rule for condensate pumps in attics and crawl spaces; why AC circuits legally pair 10 AWG wire with 40–50 A breakers; the 210.8(F) GFCI nuisance-trip issue and its December 2026 status.

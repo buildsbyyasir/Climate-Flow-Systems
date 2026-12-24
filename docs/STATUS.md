@@ -356,3 +356,11 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Related links added where the losing page did not link the winner (wiring diagram → parts of an AC; residential heating and cooling → hydronic heating; lower bills → SEER calculator).
 - Registry volume figures were left unchanged (they come from the original keyword files).
 - Regression: 75 tests, typecheck, lint, build; registry has no keyword on two pages; every moved keyword appears on its page; 511 sitemap pages 200, no broken links.
+
+## 2026-12-24 — Batch 59 (10 new troubleshooting and component pages, competitor-gap topics)
+- New pages: furnace flame sensor, furnace igniter, furnace limit switch, furnace short cycling (heating problems); heat pump defrost cycle (heat pumps); condensate pump (pumps and piping); AC contactor and thermostat not working (controls); AC making noise and AC breaker keeps tripping (AC problems).
+- Topic source: competitor-gap review. The owner's keyword files are fully used; these topics have dedicated pages at manufacturers and major HVAC sites but none on this site. Search volume and KD were not measured (registry volume 0, kd null, source "gap"); no figures were estimated.
+- Each page: 1,800+ words (1,828–2,227), process diagram, tables, key-point and safety callouts, 6–8 FAQs, references, engineering photo (FLUX, 10 images).
+- Notable content: flame rectification and microamp ranges (Ferguson, Trane, ACHR); igniter materials and resistance (White-Rodgers, ACHR); limit testing method (ICP manual) and temperature-rise airflow formula; Honeywell cycle-rate table; defrost control logic (Amana, Trane, Carrier via HVACR School); IMC 307 condensate pump interlock (ICC); NEC Article 440 nameplate sizing, NEC 240.4(G) and the 210.8(F) outdoor GFCI status as of December 2026 (TIA 1924 rejected, appeal pending; WA and CO exemptions).
+- Inbound links: related links added on 13 existing pages; new anchor phrases; "flame sensor" anchor moved from Furnace Not Working to the new flame sensor page.
+- Regression: 75 tests, typecheck, lint, build; 521 sitemap pages 200, no broken links; registry has no keyword on two pages; every new keyword appears on its page; no horizontal page overflow at 390 px.

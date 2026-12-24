@@ -205,7 +205,7 @@ export const NEW22: Record<string, Article> = {
     seoTitle: 'AC Short Cycling: Causes, Diagnosis and How to Fix It',
     title: 'AC Short Cycling: Why Your Air Conditioner Turns On and Off Too Often, How to Diagnose the Cause and How to Fix It',
     description: 'Why an AC short cycles: oversizing, thermostat placement, dirty filters, low charge, frozen coils and electrical faults, with a diagnostic sequence and fixes.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Short cycling is when an air conditioner or heat pump starts, runs briefly and shuts off, over and over, instead of running steady cycles long enough to cool and dehumidify. It wastes energy, leaves rooms humid, and wears out compressors and contactors, because starting is the hardest moment in a motor’s life. The causes range from a thermostat in the wrong spot to an oversized system, a clogged filter, low refrigerant or a failing safety switch. This guide explains how to recognize short cycling, the common causes in order of likelihood, what homeowners can check safely and what a technician should measure.',
     keyPoints: ['Normal cooling cycles in many homes last roughly 15–20 minutes; cycles of 5 minutes or less suggest short cycling.', 'The two most common root causes are thermostat problems and oversized equipment.', 'Restricted airflow, low refrigerant and safety-switch trips also cause short cycling.', 'Short cycling reduces dehumidification, raises energy use and increases wear on the compressor and electrical parts.', 'Oversizing cannot be fixed by a repair; variable-speed equipment or right-sizing at replacement is the long-term solution.'],
     blocks: [
@@ -266,7 +266,7 @@ export const NEW22: Record<string, Article> = {
       { q: 'How do I fix an oversized AC?', a: 'Adjust airflow and thermostat settings or add dehumidification; at replacement, right-size using Manual J.' },
     ],
     references: ['Carrier, What Is AC Short Cycling: Causes, Effects, and Troubleshooting', 'Trane, AC Short Cycling and HVAC Short Cycling glossary', 'Bryant, AC Short Cycling', 'HVAC.com, Why Is My Air Conditioner Short Cycling?', 'Penn State EGEE 102, Air Conditioner Sizing'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/sizing-costs/manual-j-load-calculation', label: 'Manual J Load Calculation' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-short-cycling', label: 'Furnace Short Cycling' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/sizing-costs/manual-j-load-calculation', label: 'Manual J Load Calculation' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }],
   },
   '/hvac-troubleshooting/ac-problems/ac-frozen-coil': {
     seoTitle: 'AC Frozen Coil: Causes, How to Thaw It Safely and Prevention',

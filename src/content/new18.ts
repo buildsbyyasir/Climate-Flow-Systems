@@ -8,7 +8,7 @@ export const NEW18: Record<string, Article> = {
     seoTitle: 'Furnace Blowing Cold Air? Causes and Step-by-Step Fixes',
     title: 'Furnace Blowing Cold Air: Thermostat Settings, Ignition and Flame Sensor Problems, High-Limit Trips, Condensate Clogs and When to Call',
     description: 'Why a furnace blows cold air: fan set to On, ignition and flame sensor faults, gas supply, high-limit trips from dirty filters, condensate clogs and duct leaks.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Cold air from the vents when the heat is on is a common winter problem. Sometimes the cause is as simple as the thermostat fan set to On, or the normal delay before warm air arrives. Other times the furnace is failing to light, shutting down on a safety switch, or a condensate drain is blocked on a high-efficiency model. This guide walks through the causes in a logical order, explains the furnace’s ignition sequence, describes which checks are safe for homeowners, and when to stop and call a technician — especially where gas and carbon monoxide are concerned.',
     keyPoints: [
       'Check the thermostat first: Heat mode, setpoint above room temperature and fan set to Auto, not On.',
@@ -112,7 +112,7 @@ export const NEW18: Record<string, Article> = {
       { q: 'What should I do if I smell gas?', a: 'Leave immediately and call the gas utility or emergency services from outside.' },
     ],
     references: ['US DOE Energy Saver, Furnaces and Boilers', 'US CPSC, Carbon monoxide safety', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer furnace installation and service manuals'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-limit-switch', label: 'Furnace Limit Switch' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/hvac-troubleshooting/maintenance/furnace-filter-direction', label: 'Furnace Filter Direction' }, { href: '/heating-cooling/furnaces/what-is-a-furnace', label: 'What Is a Furnace?' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }],
   },
 
   '/heating-cooling/hvac-basics/hvac-vs-ac': {

@@ -220,7 +220,7 @@ export const NEW15: Record<string, Article> = {
     seoTitle: 'Clogged AC Drain Line: Signs, How to Clear It, Prevention',
     title: 'Clogged AC Condensate Drain Line: Warning Signs, How to Clear It Safely, Float Switches, Code Overflow Protection and Prevention',
     description: 'How to spot and clear a clogged AC condensate drain line: signs, wet-vac and flush methods, float switches, secondary pans and code overflow rules, prevention.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 11, comments: true,
     intro: 'An air conditioner removes moisture from indoor air, and that water has to go somewhere. It drips off the cooling coil into a drain pan and flows out through a condensate drain line. When algae, slime, dust or insects clog the line, water backs up, overflows the pan and can cause ceiling stains, wet floors, mold or a system that shuts itself off. This guide explains how the condensate system works, the signs of a clogged drain, how to clear it safely, what float switches and secondary pans do, what codes require, and how to prevent clogs.',
     keyPoints: [
       'Condensate drips from the evaporator coil into a pan and drains through a trapped line to a drain or outdoors.',
@@ -327,7 +327,7 @@ export const NEW15: Record<string, Article> = {
       { q: 'How often should I flush the drain line?', a: 'At the start of the cooling season and periodically during heavy use.' },
     ],
     references: ['International Residential Code, Section M1411.3 Condensate disposal', 'International Mechanical Code, Section 307.2.3 Auxiliary and secondary drain systems', 'PNNL Building America Solution Center, Condensate drain pans', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'Manufacturer installation instructions'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-troubleshooting/ac-problems/mold-in-ac-unit', label: 'Mold in AC Units' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }],
+    related: [{ href: '/hvac-equipment/pumps-piping/condensate-pump', label: 'Condensate Pumps' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-troubleshooting/ac-problems/mold-in-ac-unit', label: 'Mold in AC Units' }, { href: '/hvac-equipment/coils-refrigerant/parts-of-an-air-conditioner', label: 'Parts of an Air Conditioner' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }],
   },
 
   '/heating-cooling/mini-splits/mini-split-vs-heat-pump': {

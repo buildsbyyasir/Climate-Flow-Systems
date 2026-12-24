@@ -122,7 +122,7 @@ export const EXP8: Record<string, Article> = {
     seoTitle: 'Aux Heat vs Emergency Heat: What Each Means & Costs',
     title: 'Aux Heat vs Emergency Heat on a Heat Pump: What Each Means, When It Runs, What It Costs, and Fixes',
     description: 'Aux heat vs emergency heat explained: how each works, why AUX comes on, cost per hour, lockout temperatures, thermostat wiring, dual fuel, and warning signs.',
-    badge: 'Troubleshooting', published: '2026-12-20', modified: '2026-12-23', readMin: 12, comments: true,
+    badge: 'Troubleshooting', published: '2026-12-20', modified: '2026-12-24', readMin: 12, comments: true,
     intro: '“AUX” or “EM HEAT” on a heat pump thermostat often causes alarm, especially when the electric bill arrives. Both labels usually refer to the same backup heat source — most often electric resistance strips in the air handler, sometimes a gas furnace. The difference is who turns it on and whether the heat pump keeps running. This guide explains both modes, the normal reasons auxiliary heat runs, how much it costs, the thermostat settings that control it, and how to tell when it signals a problem.',
     keyPoints: [
       'Aux heat turns on automatically and runs together with the heat pump; emergency heat is a manual setting that shuts the heat pump off and uses only the backup.',
@@ -243,7 +243,7 @@ export const EXP8: Record<string, Article> = {
       { q: 'Is it bad if auxiliary heat comes on?', a: 'Not in cold weather or during defrost; constant aux heat in mild weather points to a problem or a thermostat setting.' },
     ],
     references: ['Manufacturer thermostat and heat pump installation manuals (Honeywell, Trane, Lennox, Carrier)', 'ACCA Manual S, heat pump and supplemental heat selection', 'US DOE Energy Saver, air-source heat pumps', 'ASHRAE Handbook — HVAC Systems and Equipment, applied heat pumps'],
-    related: [{ href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/hvac-troubleshooting/maintenance/ac-unit-cover', label: 'Outdoor Unit Winter Care' }],
+    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How Heat Pumps Work' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/hvac-troubleshooting/maintenance/ac-unit-cover', label: 'Outdoor Unit Winter Care' }],
   },
 
   '/indoor-air-quality/air-filters/merv-8-vs-11-vs-13': {
