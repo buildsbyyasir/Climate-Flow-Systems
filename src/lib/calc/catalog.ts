@@ -363,6 +363,7 @@ const SHOW_WHEN: Record<string, [string, string]> = {
   'ACH method': ['method', 'ach'], 'Load method': ['method', 'load'], 'Box or room': ['shape', 'box'], Cylinder: ['shape', 'cylinder'],
 };
 export const isRuleHelp = (help?: string) => Boolean(help && SHOW_WHEN[help]);
+export const showWhen = (help?: string): [string, string] | undefined => (help ? SHOW_WHEN[help] : undefined);
 export const visibleInputs = (t: Tool, v: Values) => t.inputs.filter((i) => {
   const rule = i.help ? SHOW_WHEN[i.help] : undefined;
   return !rule || !(rule[0] in v) || v[rule[0]] === rule[1];

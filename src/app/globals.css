@@ -9,7 +9,7 @@
   --peach: #fdebd3;
   --peach-border: #f6d6ae;
   --peach-ink: #8a4210;
-  --page: #f8fafc;
+  --page: #ffffff;
   --band: #f1f4f8;
   --line: #e2e7ee;
   --line-soft: #e9edf2;
@@ -644,3 +644,51 @@ figcaption { font-size: 13px; color: var(--muted); margin-top: 10px; }
 p a:not(.btn):not(.more), li > a.ctx { text-decoration: underline; text-decoration-color: rgba(27, 107, 95, .45); text-underline-offset: 3px; }
 p a:not(.btn):not(.more):hover { text-decoration-color: currentColor; }
 .prose .intro + .intro { margin-top: -4px; }
+
+/* ===== White design (owner's request, Dec 24 2026): about 90% white surfaces; colour only for accents, links and buttons. ===== */
+.band, .matrix, .home-top { background: #fff; border-top: 1px solid var(--line-soft); }
+.toc { background: #fff; }
+thead tr { background: #f7f9fb; }
+/* Main navigation: white bar with dark text and a teal underline for the open or current item. */
+.mainnav { background: #fff; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.mainnav .top { color: var(--ink); }
+.mainnav .top:hover, .mainnav .top[aria-expanded='true'] { background: #f5f8fa; color: var(--ink); border-bottom-color: var(--teal); }
+.mainnav .top[aria-current='page'] { border-bottom-color: var(--teal); }
+.mega-feature { background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--teal); color: var(--muted); }
+.mega-feature strong { color: var(--ink); }
+.mega-kicker { color: var(--teal); }
+@media (max-width: 1240px) {
+  .menu-toggle { color: var(--ink); }
+  .mainnav ul.top-list > li { border-top: 1px solid var(--line-soft); }
+  .mainnav .top:hover, .mainnav .top[aria-expanded='true'] { border-bottom-color: transparent; border-left-color: var(--teal); }
+  .mainnav .top[aria-current='page'] { border-left-color: var(--teal); }
+  .mainnav li.util-item .top { color: var(--text); }
+  .mainnav ul.top-list > li.util-first { border-top: 1px solid var(--line); }
+}
+/* Footer: white with a hairline on top. */
+.footer { background: #fff; color: var(--muted); border-top: 1px solid var(--line); }
+.footer a { color: var(--text); }
+.footer a:hover { color: var(--teal-dark); }
+.footer-brand, .footer h2 { color: var(--navy); }
+.footer .legal { border-top: 1px solid var(--line); color: var(--muted); }
+/* Calculator: white result panel with a teal accent instead of a dark block. */
+.calc-out { background: #fff; color: var(--ink); border-top: 1px solid var(--line); border-left: 4px solid var(--teal); }
+.calc-out .label { color: var(--teal-dark); font-weight: 600; }
+.calc-out .value { color: var(--navy); }
+.calc-out dt, .calc-out .calc-inputs-used { color: var(--muted); }
+.calc-out .note, .calc-out .calc-inputs-used span { color: var(--text); }
+.calc-actions { background: #fff; }
+.unit-input span { background: #f7f9fb; }
+/* Key takeaways and callouts: white boxes with a coloured edge and coloured heading text. */
+.keypoints { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--blue); }
+.keypoints h2 { background: #fff; color: var(--navy); border-bottom: 1px solid var(--line-soft); }
+.keypoints h2 svg { color: var(--blue); }
+.callout { background: #fff !important; border-left-width: 4px; }
+.callout .callout-head { background: #fff !important; }
+.callout.safety .callout-head { color: #b45309; }
+.callout.note .callout-head { color: var(--blue); }
+.callout.pro .callout-head { color: #0f766e; }
+.callout.key .callout-head { color: var(--navy); }
+.callout.safety { border-left-color: #b45309; } .callout.note { border-left-color: var(--blue); } .callout.pro { border-left-color: #0f766e; } .callout.key { border-left-color: var(--navy); }
+.contact-box, .flow-fig { background: #fff; }
+.inbox-tabs [role='tab'].on { background: var(--teal); border-color: var(--teal); }

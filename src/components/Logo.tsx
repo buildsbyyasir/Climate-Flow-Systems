@@ -1,6 +1,6 @@
 /** ClimateFlowSystems wind-gust mark, redrawn from the supplied brand reference. */
-export function LogoMark({ light = false, size = 44 }: { light?: boolean; size?: number }) {
-  const id = light ? 'cfs-g-light' : 'cfs-g';
+export function LogoMark({ light = false, size = 44, uid = '' }: { light?: boolean; size?: number; uid?: string }) {
+  const id = `${light ? 'cfs-g-light' : 'cfs-g'}${uid}`;
   return (
     <svg width={size} height={(size * 32) / 48} viewBox="0 0 48 32" fill="none" aria-hidden="true">
       {!light && (

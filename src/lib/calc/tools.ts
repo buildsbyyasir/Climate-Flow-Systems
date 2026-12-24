@@ -1,6 +1,6 @@
 import { TOOL_GUIDES } from '@/content/tool-guides';
 import { TOOL_EXTRAS } from '@/content/tool-extras';
-import { CALC_TOOLS, defaults, resultLines, type Tool } from './catalog';
+import { CALC_TOOLS, defaults, resultLines, showWhen, type Tool } from './catalog';
 
 export type { Input, Values, Result, Tool } from './catalog';
 export { defaults } from './catalog';
@@ -11,15 +11,37 @@ const uniqueRefs = (refs: string[]) => refs.filter((r, i) => refs.findIndex((x) 
 const uniqueLinks = (links: { href: string; label: string }[]) => links.filter((l, i) => links.findIndex((x) => x.href === l.href) === i);
 
 const lc = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
-const list = (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} and ${xs[xs.length - 1]}`);
+const join = (word: string) => (xs: string[]) => (xs.length <= 1 ? xs.join('') : `${xs.slice(0, -1).join(', ')} ${word} ${xs[xs.length - 1]}`);
+const list = join('and');
+const or = join('or');
 
 /** "How to use this calculator" steps, written from the tool's own inputs so they always match the form. */
 export function usageSteps(t: Tool): string[] {
   const steps: string[] = [];
-  for (const i of t.inputs) if (i.kind === 'select') steps.push(`Choose the ${lc(i.label)}: ${list(i.options.map((o) => o.label))}.`);
+  for (const i of t.inputs) {
+    if (i.kind !== 'select') continue;
+    const labels = i.options.map((o) => o.label);
+    const opts = labels.some((l) => l.includes(',')) ? labels.join('; ') : or(labels);
+    steps.push(`Choose the ${i.label === 'Convert' ? 'conversion' : lc(i.label)}: ${opts}.`);
+  }
   const nums = t.inputs.filter((i) => i.kind === 'number');
   const name = (i: (typeof nums)[number]) => `${lc(i.label)}${'unit' in i && i.unit && i.unit !== '×' && i.unit !== '0–1' ? ` (${i.unit})` : ''}`;
-  for (let k = 0; k < nums.length; k += 4) steps.push(`Enter the ${list(nums.slice(k, k + 4).map(name))}.${k === 0 && t.inputs.some((i) => i.kind === 'select') ? ' Fields that do not apply to your choice are hidden.' : ''}`);
+  // Fields that belong to one choice of a dropdown are grouped under that choice.
+  const groups = new Map<string, typeof nums>();
+  for (const i of nums) {
+    const rule = showWhen(i.help);
+    const key = rule ? `${rule[0]}=${rule[1]}` : '';
+    groups.set(key, [...(groups.get(key) ?? []), i]);
+  }
+  for (const [key, list_] of groups) {
+    const [id, value] = key.split('=');
+    const sel = t.inputs.find((x) => x.id === id);
+    const choice = sel && sel.kind === 'select' ? sel.options.find((o) => o.value === value)?.label : undefined;
+    for (let k = 0; k < list_.length; k += 4) {
+      const fields = list_.slice(k, k + 4).map(name);
+      steps.push(choice ? `If you chose ${lc(choice)}, enter the ${list(fields)}.` : `Enter the ${list(fields)}.`);
+    }
+  }
   for (const i of t.inputs) if (i.kind === 'checkbox') steps.push(`Tick “${i.label}” if it applies.`);
   const r = t.compute(defaults(t));
   steps.push(`Read the ${'error' in r ? 'result' : lc(r.primary.label)} in the results panel. It updates as you type, and the lines under it break the answer down. A red message under a field means the value cannot be used.`);
