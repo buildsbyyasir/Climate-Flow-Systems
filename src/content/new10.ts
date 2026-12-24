@@ -8,7 +8,7 @@ export const NEW10: Record<string, Article> = {
     seoTitle: 'Mold in an AC Unit or Ducts: Signs, Causes, Safe Cleanup',
     title: 'Mold in Air Conditioners and Ducts: Warning Signs, Why It Grows, Safe Cleaning for Window Units and Central Systems, and Prevention',
     description: 'Mold in AC units: warning signs, why coils, drain pans and ducts grow mold, safe cleaning for window units and mini-splits, when to call a pro, and prevention.',
-    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'Air conditioners remove moisture from the air, which means their coils, drain pans and nearby surfaces are wet for much of the cooling season. Add dust that slips past the filter and darkness inside the cabinet, and mold and bacteria have everything they need. The first sign is often a musty or “dirty sock” smell when the system starts. This guide explains where mold grows in window units, mini-splits and central systems, how to tell mold from dirt, what you can safely clean yourself, when professional cleaning or remediation is needed, and how to prevent regrowth.',
     keyPoints: [
       'Mold grows where AC parts stay wet and dusty: coils, drain pans, blower wheels, insulation near the coil and ducts.',
@@ -104,7 +104,7 @@ export const NEW10: Record<string, Article> = {
       { q: 'How do I prevent mold in my mini-split?', a: 'Wash filters regularly, use dry or self-clean modes, keep humidity moderate and schedule periodic deep cleaning.' },
     ],
     references: ['US EPA, A Brief Guide to Mold, Moisture and Your Home', 'US EPA, Should You Have the Air Ducts in Your Home Cleaned?', 'US EPA, Mold Remediation in Schools and Commercial Buildings', 'NADCA ACR standard for HVAC system cleanliness', 'Manufacturer maintenance instructions'],
-    related: [{ href: '/indoor-air-quality/pollutants/musty-smell', label: 'Musty Smell in the House' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-for-mold', label: 'Dehumidifiers for Mold' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }],
+    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-smells', label: 'Why Does My AC Smell?' }, { href: '/indoor-air-quality/pollutants/musty-smell', label: 'Musty Smell in the House' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'How to Clean AC Coils' }, { href: '/indoor-air-quality/pollutants/mold-in-house', label: 'Mold in the Home' }, { href: '/climate-moisture/dehumidifiers/dehumidifier-for-mold', label: 'Dehumidifiers for Mold' }, { href: '/hvac-troubleshooting/maintenance/ac-maintenance', label: 'AC Maintenance' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }],
   },
 
   '/indoor-air-quality/dust/how-to-reduce-dust': {

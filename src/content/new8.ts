@@ -106,7 +106,7 @@ export const NEW8: Record<string, Article> = {
     seoTitle: 'What Is a Manometer? HVAC Uses, Units and How to Read One',
     title: 'Manometers in HVAC: How They Work, Inches of Water Column Explained, Static Pressure, Gas Pressure and Draft Measurements',
     description: 'What a manometer is and how HVAC techs use it: U-tube vs digital, inches of water column and pascals, static pressure, gas manifold pressure, draft and filters.',
-    badge: 'Equipment Review', published: D, modified: '2026-12-22', readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-24', readMin: 12, comments: true,
     intro: 'A manometer measures pressure — usually small pressures, or the difference between two pressures. In HVAC it is one of the most important diagnostic tools: it measures duct static pressure, gas supply and manifold pressure, chimney draft, pressure drop across filters and coils, and house pressures during blower-door and duct-leakage tests. This guide explains how manometers work, the units they use, the difference between U-tube and digital instruments, the most common HVAC measurements and target values, and how to take readings correctly and safely.',
     keyPoints: [
       'HVAC manometers usually read in inches of water column (in. w.c.) or pascals; 1 in. w.c. ≈ 249 Pa, and about 27.7 in. w.c. equals 1 psi.',
@@ -205,7 +205,7 @@ export const NEW8: Record<string, Article> = {
       { q: 'How many inches of water column is 1 psi?', a: 'About 27.7 in. w.c.' },
     ],
     references: ['Manufacturer furnace installation manuals (e.g., Amana, Goodman, Rheem, York) — gas pressure specifications', 'ACCA Quality Installation standards and Manual D', 'RESNET/ANSI 380, testing airtightness and duct leakage', 'BPI combustion safety testing standards', 'NFPA 54, National Fuel Gas Code'],
-    related: [{ href: '/hvac-equipment/instruments/pressure-transducer', label: 'Pressure Transducers' }, { href: '/hvac-equipment/instruments/anemometer', label: 'Anemometers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }],
+    related: [{ href: '/hvac-equipment/controls/furnace-gas-valve', label: 'Furnace Gas Valve' }, { href: '/hvac-equipment/instruments/pressure-transducer', label: 'Pressure Transducers' }, { href: '/hvac-equipment/instruments/anemometer', label: 'Anemometers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/tools/static-pressure-calculator', label: 'Static Pressure Calculator' }, { href: '/hvac-equipment/instruments/gas-monitors', label: 'Gas Monitors' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/tools/hvac-unit-converter', label: 'HVAC Unit Converter' }],
   },
 
   '/climate-moisture/humidity/how-to-reduce-humidity': {

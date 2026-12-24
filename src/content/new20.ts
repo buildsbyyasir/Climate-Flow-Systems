@@ -275,7 +275,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'AC Error Codes Explained: How to Read and Respond to Them',
     title: 'AC and Heat Pump Error Codes: How Diagnostic Codes Work on Central and Mini-Split Systems, Common Code Categories, Safe Resets and When to Call',
     description: 'How AC and mini-split error codes work: where to find them, common categories (sensors, pressure, communication, drain), safe resets, and when to call a technician.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 11, comments: true,
     intro: 'Modern air conditioners, heat pumps and ductless mini-splits monitor their own operation and report problems as error codes — flashing LEDs on a control board, letters and numbers on an indoor unit display, or messages on a smart thermostat. These codes point toward a cause, but they are brand- and model-specific, and the same code can mean different things on different units. This guide explains where to find codes, the common categories they fall into, how to look up your model’s meaning, which resets are safe, and when to stop and call a technician.',
     keyPoints: [
       'Error codes are manufacturer- and model-specific; always use your unit’s manual or code legend.',
@@ -396,7 +396,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'Should I keep running my AC with an error code?', a: 'If the code repeats or the system shuts down, stop and call a technician.' },
     ],
     references: ['Manufacturer installation and service manuals', 'ACCA Standard 4, Maintenance of Residential HVAC Systems', 'US DOE Energy Saver, Maintaining your air conditioner'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }],
+    related: [{ href: '/hvac-troubleshooting/heating-problems/furnace-blinking-light', label: 'Furnace Blinking Light Codes' }, { href: '/hvac-troubleshooting/ac-problems/mini-split-not-cooling', label: 'Mini Split Not Cooling' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }, { href: '/hvac-troubleshooting/ac-problems/clogged-ac-drain-line', label: 'Clogged AC Drain Line' }, { href: '/hvac-troubleshooting/heating-problems/furnace-blowing-cold-air', label: 'Furnace Blowing Cold Air' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }],
   },
 
   '/heating-cooling/heat-pumps/heat-pump-not-heating': {
