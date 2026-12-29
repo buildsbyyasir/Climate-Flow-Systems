@@ -196,7 +196,7 @@ export const NEW62: Record<string, Article> = {
     seoTitle: 'HVAC Dampers: Types, How They Work, Leakage Classes, Codes',
     title: 'HVAC Dampers Explained: Balancing, Zone, Backdraft, Fire and Smoke Dampers, Blade Types, Damper Authority, AMCA Leakage Classes and Inspection Rules',
     description: 'HVAC damper types explained: balancing, zone, backdraft, fire and smoke dampers, blade styles, authority, AMCA leakage classes, energy code limits and testing.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-29', readMin: 13, comments: true,
     intro: 'A damper, or duct damper, is a plate or set of blades in a duct that opens, closes or throttles airflow. That simple idea covers a surprising range of hardware: a hand-set balancing damper in a branch duct, a motorised zone damper controlled by a thermostat, a gravity flap that stops outdoor air blowing back through an exhaust fan, and life-safety dampers that slam shut in a fire or close to stop smoke. Each has different design rules, codes and failure modes. This guide explains the types of HVAC dampers, how blade design and damper authority decide how well a damper controls flow, what AMCA leakage classes and energy code limits mean in real airflow and heat loss, and how fire and smoke dampers must be inspected.',
     keyPoints: [
       'Dampers fall into four families: balancing (manual volume), control (motorised zone and outdoor air), backdraft (gravity) and life safety (fire and smoke).',
@@ -265,7 +265,7 @@ export const NEW62: Record<string, Article> = {
       { q: 'Where should a balancing damper be installed?', a: 'Usually at the branch takeoff near the trunk, so noise created by throttling has duct length to fade before the register.' },
     ],
     references: ['AMCA Publication 511 leakage classes, as published in Ruskin, Johnson Controls and AAON damper literature', 'WAC 51-11C-40378 (2024), C403.7.8 shutoff dampers and damper leakage', 'UL 555 Ed. 8-2026, Fire Dampers; UL 555S Smoke Dampers', 'Greenheck, Fire dampers 101: types, testing and ratings', 'NFPA 80 and NFPA 105 damper inspection requirements, as summarised by the Minnesota Department of Health and ASHE', 'Maryland General Assembly testimony on life-safety damper inspection (2023)'],
-    related: [{ href: '/airflow-ducts/static-pressure/air-balancing', label: 'Air Balancing' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/hvac-equipment/controls/hvac-actuators', label: 'HVAC Actuators' }, { href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }],
+    related: [{ href: '/airflow-ducts/air-distribution/bypass-damper', label: 'Bypass Damper' }, { href: '/airflow-ducts/static-pressure/air-balancing', label: 'Air Balancing' }, { href: '/airflow-ducts/air-distribution/hvac-zoning', label: 'HVAC Zoning' }, { href: '/hvac-equipment/controls/hvac-actuators', label: 'HVAC Actuators' }, { href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/ventilation/exhaust/bathroom-exhaust-fan', label: 'Bathroom Exhaust Fans' }],
   },
 
   '/hvac-equipment/controls/ac-disconnect': {

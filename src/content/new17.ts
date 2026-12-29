@@ -104,7 +104,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'HVAC Zoning Systems: How They Work, Costs, Pros and Cons',
     title: 'HVAC Zoning Systems: Dampers, Thermostats and Control Panels, When Zoning Helps, Design Pitfalls, Energy Savings and Alternatives',
     description: 'How HVAC zoning works: motorized dampers, zone thermostats and control panels, bypass and static pressure, variable-speed equipment, savings and alternatives.',
-    badge: 'Engineering Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'A single thermostat controlling a whole house assumes every room needs the same heating or cooling at the same time. In real homes, upstairs bedrooms overheat in summer, sunny rooms warm up in the afternoon, and basements stay cool. Zoning divides one ducted system into areas, each with its own thermostat, using motorized dampers to send air where it is needed. Done well, zoning improves comfort and can save energy; done poorly, it creates noise, high static pressure and equipment problems. This guide explains how zoning works, which homes benefit, design rules for dampers and airflow, the role of variable-speed equipment, realistic savings and alternatives.',
     keyPoints: [
       'Zoning uses motorized dampers, zone thermostats and a control panel to send air to the areas calling for heating or cooling.',
@@ -217,7 +217,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'Is a mini-split better than zoning?', a: 'For one problem room, often; for whole-house control with good ducts, zoning can work well.' },
     ],
     references: ['Center for Energy and Environment, Energy Savings from Residential Zoned Air Distribution Systems', 'ACCA Manual Zr, Residential Zoning', 'US DOE, Guide to Home Heating and Cooling (zoning section)', 'Manufacturer zoning installation guides'],
-    related: [{ href: '/airflow-ducts/air-distribution/hvac-dampers', label: 'HVAC Dampers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }, { href: '/heating-cooling/boilers-radiant/zone-valves', label: 'Boiler Zone Valves' }],
+    related: [{ href: '/airflow-ducts/air-distribution/bypass-damper', label: 'Bypass Damper' }, { href: '/airflow-ducts/air-distribution/hvac-dampers', label: 'HVAC Dampers' }, { href: '/airflow-ducts/air-distribution/vent-covers', label: 'Vent Covers' }, { href: '/airflow-ducts/static-pressure/external-static-pressure', label: 'External Static Pressure' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/airflow-ducts/air-distribution/diffusers-and-grilles', label: 'Diffusers and Grilles' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/heating-cooling/mini-splits/mini-split-vs-heat-pump', label: 'Mini-Split vs Heat Pump' }, { href: '/heating-cooling/boilers-radiant/zone-valves', label: 'Boiler Zone Valves' }],
   },
 
   '/heating-cooling/hvac-basics/types-of-hvac-systems': {
@@ -350,7 +350,7 @@ export const NEW17: Record<string, Article> = {
     seoTitle: 'Heat Pump Reversing Valve: How It Works and Common Problems',
     title: 'The Heat Pump Reversing Valve: How It Switches Heating and Cooling, O vs B Settings, Symptoms of Failure, Diagnosis and Replacement',
     description: 'How a heat pump reversing valve works, O vs B thermostat settings, symptoms of a stuck or leaking valve, how technicians diagnose it, and replacement.',
-    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 11, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-29', readMin: 11, comments: true,
     intro: 'The reversing valve is what makes a heat pump a heat pump. This four-way valve changes the direction refrigerant flows, so the outdoor coil can act as the condenser in summer and the evaporator in winter. When it sticks, leaks internally or is commanded wrong by the thermostat, the system may heat when you want cooling, cool when you want heat, or perform weakly. This guide explains how the valve works, how thermostats control it, the symptoms of problems, how technicians diagnose it, and what replacement involves.',
     keyPoints: [
       'A four-way reversing valve redirects compressor discharge to the outdoor coil (cooling) or indoor coil (heating).',
@@ -465,7 +465,7 @@ export const NEW17: Record<string, Article> = {
       { q: 'Is replacing a reversing valve expensive?', a: 'It requires refrigerant recovery and brazing, so labor is significant.' },
     ],
     references: ['US DOE Energy Saver, Air-source heat pumps', 'ASHRAE Handbook — HVAC Systems and Equipment, Heat pumps', 'Manufacturer heat pump service manuals', 'ACCA Standard 4, Maintenance of Residential HVAC Systems'],
-    related: [{ href: '/hvac-equipment/controls/heat-pump-thermostat-wiring', label: 'Heat Pump Thermostat Wiring' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/suction-line-accumulator', label: 'Suction Line Accumulator' }, { href: '/hvac-equipment/controls/heat-pump-thermostat-wiring', label: 'Heat Pump Thermostat Wiring' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/hvac-equipment/controls/thermostats', label: 'Thermostats' }, { href: '/hvac-troubleshooting/maintenance/heat-pump-maintenance', label: 'Heat Pump Maintenance' }, { href: '/hvac-troubleshooting/ac-problems/ac-blowing-warm-air', label: 'AC Blowing Warm Air' }],
   },
 
   '/heating-cooling/heat-pumps/heat-pump-vs-furnace': {

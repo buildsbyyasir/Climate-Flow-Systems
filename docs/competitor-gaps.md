@@ -875,3 +875,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Filled with engineering depth: cable resistance and voltage-drop math, refrigerant flash and subcooling logic, off-cycle migration physics and heater test math, ASHRAE 34 / UL 60335-2-40 safety rules, capacitor under-load calculation, code expansion tank sizing, static pressure head for bleeding, aquastat control sequencing, low water cutoff code rules and service intervals, and door switch CO risk.
 - Overlap check: duct sealing was dropped as a separate page (covered by the duct repair page, which gained an aerosol sealing section).
 - Inbound related links added on 26 existing pages.
+
+## Batch 64 (2026-12-29)
+- Gap: no dedicated pages for AC system evacuation, nitrogen pressure testing, suction line accumulators, line voltage thermostats, oil burner cad cells, combustion air sizing, worst-case backdraft testing, chimney liners for orphaned water heaters, home heating oil tanks or zoning bypass dampers.
+- Filled with engineering depth: micron targets and vapor pressure, decay test reading, gas-law temperature correction, floodback and oil return mechanics, NEC 424 disconnect and load sizing, cad cell resistance testing, IFGC 304 combustion air math (standard and infiltration methods), CAZ pascal limits and spillage criteria, vent warm-up heat per foot and connector rules, oil use estimates and state tank rules, bypass sizing and return-air mixing.
+- Overlap check: humidifier bypass content and the waste oil heater page were kept separate from the new zoning bypass and heating oil tank pages.
+- Inbound related links added on 30 existing pages.
