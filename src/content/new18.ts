@@ -451,7 +451,7 @@ export const NEW18: Record<string, Article> = {
     seoTitle: 'Fan Coil Units: Types, How They Work, Sizing and Uses',
     title: 'Fan Coil Units Explained: Two-Pipe vs Four-Pipe, Horizontal, Vertical and Cassette Types, Controls, Sizing, Applications and Maintenance',
     description: 'How fan coil units work: two-pipe vs four-pipe systems, ducted, vertical, horizontal and cassette types, controls, capacity sizing, condensate, uses and upkeep.',
-    badge: 'Educational Guide', published: D, modified: '2026-12-23', readMin: 11, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-29', readMin: 11, comments: true,
     intro: 'A fan coil unit (FCU) is a compact terminal device that heats or cools a room using a fan blowing air across a coil filled with hot or chilled water. Fan coils are common in hotels, apartments, offices and hospitals served by central boilers and chillers, and in homes with hydronic heat pumps. The term is also used in residential HVAC for an indoor air handler paired with a heat pump. This guide explains how fan coils work, two-pipe and four-pipe arrangements, the main unit types, controls, sizing basics, condensate handling, applications and maintenance.',
     keyPoints: [
       'A fan coil unit is a fan plus a water (or refrigerant) coil, a filter and controls, serving one room or zone.',
@@ -565,6 +565,6 @@ export const NEW18: Record<string, Article> = {
       { q: 'What is a hydronic fan coil unit?', a: 'A fan coil supplied with hot or chilled water from a boiler, chiller or heat pump instead of refrigerant.' },
     ],
     references: ['ASHRAE Handbook — HVAC Systems and Equipment, In-Room Terminal Systems', 'AHRI Standard 440, Performance Rating of Room Fan-Coils', 'ASHRAE Standard 62.1, Ventilation', 'Manufacturer fan coil selection data'],
-    related: [{ href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }],
+    related: [{ href: '/heating-cooling/hvac-basics/chilled-beam', label: 'Chilled Beam' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/hvac-equipment/air-handlers/blower-motor', label: 'Blower Motors' }, { href: '/airflow-ducts/air-distribution/vav-box', label: 'VAV Boxes' }, { href: '/heating-cooling/hvac-basics/commercial-hvac', label: 'Commercial HVAC' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }],
   },
 };

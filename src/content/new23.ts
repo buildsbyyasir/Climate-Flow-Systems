@@ -191,7 +191,7 @@ export const NEW23: Record<string, Article> = {
     seoTitle: 'Dew Point vs Relative Humidity: Which Matters for Comfort?',
     title: 'Dew Point vs Relative Humidity: What Each Measures, Why Dew Point Predicts Comfort and Condensation, and How to Use Both at Home',
     description: 'Dew point vs relative humidity explained: definitions, worked examples, comfort ranges, why RH misleads, condensation risk and target indoor values.',
-    badge: 'Educational Guide', published: D, modified: D, readMin: 11, comments: true,
+    badge: 'Educational Guide', published: D, modified: '2026-12-29', readMin: 11, comments: true,
     intro: 'Relative humidity is the number most people see on thermostats and weather apps, but meteorologists increasingly prefer dew point when they talk about how muggy it feels. Both describe water vapor in the air, in different ways. Relative humidity says how close the air is to saturation at its current temperature; dew point says how much moisture is actually there, expressed as the temperature at which it would start to condense. This guide explains both, shows with numbers why the same air can have very different RH values, gives comfort and condensation guidance, and explains which number to use for indoor humidity control.',
     keyPoints: ['Dew point is the temperature air must be cooled to (at constant pressure) to reach 100% relative humidity.', 'Relative humidity depends on air temperature; dew point does not, so dew point tracks actual moisture.', 'At a 60°F dew point, air is 100% RH at 60°F but only about 50% RH at 80°F.', 'Outdoors, dew points below 60°F feel comfortable and above 70°F feel oppressive, per common weather guidance.', 'Indoors, use RH for targets (often 30–50%) and dew point to predict condensation on cold surfaces.'],
     blocks: [
@@ -253,7 +253,7 @@ export const NEW23: Record<string, Article> = {
       { q: 'Can relative humidity be 100% when it feels dry?', a: 'Yes, in cold weather; the dew point and actual moisture content are low.' },
     ],
     references: ['National Weather Service La Crosse, Why Dewpoint vs Humidity', 'National Weather Service Louisville, Humidity definitions', 'CBS Philadelphia, Dew Point vs Relative Humidity', 'WOWT, Relative humidity vs dew point explainer', 'ASHRAE Handbook—Fundamentals, Psychrometrics'],
-    related: [{ href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/climate-moisture/humidity/what-is-relative-humidity', label: 'What Is Relative Humidity' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }, { href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture' }],
+    related: [{ href: '/heating-cooling/hvac-basics/radiant-cooling', label: 'Radiant Cooling' }, { href: '/climate-moisture/humidity/psychrometric-chart', label: 'Psychrometric Chart' }, { href: '/climate-moisture/humidity/what-is-relative-humidity', label: 'What Is Relative Humidity' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/humidity/how-to-reduce-humidity', label: 'How to Reduce Humidity' }, { href: '/climate-moisture/crawl-basement/basement-moisture', label: 'Basement Moisture' }],
   },
   '/climate-moisture/dehumidifiers/bathroom-dehumidifier': {
     seoTitle: 'Bathroom Dehumidifier vs Exhaust Fan: What Actually Works',

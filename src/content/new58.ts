@@ -220,7 +220,7 @@ export const NEW58: Record<string, Article> = {
     seoTitle: 'AC Breaker Keeps Tripping: Causes, Safe Checks and Fixes',
     title: 'AC Breaker Keeps Tripping: Why Air Conditioners Trip Breakers, What the Nameplate Says About Breaker Size, Safe Checks and When to Call an Electrician or Technician',
     description: 'Why an air conditioner trips its breaker: dirty filters and coils, failing capacitors, hard-starting or grounded compressors, loose wiring and wrong breaker sizes.',
-    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'A circuit breaker trips when it senses more current than the circuit is designed to carry, or a fault to ground. When the breaker for an air conditioner or heat pump keeps tripping, the breaker is usually doing its job and something in the system is drawing too much current. Resetting it over and over can turn a repairable problem into a burnt compressor or a fire. This guide explains how air conditioner circuits are sized, the common reasons they trip, how to tell an instant trip from a delayed one, what you can safely check, and what to leave to professionals.',
     keyPoints: [
       'A breaker that trips repeatedly is warning of excess current or a fault. Reset it once; if it trips again, leave it off and call for service.',
@@ -280,7 +280,7 @@ export const NEW58: Record<string, Article> = {
       { q: 'What size breaker does my AC need?', a: 'The nameplate on the outdoor unit lists the minimum circuit ampacity for the wire and the maximum fuse or breaker size. An electrician sizes the circuit from those numbers under NEC Article 440.' },
     ],
     references: ['NFPA 70, National Electrical Code, Article 440 (air-conditioning and refrigerating equipment)', 'IAEI Magazine, Overcurrent protection for air conditioning and refrigeration equipment and Air conditioning equipment installations', 'North Carolina Office of State Fire Marshal, code interpretation on NEC 440.6 nameplate ratings', 'EC&M, Properly sizing conductors and protective devices for A/C and refrigeration equipment', 'HVAC.com, Why does my AC circuit breaker keep tripping?'],
-    related: [{ href: '/hvac-equipment/controls/ac-disconnect', label: 'AC Disconnect Box' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }],
+    related: [{ href: '/hvac-equipment/controls/ac-surge-protector', label: 'AC Surge Protector' }, { href: '/hvac-equipment/controls/ac-disconnect', label: 'AC Disconnect Box' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/maintenance/clean-ac-coils', label: 'Clean AC Coils' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working' }],
   },
 
   '/hvac-equipment/controls/thermostat-not-working': {

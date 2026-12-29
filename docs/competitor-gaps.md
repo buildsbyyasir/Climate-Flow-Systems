@@ -893,3 +893,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Filled with engineering depth: liquid line charge and cutoff pressures, friction-rate and room-airflow math, high-limit settings and enthalpy math, first-hour and recovery math, pellet fuel-use math, NFPA 211 clearance reduction math, insulation leakage-current and DAR/PI ratios, meter uncertainty and capacitance math, Stefan-Boltzmann emissivity and IFOV spot-size math, EPA annualized leak-rate math.
 - Overlap check: four candidate topics were dropped because existing pages already cover them; the diagnostic tools overview stays the broad page and now links to the three new instrument pages.
 - Inbound related links added on 30 existing pages.
+
+## Batch 67 (2026-12-29)
+- Gap: no dedicated pages for flow hoods, HVAC vacuum pumps, refrigerant scales, gas wall furnaces, chilled beams, residential steam boilers, AC surge protectors, gas fireplaces, radiant cooling or boiler sizing.
+- Filled with engineering depth: flow hood uncertainty and insertion-loss math, vacuum conductance and pump-down time, scale accuracy and line set charge math, AFUE gas-use math, chilled beam water and air capacity math, steam production and water-column math, SPD lead inductance math, pilot gas use and vent-free water vapor math, radiant surface coefficient and Magnus dew point math, boiler net rating and fuel-use UA method.
+- Overlap check: six candidate topics were dropped because existing pages already cover them (see STATUS).
+- Inbound related links added on 30 existing pages.

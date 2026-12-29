@@ -101,7 +101,7 @@ export const NEW62: Record<string, Article> = {
     seoTitle: 'Furnace Pilot Light: How to Relight It and Why It Goes Out',
     title: 'Furnace Pilot Light Guide: Standing and Intermittent Pilots, How to Relight Safely, Why the Pilot Keeps Going Out, Thermocouple Tests and What a Pilot Costs to Run',
     description: 'How a furnace pilot light works, how to relight it safely, why it keeps going out, thermocouple millivolt tests, the yearly gas cost and electronic ignition.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'Older gas furnaces, boilers and many water heaters keep a small flame burning all the time, ready to light the main burners. When that pilot goes out, there is no heat until someone relights it. Most furnaces made in recent decades have no standing pilot at all, which is why people are often unsure whether theirs has one. This guide explains the types of ignition, how a pilot and thermocouple keep the gas valve safe, the standard relighting procedure printed on furnaces, why a pilot keeps going out, how technicians test thermocouples in millivolts, what a standing pilot costs to run each year and the rules that have moved new equipment to electronic ignition.',
     keyPoints: [
       'A standing pilot burns all the time; its heat makes a thermocouple produce a small voltage that holds the gas valve’s safety magnet open.',
@@ -189,7 +189,7 @@ export const NEW62: Record<string, Article> = {
       { q: 'Can I turn off my furnace pilot in summer?', a: 'Many owners do to save gas, using the lighting label to shut it down and relight it in autumn. Leave it on if the pilot also serves another appliance or you are unsure.' },
     ],
     references: ['BC Open Textbook (Plumbing 3e), Describe pilot thermocouple systems', 'HeatingHelp, Thermocouple testing procedure and pilot outage reference', 'HUD, Convert to electronic ignition (public housing energy strategies)', 'California Energy Code section 110.5', 'Federal Register, DOE energy conservation standards for residential boilers (EISA 2007 design requirements) and direct heating equipment (2011)', 'HPBA, Energy conservation and pilot lights'],
-    related: [{ href: '/hvac-equipment/instruments/thermocouple', label: 'Thermocouples' }, { href: '/hvac-equipment/controls/furnace-gas-valve', label: 'Furnace Gas Valve' }, { href: '/hvac-troubleshooting/heating-problems/furnace-igniter', label: 'Furnace Igniter' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-sources', label: 'Carbon Monoxide Sources' }],
+    related: [{ href: '/heating-cooling/furnaces/wall-furnace', label: 'Gas Wall Furnace' }, { href: '/hvac-equipment/instruments/thermocouple', label: 'Thermocouples' }, { href: '/hvac-equipment/controls/furnace-gas-valve', label: 'Furnace Gas Valve' }, { href: '/hvac-troubleshooting/heating-problems/furnace-igniter', label: 'Furnace Igniter' }, { href: '/hvac-troubleshooting/heating-problems/furnace-not-working', label: 'Furnace Not Working' }, { href: '/indoor-air-quality/gas-safety/carbon-monoxide-sources', label: 'Carbon Monoxide Sources' }],
   },
 
   '/airflow-ducts/air-distribution/hvac-dampers': {
@@ -272,7 +272,7 @@ export const NEW62: Record<string, Article> = {
     seoTitle: 'AC Disconnect Box: Fused vs Non-Fused, Sizing, Code, Pull-Out',
     title: 'AC Disconnect Box Explained: What It Does, Fused vs Non-Fused, NEC 440 Location Rules, Sizing From the Nameplate, Pull-Out Blocks and Replacement',
     description: 'What an AC disconnect does, fused vs non-fused boxes, NEC 440.14 within-sight rules, sizing from nameplate MCA and MOCP, pull-out blocks and replacement costs.',
-    badge: 'Equipment Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'Next to almost every outdoor air conditioner or heat pump is a small grey box on the wall. It is the air conditioner disconnect: a switch that lets a technician cut power to the unit right where they are working, instead of trusting a breaker in a panel that may be inside, locked or mislabelled. It is required by the National Electrical Code, and when it fails, corrodes or is left pulled out, the outdoor unit will not run. This guide explains what an AC disconnect does, the types, the NEC location rules, how fused disconnects relate to the nameplate’s minimum circuit ampacity and maximum overcurrent protection, how to check a disconnect when the unit will not start, and what replacement involves and costs.',
     keyPoints: [
       'NEC 440.14 requires the disconnect to be within sight of and readily accessible from the AC unit; “within sight” means visible and no more than 50 feet away.',
@@ -354,7 +354,7 @@ export const NEW62: Record<string, Article> = {
       { q: 'How much does it cost to replace an AC disconnect?', a: 'Published ranges are about $150 to $500 for a straight replacement, with the box itself often under $40.' },
     ],
     references: ['NFPA 70, National Electrical Code, Article 440 (440.11, 440.12, 440.14, 440.22, 440.33) and Article 100 definition of “within sight”', 'EC&M, NEC requirements for AC and refrigeration equipment', 'IAEI Magazine, Disconnecting means for motor and air-conditioning equipment', 'Angi, Cost to install an AC disconnect (2025 data)', 'Darwin, AC disconnect replacement cost (December 2026)', 'Home Depot, Ace Hardware and SupplyHouse product listings, December 2026'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Tripping' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-turning-on', label: 'AC Not Turning On' }, { href: '/hvac-equipment/controls/hvac-wiring-diagram', label: 'HVAC Wiring Diagrams' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condenser' }],
+    related: [{ href: '/hvac-equipment/controls/ac-surge-protector', label: 'AC Surge Protector' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Tripping' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-turning-on', label: 'AC Not Turning On' }, { href: '/hvac-equipment/controls/hvac-wiring-diagram', label: 'HVAC Wiring Diagrams' }, { href: '/hvac-equipment/coils-refrigerant/condenser', label: 'AC Condenser' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-not-turning-on': {
