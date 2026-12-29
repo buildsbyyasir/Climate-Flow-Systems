@@ -522,7 +522,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'Mini-Split Installation Guide: Steps, Vacuum, Flares, Mistakes',
     title: 'Mini-Split Installation Guide: Planning, Mounting, Line Sets, Flares and Torque, Nitrogen Pressure Test, Evacuation to 500 Microns and Commissioning',
     description: 'How a mini-split is installed properly: planning, mounting, line sets, flaring and torque, nitrogen pressure test, evacuation to 500 microns and commissioning.',
-    badge: 'Installation Guide', published: D, modified: '2026-12-23', readMin: 12, comments: true,
+    badge: 'Installation Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'Ductless mini-splits have a reputation for simple installation — mount a head, set the outdoor unit, connect a line set — but their long-term reliability depends on steps that are easy to skip: clean flares torqued to specification, a meaningful nitrogen pressure test, deep evacuation verified with a micron gauge, correct charge adjustment and proper condensate drainage. This guide explains the full process as professionals do it, so homeowners can understand what a quality installation includes and what to ask installers. Manufacturer instructions always take precedence, and refrigerant work requires EPA Section 608 certification.',
     keyPoints: [
       'Plan placement for airflow, condensate drainage, line set routing and service access.',
@@ -632,6 +632,6 @@ export const NEW20: Record<string, Article> = {
       { q: 'Can I do a ductless AC install myself?', a: 'DIY pre-charged kits exist, but a standard ductless AC install needs vacuum and refrigerant handling skills and EPA 608 certification for refrigerant work; check how DIY installation affects the warranty.' },
     ],
     references: ['Journal of Light Construction, Commissioning mini-split heat pumps', 'ACHR News, Leak testing and evacuation', 'Manufacturer installation manuals', 'US EPA, Section 608 Technician Certification', 'ACCA Standard 5, HVAC Quality Installation Specification'],
-    related: [{ href: '/heating-cooling/mini-splits/mini-split-types', label: 'Mini-Split Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/flare-fittings', label: 'Refrigerant Flare Fittings' }, { href: '/heating-cooling/mini-splits/mini-split-types', label: 'Mini-Split Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
   },
 };

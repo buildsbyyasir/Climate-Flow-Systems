@@ -1,7 +1,5 @@
 import type { Article } from './types';
 
-const D = '2026-12-21';
-
 /** Expansion batch 5 — air purifiers, BTU, central AC, heat pumps. Gaps vs ranking pages: docs/competitor-gaps.md. */
 export const EXP5: Record<string, Article> = {
   '/indoor-air-quality/air-purifiers/do-air-purifiers-work': {
@@ -339,7 +337,7 @@ export const EXP5: Record<string, Article> = {
     seoTitle: 'How Does a Heat Pump Work? Heating, Cooling & Winter',
     title: 'How Does a Heat Pump Work? Heating and Cooling Modes, Cold Weather, Defrost and Running Costs',
     description: 'How a heat pump heats and cools, why it works below freezing, COP vs temperature, defrost and aux heat, cold-climate ratings, and heating costs vs gas.',
-    badge: 'Engineering Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Engineering Guide', published: '2026-12-20', modified: '2026-12-29', readMin: 13, comments: true,
     intro: 'A heat pump is an air conditioner that can run in reverse. In summer it moves heat out of the house; in winter it pulls heat out of the outdoor air — even below freezing — and moves it inside. Because it moves heat rather than making it, a heat pump can deliver two to four units of heat for each unit of electricity it uses. This guide explains how that works, what happens as temperatures fall, why the outdoor unit steams and defrosts, when backup heat comes on, and how heat pump running costs compare with gas.',
     keyPoints: [
       'A heat pump uses the same refrigerant cycle as an air conditioner; a reversing valve switches which coil is hot and which is cold.',
@@ -431,6 +429,6 @@ export const EXP5: Record<string, Article> = {
       { q: 'What is a good HSPF2 rating?', a: 'The federal minimum for split heat pumps is 7.5 HSPF2; efficient and cold-climate models are often 8.5 or higher.' },
     ],
     references: ['ENERGY STAR, How Does a Heat Pump Work? and Air Source Heat Pump key product criteria (Cold Climate)', 'US DOE, energy conservation standards for central air conditioners and heat pumps (2023)', 'ASHRAE Handbook — HVAC Systems and Equipment, applied heat pump systems', 'ACCA Manual J and Manual S', 'NEEP Cold Climate Air Source Heat Pump specification and product list'],
-    related: [{ href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pump Guide' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
+    related: [{ href: '/heating-cooling/heat-pumps/pool-heat-pump', label: 'Pool Heat Pump' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pump Guide' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/tools/heat-loss-calculator', label: 'Heat Loss Calculator' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
   },
 };

@@ -881,3 +881,10 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Filled with engineering depth: micron targets and vapor pressure, decay test reading, gas-law temperature correction, floodback and oil return mechanics, NEC 424 disconnect and load sizing, cad cell resistance testing, IFGC 304 combustion air math (standard and infiltration methods), CAZ pascal limits and spillage criteria, vent warm-up heat per foot and connector rules, oil use estimates and state tank rules, bypass sizing and return-air mixing.
 - Overlap check: humidifier bypass content and the waste oil heater page were kept separate from the new zoning bypass and heating oil tank pages.
 - Inbound related links added on 30 existing pages.
+
+## Batch 65 (2026-12-29)
+- Gap: no dedicated pages for brazing refrigerant lines, flare fittings, compressor burnout cleanup, electric furnace sequencers, pool heat pumps, boiler relief valves, primary-secondary piping, boiler mixing valves, gas line sizing or dryer vents.
+- Filled with engineering depth: nitrogen purge-time math, alloy chemistry, flare dimensions and torque conversions, burnout pressure-drop and PT penalty math, element current and NEC subdivision, DOE pool sizing and COP energy math, fill pressure and relief rules, hydronic mixing and velocity formulas, reset curve math, IFGC sizing tables and equation, dryer equivalent-length calculation.
+- Overlap check: seven candidate topics were dropped because existing pages already target their keywords (see STATUS).
+- Inbound related links added on 30 existing pages.
+

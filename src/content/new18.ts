@@ -235,7 +235,7 @@ export const NEW18: Record<string, Article> = {
     seoTitle: 'Coefficient of Performance (COP): Heat Pump Efficiency Explained',
     title: 'Coefficient of Performance (COP): What It Means for Heat Pumps, How It Changes With Temperature, and How It Relates to HSPF, SEER and EER',
     description: 'What coefficient of performance (COP) means, the formula, how COP falls in cold weather, Carnot limits, and how COP converts to HSPF2, EER and SEER ratings.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'Coefficient of performance (COP) is the simplest measure of how efficiently a heat pump or air conditioner works: useful heat moved divided by the energy used to move it. A COP of 3 means three units of heat for every unit of electricity. Because heat pumps move heat rather than create it, their COP can be well above 1 — something no furnace or electric heater can achieve. This guide explains the COP formula, why COP changes with temperature, the theoretical Carnot limit, how COP relates to HSPF, SEER and EER ratings, and how to use COP to compare operating costs.',
     keyPoints: [
       'COP = useful heating or cooling output ÷ electrical input, in the same units.',
@@ -329,7 +329,7 @@ export const NEW18: Record<string, Article> = {
       { q: 'What is the Carnot COP?', a: 'The theoretical maximum set by the source and delivery temperatures.' },
     ],
     references: ['US DOE Energy Saver, Air-Source Heat Pumps', 'US DOE, Geothermal heat pumps', 'ASHRAE Handbook — Fundamentals, Thermodynamics and Refrigeration Cycles', 'AHRI Standard 210/240'],
-    related: [{ href: '/heating-cooling/heat-pumps/heat-pump-vs-furnace', label: 'Heat Pump vs Furnace' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
+    related: [{ href: '/heating-cooling/heat-pumps/pool-heat-pump', label: 'Pool Heat Pump' }, { href: '/heating-cooling/heat-pumps/heat-pump-vs-furnace', label: 'Heat Pump vs Furnace' }, { href: '/heating-cooling/heat-pumps/dual-fuel-heat-pump', label: 'Dual-Fuel Heat Pumps' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/how-does-a-heat-pump-work', label: 'How a Heat Pump Works' }, { href: '/heating-cooling/hvac-basics/what-is-btu', label: 'What Is a BTU?' }],
   },
 
   '/hvac-equipment/air-handlers/blower-motor': {

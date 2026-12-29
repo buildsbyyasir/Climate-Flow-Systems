@@ -8,7 +8,7 @@ export const NEW64: Record<string, Article> = {
     seoTitle: 'Heat Strips for Heat Pumps: Sizing, kW, Amps and Running Cost',
     title: 'Heat Pump Heat Strips Explained: How Electric Heat Kits Work, Sizing in kW, Amps, MCA and Breakers, 208 V Derating, Staging and What They Cost to Run',
     description: 'How heat pump heat strips work, how to size a heat kit in kW, amps and MCA, why 208 V cuts output, staging and lockouts, and what electric heat costs to run.',
-    badge: 'Equipment Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'Most ducted heat pumps have a second source of heat hidden in the air handler: a set of electric resistance coils called heat strips or an electric heat kit. They turn on when the heat pump cannot keep up, during defrost, and when the thermostat is switched to emergency heat. They are simple, reliable and expensive to run, because every kilowatt-hour of electricity becomes exactly one kilowatt-hour of heat, while the heat pump itself delivers two to four times as much. This guide explains how heat strips work, how they are sized in kilowatts, how amps, minimum circuit ampacity and breaker size follow, why the same kit gives a quarter less heat at 208 V, how staging and outdoor lockouts keep them from running too much, and what they cost per hour.',
     keyPoints: [
       'Heat strips are electric resistance heaters in the air handler that provide auxiliary, defrost and emergency heat.',
@@ -75,7 +75,7 @@ export const NEW64: Record<string, Article> = {
       { q: 'Is emergency heat the same as heat strips?', a: 'Emergency heat is a thermostat mode that turns the heat pump off and uses only the backup heat, which in most heat pumps is the heat strips.' },
     ],
     references: ['Goodman HKS/HKA heat kit specifications (heating capacity at 240 V and electrical data)', 'Ameristar MAYHTR heat kit product specifications (correction factors and MCA/MOP)', 'Mitsubishi Electric EH05-MPA-S electric heater specifications', 'NFPA 70 National Electrical Code, Article 424 fixed electric space-heating equipment', 'US EIA Short-Term Energy Outlook 2026, residential electricity price'],
-    related: [{ href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }, { href: '/heating-cooling/sizing-costs/manual-j-load-calculation', label: 'Manual J Load Calculation' }, { href: '/hvac-troubleshooting/heating-problems/furnace-burning-smell', label: 'Furnace Burning Smell' }],
+    related: [{ href: '/hvac-equipment/controls/electric-furnace-sequencer', label: 'Electric Furnace Sequencer' }, { href: '/hvac-troubleshooting/heating-problems/aux-heat-vs-emergency-heat', label: 'Aux Heat vs Emergency Heat' }, { href: '/heating-cooling/heat-pumps/heat-pump-defrost-cycle', label: 'Heat Pump Defrost Cycle' }, { href: '/heating-cooling/heat-pumps/heat-pump-not-heating', label: 'Heat Pump Not Heating' }, { href: '/heating-cooling/sizing-costs/manual-j-load-calculation', label: 'Manual J Load Calculation' }, { href: '/hvac-troubleshooting/heating-problems/furnace-burning-smell', label: 'Furnace Burning Smell' }],
   },
 
   '/airflow-ducts/duct-design/hvac-plenum': {
