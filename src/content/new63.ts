@@ -186,7 +186,7 @@ export const NEW63: Record<string, Article> = {
     seoTitle: 'AC Compressor Not Turning On: Causes, Tests and Fixes',
     title: 'AC Compressor Not Turning On: Why the Outdoor Fan Runs but the Compressor Doesn’t, Capacitor and Contactor Checks, Overload Reset Time and Winding Tests',
     description: 'Why an AC compressor won’t turn on while the fan runs: capacitor, contactor, overload, low voltage, wiring and winding faults, with technician test steps.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 12, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'A common and worrying sound in summer is an outdoor unit whose fan spins while the compressor stays silent, or hums and clicks off. The air from the vents is barely cool. It is easy to assume the compressor is dead, which is the most expensive conclusion possible. In practice many no-start compressors are fine: the run capacitor has failed, the contactor is not passing power, the internal overload is open and waiting to cool, or the supply voltage is low. This guide explains how a compressor starts, the common reasons it does not, the order technicians test in, the winding and ground tests that decide whether a compressor is truly bad, and how long an overload can take to reset.',
     keyPoints: [
       'A failed run capacitor is one of the commonest reasons a compressor hums or does not start while the outdoor fan still runs.',
@@ -259,7 +259,7 @@ export const NEW63: Record<string, Article> = {
       { q: 'What should compressor winding resistance read?', a: 'Low values, usually under 10 ohms. On single-phase compressors C to S plus C to R should equal S to R; compare with the maker’s figures.' },
     ],
     references: ['Emerson Copeland, Compressor not running troubleshooting guide (2004ECT-126)', 'Goodman PH16 and Daikin DP14UM service manuals, S-17 checking compressor windings', 'Carrier service literature, compressor winding and ground circuit tests', 'Manitowoc service manuals, compressor electrical diagnostics', 'ACHR News, Tips for testing and diagnosing faulty compressor motors', 'ENERGY STAR, Maintenance Checklist for heating and cooling equipment', 'US EPA, Section 608: Managing Refrigerant in Stationary Refrigeration and Air-Conditioning Equipment'],
-    related: [{ href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/hard-start-kit', label: 'Hard Start Kit' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-turning-on', label: 'AC Not Turning On' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/crankcase-heater', label: 'Crankcase Heater' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-equipment/controls/hard-start-kit', label: 'Hard Start Kit' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-turning-on', label: 'AC Not Turning On' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }],
   },
 
   '/hvac-troubleshooting/maintenance/mini-split-cleaning': {

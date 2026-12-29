@@ -391,3 +391,13 @@ Cost guides and product/brand reviews need dated, sourced prices and manufacture
 - Anchors: "heat strips" moved from the aux heat page to the new heat strips page.
 - Inbound related links added on 21 existing pages.
 - Regression: 75 tests, typecheck, lint, build; 551 pages crawled, 0 non-200, 0 broken links; no keyword on two pages; every new keyword appears on its page; mobile width 390 on all new pages.
+
+## 2026-12-29 — Batch 63 (10 new controls, refrigerant, hydronic and furnace-safety pages, competitor-gap topics)
+- New pages: thermostat wire, furnace blower capacitor, boiler aquastat, boiler low water cutoff (controls); filter drier, crankcase heater, A2L refrigerants (coils and refrigerant); boiler expansion tank (pumps and piping); how to bleed radiators (boilers and radiant); furnace door switch (heating problems).
+- Topic source: competitor-gap review; search volume and KD not measured (registry volume 0, kd null, source "gap"). A planned duct sealing page was dropped because it overlapped the existing duct repair page; its aerosol (Aeroseal) sealing section was added to the duct repair page instead.
+- Each page 1,800+ words with a process or bar diagram, tables, callouts, FAQs, references (at least one code, government or standards source) and an engineering photo (10 FLUX images).
+- Notable content: thermostat wire voltage-drop formula from 6.32 ohm/1,000 ft and NEC 725 / IRC Chapter 43 cable substitutions; filter drier flash-point explanation, restriction vs low-charge table, EPA 608 recovery; crankcase heater migration chain, Copeland 12 h / Trane 24 h pre-start rules, DOE 10 CFR 430.32 off-mode limits and R = V²/P test math; A2L classes (ASHRAE 34), LFL table, UL 60335-2-40 RDS at 25% LFL, cylinder rules and the May 2026 EPA rule; capacitor µF = 2,652 × I ÷ V under-load test; IRC Table M2003.2 and the UMC/CMC expansion tank equation; bleed order, pressure head math and DOE seasonal guidance; triple aquastat LO/DIFF logic, IRC M2002 and ASME Section IV controls; LWCO float vs probe, IRC M2002.5, CSD-1 and published service intervals; door switch safety and CPSC CO guidance.
+- Corrected an outdated sentence on the AC freon page (the January 1, 2026 R-410A installation deadline was removed by EPA in May 2026).
+- Anchors: "A2L refrigerant(s)" moved from the refrigerants page to the new A2L page; "aerosol duct sealing" and "Aeroseal" added to the duct repair page; new anchors for all 10 pages.
+- Inbound related links added on 26 existing pages.
+- Regression: 84 tests (including the page standards gate), typecheck, lint, build; 561 pages crawled, 0 non-200, 0 broken links; no keyword on two pages; every new keyword appears on its page; mobile width 390 on all new pages.

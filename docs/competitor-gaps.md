@@ -869,3 +869,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 ## Batch 62 (2026-12-24)
 - Gap: no dedicated pages for the 24 V control transformer, fan On vs Auto, a compressor that won’t start while the fan runs, mini split cleaning, furnace vent pipe, heat strips, HVAC plenums, blower wheel cleaning, heat pump thermostat wiring or thermostat placement.
 - Filled with engineering depth: VA and inrush sizing, measured humidity effects, compressor winding and overload tests, condensate rates, fuel gas code venting clearances, heat kit electrical and cost math, plenum velocity tables, fan-law power penalties, O vs B brand guidance and thermostat location physics.
+
+## Batch 63 (2026-12-29)
+- Gap: no dedicated pages for thermostat wire, liquid line filter driers, compressor crankcase heaters, A2L refrigerant safety, furnace blower capacitors, boiler expansion tanks, bleeding radiators, boiler aquastats, boiler low water cutoffs or furnace door switches.
+- Filled with engineering depth: cable resistance and voltage-drop math, refrigerant flash and subcooling logic, off-cycle migration physics and heater test math, ASHRAE 34 / UL 60335-2-40 safety rules, capacitor under-load calculation, code expansion tank sizing, static pressure head for bleeding, aquastat control sequencing, low water cutoff code rules and service intervals, and door switch CO risk.
+- Overlap check: duct sealing was dropped as a separate page (covered by the duct repair page, which gained an aerosol sealing section).
+- Inbound related links added on 26 existing pages.

@@ -8,7 +8,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'Hard Start Kit for AC: What It Does, When to Use One',
     title: 'Hard Start Kits for Air Conditioners and Heat Pumps: How Start Capacitors and Potential Relays Help a Compressor Start, PTC vs Relay Kits, and When a Kit Is the Wrong Fix',
     description: 'What an AC hard start kit does, how start capacitors with potential relays or PTC devices work, when TXV systems need one and when hard starting means failure.',
-    badge: 'Equipment Guide', published: D, modified: '2026-12-24', readMin: 12, comments: true,
+    badge: 'Equipment Guide', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'A compressor needs a lot of torque in the first fraction of a second, especially if refrigerant pressures have not equalised since the last cycle. When it cannot get that torque, it hums, struggles, draws locked-rotor current, trips its overload or the breaker, and dims the lights. A hard start kit adds a start capacitor and a switch that removes it once the motor is running, giving the compressor a short boost of starting torque. Used for the right reason it extends equipment life; used to mask a failing compressor it only delays the inevitable. This guide explains how hard start kits work, the types, when they make sense and how to size and install them.',
     keyPoints: [
       'A hard start kit is a start capacitor plus a device that switches it out once the compressor starts: usually a potential relay, sometimes a PTC element.',
@@ -79,7 +79,7 @@ export const NEW60: Record<string, Article> = {
       { q: 'Do scroll compressors need hard start kits?', a: 'Normally not, according to Nu-Calgon, though the equipment manufacturer’s instructions decide.' },
     ],
     references: ['ACHR News, Hard start devices: insurance for the compressor; Mismatched kits cause failures', 'Supco, hard start technical literature (TXV systems and potential relays)', 'HVACR School, The potential for good and evil: hard start and potential relay', 'Nu-Calgon, NuStart white paper', 'InspectAPedia, Air conditioner compressor hard starting', 'ENERGY STAR, Maintenance Checklist for heating and cooling equipment'],
-    related: [{ href: '/hvac-troubleshooting/ac-problems/ac-compressor-not-turning-on', label: 'AC Compressor Not Turning On' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/crankcase-heater', label: 'Crankcase Heater' }, { href: '/hvac-troubleshooting/ac-problems/ac-compressor-not-turning-on', label: 'AC Compressor Not Turning On' }, { href: '/hvac-equipment/controls/ac-capacitor-failure', label: 'AC Capacitor Failure' }, { href: '/hvac-equipment/controls/ac-contactor', label: 'AC Contactor' }, { href: '/hvac-troubleshooting/ac-problems/ac-breaker-tripping', label: 'AC Breaker Keeps Tripping' }, { href: '/hvac-equipment/coils-refrigerant/ac-compressor-types', label: 'AC Compressor Types' }, { href: '/hvac-equipment/coils-refrigerant/txv-expansion-valve', label: 'TXV Expansion Valves' }],
   },
 
   '/hvac-troubleshooting/ac-problems/ac-smells': {
@@ -148,7 +148,7 @@ export const NEW60: Record<string, Article> = {
     seoTitle: 'AC Refrigerant Leak: Signs, Causes, Detection and Repair',
     title: 'AC Refrigerant Leak: Signs of Low Refrigerant, Why Coils Leak (Formicary Corrosion), How Technicians Find Leaks, Repair vs Replace and Federal Rules',
     description: 'Signs of an AC refrigerant leak, why coils leak including formicary corrosion, how technicians find and repair leaks, repair-or-replace decisions and EPA rules.',
-    badge: 'Troubleshooting Guide', published: D, modified: D, readMin: 13, comments: true,
+    badge: 'Troubleshooting Guide', published: D, modified: '2026-12-29', readMin: 13, comments: true,
     intro: 'An air conditioner or heat pump does not use up refrigerant. It circulates the same charge for its whole life, so if the charge is low, it has leaked out. Low refrigerant makes a system cool poorly, run longer, freeze its indoor coil and eventually damage the compressor. Topping it up without finding the leak means paying again next season while the refrigerant escapes to the atmosphere. This guide explains the signs of a refrigerant leak, the common leak points including formicary corrosion in copper coils, how technicians locate leaks, what the repair involves, when replacement makes more sense, and the federal rules that apply.',
     keyPoints: [
       'Refrigerant is not consumed: a low charge means a leak, or an installation or service charging error.',
@@ -223,7 +223,7 @@ export const NEW60: Record<string, Article> = {
       { q: 'Can I fix a refrigerant leak myself?', a: 'No. Under EPA Section 608, servicing refrigerant circuits requires certification, and intentional venting is prohibited.' },
     ],
     references: ['Carrier, How to fix a refrigerant leak in your AC unit', 'Bryant, Fix a refrigerant leak', 'ACHR News, Resolving formicary corrosion concerns; Troubling pinhole leaks in evaporator coils', 'US EPA, Section 608 refrigerant management requirements', 'Bosch, Heat pump evaporator copper coil premature failure technical bulletin'],
-    related: [{ href: '/hvac-equipment/instruments/refrigerant-leak-detector', label: 'Refrigerant Leak Detectors' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/heating-cooling/sizing-costs/coil-replacement-cost', label: 'Coil Replacement Cost' }, { href: '/hvac-troubleshooting/ac-problems/superheat-and-subcooling', label: 'Superheat and Subcooling' }, { href: '/hvac-equipment/coils-refrigerant/r22-refrigerant', label: 'R-22 Refrigerant' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/filter-drier', label: 'Filter Drier' }, { href: '/hvac-equipment/instruments/refrigerant-leak-detector', label: 'Refrigerant Leak Detectors' }, { href: '/hvac-troubleshooting/ac-problems/ac-frozen-coil', label: 'AC Frozen Coil' }, { href: '/heating-cooling/sizing-costs/coil-replacement-cost', label: 'Coil Replacement Cost' }, { href: '/hvac-troubleshooting/ac-problems/superheat-and-subcooling', label: 'Superheat and Subcooling' }, { href: '/hvac-equipment/coils-refrigerant/r22-refrigerant', label: 'R-22 Refrigerant' }],
   },
 
   '/hvac-troubleshooting/ac-problems/mini-split-not-cooling': {

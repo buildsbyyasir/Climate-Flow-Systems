@@ -114,7 +114,7 @@ export const EXP7: Record<string, Article> = {
     seoTitle: 'TXV Expansion Valve: How It Works, Superheat, Bad TXV',
     title: 'Thermostatic Expansion Valves (TXV): How They Work, Superheat, Diagnosis and Replacement',
     description: 'How a TXV expansion valve meters refrigerant, the three pressures that balance it, superheat and subcooling, TXV vs piston vs EEV, bad TXV symptoms and replacement.',
-    badge: 'Technician Guide', published: '2026-12-20', modified: D, readMin: 13, comments: true,
+    badge: 'Technician Guide', published: '2026-12-20', modified: '2026-12-29', readMin: 13, comments: true,
     intro: 'The thermostatic expansion valve (TXV or TEV) sits at the inlet of the evaporator coil and decides how much refrigerant enters it. It does this by holding a steady superheat at the coil outlet as loads change. TXVs are one of the most frequently blamed — and most frequently misdiagnosed — parts in air conditioning. This guide explains the forces inside the valve, what superheat and subcooling tell you, how a TXV system behaves differently from a fixed piston, and a step-by-step way to separate a bad valve from airflow and charge problems.',
     keyPoints: [
       'A TXV controls refrigerant flow into the evaporator to hold a steady superheat at the coil outlet; it does not control temperature or suction pressure directly.',
@@ -228,7 +228,7 @@ export const EXP7: Record<string, Article> = {
       { q: 'Where is the TXV located?', a: 'At the inlet of the indoor evaporator coil, usually inside the coil cabinet.' },
     ],
     references: ['ACCA Technical Manual and manufacturer service literature on metering devices', 'Danfoss and Sporlan (Parker) thermostatic expansion valve application and troubleshooting bulletins', 'ASHRAE Handbook — Refrigeration, refrigerant control devices', 'US EPA Section 608 refrigerant management regulations'],
-    related: [{ href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/filter-drier', label: 'Filter Drier' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }],
   },
 
   '/climate-moisture/humidity/ideal-indoor-humidity': {
