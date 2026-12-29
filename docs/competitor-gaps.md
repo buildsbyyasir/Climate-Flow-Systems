@@ -899,3 +899,9 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Filled with engineering depth: flow hood uncertainty and insertion-loss math, vacuum conductance and pump-down time, scale accuracy and line set charge math, AFUE gas-use math, chilled beam water and air capacity math, steam production and water-column math, SPD lead inductance math, pilot gas use and vent-free water vapor math, radiant surface coefficient and Magnus dew point math, boiler net rating and fuel-use UA method.
 - Overlap check: six candidate topics were dropped because existing pages already cover them (see STATUS).
 - Inbound related links added on 30 existing pages.
+
+## Batch 68 (2026-12-29)
+- Gap: no dedicated pages for piston metering devices, refrigerant sight glasses, compressor time delay relays, boiler outdoor reset controls, hydronic automatic air vents, smart vents, demand control ventilation, kerosene heaters, toe kick heaters or heat pump sizing.
+- Filled with engineering depth: orifice flow and bore-area math, flash-margin math for sight glass bubbles, starts-per-hour and coil current math, reset ratio and emitter exponent math, high-point static pressure math, system-curve and per-register airflow math, ASHRAE 62.1 Vbz and steady-state CO2 math, kerosene fuel use and water vapor math, NEC 125% circuit and hydronic Q = 500 × gpm × ΔT math, heat pump balance point and Manual S size factor checks.
+- Overlap check: eight candidate topics were dropped because existing pages already cover them (see STATUS).
+- Inbound related links added on 30 existing pages.

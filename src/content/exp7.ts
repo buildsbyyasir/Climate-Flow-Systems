@@ -228,7 +228,7 @@ export const EXP7: Record<string, Article> = {
       { q: 'Where is the TXV located?', a: 'At the inlet of the indoor evaporator coil, usually inside the coil cabinet.' },
     ],
     references: ['ACCA Technical Manual and manufacturer service literature on metering devices', 'Danfoss and Sporlan (Parker) thermostatic expansion valve application and troubleshooting bulletins', 'ASHRAE Handbook — Refrigeration, refrigerant control devices', 'US EPA Section 608 refrigerant management regulations'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/filter-drier', label: 'Filter Drier' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/piston-metering-device', label: 'Piston Metering Device' }, { href: '/hvac-equipment/coils-refrigerant/filter-drier', label: 'Filter Drier' }, { href: '/tools/superheat-subcooling-calculator', label: 'Superheat & Subcooling Calculator' }, { href: '/hvac-equipment/coils-refrigerant/evaporator-coil', label: 'Evaporator Coils' }, { href: '/heating-cooling/air-conditioners/how-central-ac-works', label: 'How Central AC Works' }, { href: '/hvac-troubleshooting/ac-problems/ac-not-working', label: 'AC Not Working?' }],
   },
 
   '/climate-moisture/humidity/ideal-indoor-humidity': {
