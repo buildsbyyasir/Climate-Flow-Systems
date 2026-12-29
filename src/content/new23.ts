@@ -127,7 +127,7 @@ export const NEW23: Record<string, Article> = {
     seoTitle: 'How to Read a Psychrometric Chart: HVAC Guide With Examples',
     title: 'How to Read a Psychrometric Chart: Dry-Bulb, Wet-Bulb, Dew Point, Humidity Ratio and Enthalpy, With HVAC Worked Examples',
     description: 'A practical guide to the psychrometric chart: what each line means, how to find dew point and humidity ratio, and how to plot cooling, heating and mixing processes.',
-    badge: 'Engineering Guide', published: D, modified: D, readMin: 14, comments: true,
+    badge: 'Engineering Guide', published: D, modified: '2026-12-29', readMin: 14, comments: true,
     intro: 'The psychrometric chart puts the properties of moist air on one page. With any two of them, such as dry-bulb temperature and relative humidity, you can read all the others: wet-bulb, dew point, humidity ratio, enthalpy and specific volume. HVAC engineers and technicians use it to see what an air conditioner does to air, why a cold surface sweats, how much moisture a dehumidifier must remove and how outdoor air changes indoor conditions. This guide explains each scale and line, shows how to read the chart step by step, and works through common HVAC processes with numbers.',
     keyPoints: ['Dry-bulb temperature runs along the bottom; humidity ratio (grains or pounds of water per pound of dry air) runs up the right side.', 'The curved left edge is the saturation line (100% RH); dew point is read by moving horizontally to it.', 'Relative humidity lines curve up and to the right; wet-bulb and enthalpy lines slope down to the right.', 'Sensible heating and cooling move horizontally; dehumidifying cooling moves down and left toward the coil temperature.', 'Charts are drawn for a specific pressure, usually sea level; at altitude, use a chart or software for the local pressure.'],
     blocks: [
@@ -185,7 +185,7 @@ export const NEW23: Record<string, Article> = {
       { q: 'Does altitude change the chart?', a: 'Yes; standard charts are for sea level, so use altitude-corrected charts or software at elevation.' },
     ],
     references: ['ASHRAE Handbook—Fundamentals, Psychrometrics chapter', 'National Weather Service, humidity definitions', 'ACCA Manual J, latent load procedures', 'ASHRAE psychrometric chart (sea level)'],
-    related: [{ href: '/climate-moisture/humidity/dew-point-vs-relative-humidity', label: 'Dew Point vs Relative Humidity' }, { href: '/climate-moisture/humidity/what-is-relative-humidity', label: 'What Is Relative Humidity' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/dehumidifiers/how-dehumidifiers-work', label: 'How Dehumidifiers Work' }],
+    related: [{ href: '/hvac-equipment/controls/hvac-economizer', label: 'HVAC Economizer' }, { href: '/climate-moisture/humidity/dew-point-vs-relative-humidity', label: 'Dew Point vs Relative Humidity' }, { href: '/climate-moisture/humidity/what-is-relative-humidity', label: 'What Is Relative Humidity' }, { href: '/hvac-equipment/coils-refrigerant/sensible-heat-ratio', label: 'Sensible Heat Ratio' }, { href: '/climate-moisture/humidity/ideal-indoor-humidity', label: 'Ideal Indoor Humidity' }, { href: '/climate-moisture/dehumidifiers/how-dehumidifiers-work', label: 'How Dehumidifiers Work' }],
   },
   '/climate-moisture/humidity/dew-point-vs-relative-humidity': {
     seoTitle: 'Dew Point vs Relative Humidity: Which Matters for Comfort?',

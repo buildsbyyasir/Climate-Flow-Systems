@@ -8,7 +8,7 @@ export const NEW20: Record<string, Article> = {
     seoTitle: 'Packaged HVAC Units: Types, Efficiency, Pros, Cons and Uses',
     title: 'Packaged HVAC Units: Packaged AC, Heat Pump and Gas/Electric Systems, How They Work, DOE Efficiency Minimums, Installation and Pros and Cons',
     description: 'How packaged HVAC units work: packaged AC, heat pump and gas/electric types, DOE SEER2 and HSPF2 minimums, rooftop vs ground installs, ducts, pros, cons, upkeep.',
-    badge: 'Equipment Review', published: D, modified: '2026-12-23', readMin: 12, comments: true,
+    badge: 'Equipment Review', published: D, modified: '2026-12-29', readMin: 12, comments: true,
     intro: 'A packaged HVAC unit puts everything — compressor, condenser coil, evaporator coil, blower and, in many models, a gas burner or electric heat — in a single cabinet that sits outdoors on a pad or a roof. Ducts carry air between the unit and the house through the wall or roof. Packaged units are common in the US South and Southwest, in homes on slabs without basements or attics suited to indoor equipment, in manufactured homes and on commercial rooftops. This guide explains the types of packaged units, how they compare with split systems, the DOE efficiency minimums, installation considerations and maintenance.',
     keyPoints: [
       'A packaged unit contains all heating and cooling components in one outdoor cabinet connected to ducts.',
@@ -141,7 +141,7 @@ export const NEW20: Record<string, Article> = {
       { q: 'What is a heat pump package unit?', a: 'A packaged unit that heats and cools with a heat pump, with all components in one outdoor cabinet.' },
     ],
     references: ['US DOE, 2023 Central Air Conditioner and Heat Pump Standards FAQ', 'AHRI Standard 210/240', 'ACHR News, New year, new HVAC efficiency standards', 'Manufacturer packaged unit installation manuals'],
-    related: [{ href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
+    related: [{ href: '/hvac-equipment/controls/hvac-economizer', label: 'HVAC Economizer' }, { href: '/hvac-equipment/controls/duct-smoke-detector', label: 'Duct Smoke Detectors' }, { href: '/heating-cooling/hvac-basics/types-of-hvac-systems', label: 'Types of HVAC Systems' }, { href: '/hvac-equipment/air-handlers/air-handler', label: 'Air Handlers' }, { href: '/heating-cooling/hvac-basics/efficiency-ratings', label: 'Efficiency Ratings' }, { href: '/heating-cooling/heat-pumps/air-source-heat-pump', label: 'Air-Source Heat Pumps' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
   },
 
   '/hvac-troubleshooting/maintenance/furnace-maintenance': {
@@ -632,6 +632,6 @@ export const NEW20: Record<string, Article> = {
       { q: 'Can I do a ductless AC install myself?', a: 'DIY pre-charged kits exist, but a standard ductless AC install needs vacuum and refrigerant handling skills and EPA 608 certification for refrigerant work; check how DIY installation affects the warranty.' },
     ],
     references: ['Journal of Light Construction, Commissioning mini-split heat pumps', 'ACHR News, Leak testing and evacuation', 'Manufacturer installation manuals', 'US EPA, Section 608 Technician Certification', 'ACCA Standard 5, HVAC Quality Installation Specification'],
-    related: [{ href: '/hvac-equipment/coils-refrigerant/flare-fittings', label: 'Refrigerant Flare Fittings' }, { href: '/heating-cooling/mini-splits/mini-split-types', label: 'Mini-Split Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
+    related: [{ href: '/hvac-equipment/coils-refrigerant/ac-pump-down', label: 'AC Pump Down' }, { href: '/hvac-equipment/coils-refrigerant/flare-fittings', label: 'Refrigerant Flare Fittings' }, { href: '/heating-cooling/mini-splits/mini-split-types', label: 'Mini-Split Types' }, { href: '/heating-cooling/mini-splits/ductless-mini-split', label: 'Ductless Mini-Splits' }, { href: '/heating-cooling/sizing-costs/mini-split-cost', label: 'Mini-Split Cost' }, { href: '/hvac-troubleshooting/ac-problems/ac-error-codes', label: 'AC Error Codes' }, { href: '/hvac-equipment/coils-refrigerant/refrigerants', label: 'HVAC Refrigerants' }],
   },
 };

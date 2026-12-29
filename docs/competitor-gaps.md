@@ -888,3 +888,8 @@ Twelve Tier 2 topics whose keywords already belonged to published pages were add
 - Overlap check: seven candidate topics were dropped because existing pages already target their keywords (see STATUS).
 - Inbound related links added on 30 existing pages.
 
+## Batch 66 (2026-12-29)
+- Gap: no dedicated pages for AC pump down, Manual D duct design, air-side economizers, indirect water heaters, pellet stoves, wood stoves, megohmmeters, HVAC multimeters, thermal imaging cameras or refrigerant leak sealers.
+- Filled with engineering depth: liquid line charge and cutoff pressures, friction-rate and room-airflow math, high-limit settings and enthalpy math, first-hour and recovery math, pellet fuel-use math, NFPA 211 clearance reduction math, insulation leakage-current and DAR/PI ratios, meter uncertainty and capacitance math, Stefan-Boltzmann emissivity and IFOV spot-size math, EPA annualized leak-rate math.
+- Overlap check: four candidate topics were dropped because existing pages already cover them; the diagnostic tools overview stays the broad page and now links to the three new instrument pages.
+- Inbound related links added on 30 existing pages.
